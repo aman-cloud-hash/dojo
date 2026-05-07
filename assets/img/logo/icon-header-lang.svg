@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="36px" height="36px" viewBox="0 0 36 36" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>区域@2x</title>
+    <g id="控件" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="DOJO-顶部导航栏" transform="translate(-1644, -15)">
+            <g id="编组-4" transform="translate(1594, 15)">
+                <g id="区域" transform="translate(50, 0)">
+                    <rect id="矩形备份-17" fill-opacity="0" fill="#000000" x="0" y="0" width="36" height="36"></rect>
+                    <g id="编组-5" transform="translate(8.4, 8.4)" stroke="#000000" stroke-width="1.8">
+                        <line x1="0.546457657" y1="9.6" x2="18.7137617" y2="9.6" id="路径-3"></line>
+                        <circle id="椭圆形" cx="9.6" cy="9.6" r="8.7"></circle>
+                        <ellipse id="椭圆形" cx="9.6" cy="9.6" rx="3.05294118" ry="8.7"></ellipse>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="10px" height="6px" viewBox="0 0 10 6" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>icon/下拉备份@2x</title>
+    <g id="控件" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="DOJO-顶部导航栏" transform="translate(-793, -29)" fill="#1B1B1B" fill-rule="nonzero">
+            <g id="编组-3" transform="translate(721, 19)">
+                <g id="icon/下拉备份" transform="translate(72, 10)">
+                    <polygon id="路径" transform="translate(5, 3) rotate(-270) translate(-5, -3)" points="2 8 8 3 2 -2 2 -0.22556391 6.01710656 3.0075188 2 6.22556391"></polygon>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,2464 @@
+<!DOCTYPE html>
+<html ng-app="test" lang="en">
+  <!--<< Header Area >>-->
+
+  
+<!-- Mirrored from www.dojovape.com/opal-20000 by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 07 May 2026 07:49:48 GMT -->
+<head>
+    <!-- ========== Meta Tags ========== -->
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="DOJO OPAL 20000" />
+    <!-- ======== Page title ============ -->
+    <title>DOJO VAPE - OPAL 20000</title>
+    <!--<< Favcion >>-->
+    <link rel="shortcut icon" href="assets/img/logo/favicon.svg" />
+    <!--<< Bootstrap min.css >>-->
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+    <!--<< Font Awesome.css >>-->
+    <link rel="stylesheet" href="assets/css/font-awesome.css" />
+    <!--<< Animate.css >>-->
+    <link rel="stylesheet" href="assets/css/animate.css" />
+    <!--<< Magnific Popup.css >>-->
+    <link rel="stylesheet" href="assets/css/magnific-popup.css" />
+    <!--<< MeanMenu.css >>-->
+    <link rel="stylesheet" href="assets/css/meanmenu.css" />
+    <!--<< Swiper Bundle.css >>-->
+    <link
+      rel="stylesheet"
+      href="cdnjs.cloudflare.com/ajax/libs/Swiper/10.1.0/swiper-bundle.min.css"
+      integrity="sha512-1mKT2l92H6btoIkk6fIotzeArJ3G59u/xMsDyBb/XROahx4zpXeXucqzVYssrrK0AHSNjSfe4QVE/loSr85jfA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!--<< Nice Select.css >>-->
+    <link rel="stylesheet" href="assets/css/nice-select.css" />
+    <link rel="stylesheet" href="assets/css/layui.css" />
+    <!--<< Main.css >>-->
+    <link rel="stylesheet" href="assets/css/main7839.css?v=1.2" />
+    <link rel="stylesheet" href="assets/css/product.css" />
+    <!--<< Style.css >>-->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <style>
+       /* 全局样式 */
+      html {
+        scroll-behavior: auto !important;
+      }
+      :root{
+          --container-gutter: 40px;
+          --heading-color: #fff;
+          --text-color: #000;
+      }
+      lazy-video,flavor-carousel, video {
+        display: block;
+      }
+      picture{
+        display: block;
+      }
+      .custom__container{
+        max-width: 1520px;
+        width: 100%;
+        margin: 0 auto;
+        padding-inline: var(--container-gutter);
+      }
+      .video__container{
+        max-width: 1130px;
+        width: 100%;
+        margin: 0 auto;
+        padding-inline: var(--container-gutter);
+      }
+      .appear {
+          will-change: transform, opacity;
+        }
+      .to-top {
+        opacity: 0;
+        transform: translateY(20%);
+        transition: transform 1.2s, opacity 1.2s ease-in-out;
+      }
+      .to-top.appear {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      @keyframes shake-left-right {
+        0% {
+          transform: translateX(0) rotate(0deg);
+        }
+        15% {
+          transform: translateX(-10px) rotate(-5deg);
+        }
+        30% {
+          transform: translateX(10px) rotate(5deg);
+        }
+        45% {
+          transform: translateX(-6px) rotate(-3deg);
+        }
+        60% {
+          transform: translateX(6px) rotate(3deg);
+        }
+        75% {
+          transform: translateX(-3px) rotate(-2deg);
+        }
+        90% {
+          transform: translateX(3px) rotate(2deg);
+        }
+        100% {
+          transform: translateX(0) rotate(0deg);
+        }
+      }
+      .shake-once.appear {
+        animation: shake-left-right 1s ease;
+      }
+
+      .draw-line {
+        stroke-dasharray: 400;
+        stroke-dashoffset: 400;
+      }
+      .draw-line.appear {
+        animation: draw-line 2s ease forwards;
+      }
+
+      @keyframes draw-line {
+        to {
+          stroke-dashoffset: 0;
+        }
+      }
+      @keyframes line-opacity {
+          to {
+              fill-opacity: 1;
+          }
+      }
+      @media (min-width: 992px) and (max-width: 1450px){
+        :root{
+          --container-gutter: 32px;
+        }
+        }
+      @media screen and (max-width: 991px) {
+        :root{
+          --container-gutter: 0.4rem;
+        }
+        .mobile-to-top {
+          opacity: 0;
+          transform: translateY(20%);
+          transition: transform 1.2s, opacity 1.2s ease-in-out;
+        }
+        .mobile-to-top.appear {
+          opacity: 1;
+          transform: translateY(0);
+        }
+        .mobile-to-top.appear .battery-tle svg,.mobile-to-top.appear .rivh__taste-tle svg,.mobile-to-top.appear .rich__draw-tle-svg{
+           animation: draw-line 2s ease forwards 1s;
+        }
+        .mobile-to-top.appear .rivh__taste-svg {
+            animation: draw-line 2s ease forwards 1s;
+        }
+        .mobile-to-top.appear .rivh__taste-chart-txt{
+          opacity: 1;
+        }
+         .mobile-to-top.appear .rivh__taste-svg  path {
+            animation: line-opacity 2s ease forwards 1s;
+        }
+         .mobile-to-top.appear .table__instruct-inner{
+          opacity: 1;
+         }
+      }
+      /* kv板块 start */
+      .kv__inner{
+        position: relative;
+        /* min-height: 842px; */
+        display: flex;
+        align-items: center;
+        --image-aspect-ratio:2.2802850356294537;
+      }
+      .kv__inner:before {
+        content: '';
+        display: block;
+        /* padding-bottom: calc(100 / var(--mobile-image-aspect-ratio) * 1%); */
+        width: 0;
+        padding-bottom: calc(100 / var(--image-aspect-ratio) * 1%);
+      }
+      .kv__inner .kv__image-wrapper,.kv__inner .kv-image{
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        top: 0;
+        object-fit: cover;
+      }
+      .kv__inner .kv-image{
+      }
+      .kv__inner .kv__text-wrapper{
+        position: relative;
+        z-index: 1;
+        padding: 0 0 30px;
+      }
+      .kv__inner .kv-opal-logo{
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        font-family: 'franie-s';
+        font-size: 103px;
+      }
+      .kv__inner .kv-opal-logo-img{
+        width: 307px;
+      }
+       .kv__inner .kv-logo{
+        width: 100%;
+        position: absolute;
+        top: 68px;
+        left: 0;
+        z-index: 1;
+      }
+       .kv__inner .kv-logo img{
+        max-width: 270px;
+       }
+      .kv__inner h1{
+         font-family: 'Din-Black';
+        color: #000;
+        font-size: 88px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 100%;
+      }
+      .kv__inner .kv-txt{
+         font-family: 'franie-r';
+        color: #000;
+        font-size: 42px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 1.45;
+        margin-top: 40px;
+      }
+      @media (min-width: 992px) and (max-width: 1450px){
+        .kv__inner .kv-logo {
+            top: 54px;
+        }
+        .kv__inner .kv-logo img {
+            max-width: 216px;
+        }
+        .kv__inner h1 {
+            font-size: 70px;
+        }
+        .kv__inner .kv-txt {
+            font-size: 34px;
+            margin-top: 32px;
+        }
+        .kv__inner .kv-opal-logo{
+          font-size: 70px;
+        }
+        .kv__inner .kv-opal-logo-img{
+          width: 200px;
+        }
+      }
+      @media screen and (max-width: 991px) {
+        .kv__inner .kv__text-wrapper {
+            text-align: center;
+            padding-top: 2.66rem;
+        }
+        .kv__inner {
+            min-height: 13.4rem;
+            align-items: flex-start;
+        }
+       .kv__inner .kv-logo {
+            top: 0.96rem;
+            text-align: center;
+        }
+        .kv__inner .kv-logo img {
+            max-width: 3.60644rem;
+        }
+        .kv__inner h1 {
+            font-size: 0.92rem;
+        }
+        .kv__inner .kv-opal-logo{
+          width: fit-content;
+          margin: 0 auto;
+          font-size: 0.76rem;
+          gap: 0.2rem;
+        }
+        .kv__inner .kv-opal-logo-img{
+          width: 2.25rem;
+        }
+        .kv__inner .kv-txt {
+          margin-top: 0.3rem;
+          font-size: 0.36rem;
+        }
+      }
+      /* 视频板块 start */
+      .opal__video-section{
+        padding: 200px 0;
+      }
+      .opal__video-section .opal__video-wrapper video{
+        width: 100%;
+        object-fit: cover;
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        display: block;
+      }
+      .opal__video-section h3{
+         font-family: 'franie-r';
+        max-width: 728px;
+        margin: 48px auto 24px;
+        color: #000;
+        text-align: center;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 1.45;
+      }
+      .opal__video-section .paly__video-wrapper{
+        display: flex;
+        justify-content: center;
+      }
+      .opal__video-section .paly__video-inner{
+        display: flex;
+        font-family: 'franie-r';
+        cursor: pointer;
+        align-items: center;
+        gap: 9px;
+        padding: 8px 12px;
+        border-radius: 24px;
+        border: 2px solid #000;
+        background: #000;
+        color: #FFF;
+        text-align: center;
+        font-size: 13px;
+        font-style: normal;
+        font-weight: 300;
+        line-height: 1.5;
+      }
+      .opal__video-section .play-ico svg {
+        width: 22px;
+        height: 22px;
+       }
+      @media (min-width: 992px) and (max-width: 1450px){
+        .opal__video-section {
+            padding: 160px 0;
+        }
+        .opal__video-section h3 {
+            max-width: 582px;
+            margin: 38px auto 19px;
+            font-size: 13px;
+        }
+        .opal__video-section .paly__video-inner {
+            gap: 7px;
+            padding: 6px 10px;
+            border-radius: 19px;
+            font-size: 10px;
+        }
+        .opal__video-section .play-ico svg{
+         width: 18px;
+         height: 18px;
+        }
+      }
+      @media screen and (max-width: 991px) {
+        .opal__video-section {
+            padding: 1.6rem 0 1.2rem;
+            background: #F5F5F5;
+        }
+        .opal__video-flex{
+          display: flex;
+          flex-direction: column-reverse;
+          gap: 0.96rem;
+        }
+        .opal__video-section .paly__video-wrapper {
+            justify-content: flex-start;
+        }
+        .opal__video-section h3 {
+            max-width: 6.3rem;
+            margin: 0 auto 0.36rem;
+            text-align: left;
+            font-size: 0.26rem;
+        }
+        .opal__video-section .paly__video-inner {
+            align-items: center;
+            gap: 0.08rem;
+            padding: 0.18rem 0.28rem;
+            border-radius:  9.84rem;;
+            border: 1px solid #000;
+            font-size: 0.24rem;
+            line-height: 0.48rem;
+        }
+       .opal__video-section .play-ico svg {
+        width: 0.4rem;
+         height: 0.4rem;
+       }
+      }
+      /* 四大功能板块 */
+      .opal__four-function-section{
+        padding: 0 0 200px;
+      }
+      .four-function-inner{
+        display: flex;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+      .four-function-inner .four-function-item{
+        width: calc(50% - 5px);
+        position: relative;
+      }
+      .four-function-inner .four-function-tle{
+        position: absolute;
+        width: 100%;
+        top: 0;
+        left: 0;
+        z-index: 1;
+        height: 100%;
+       padding: 40px;
+       color: #063773;
+      font-size: 28px;
+      font-style: normal;
+      font-weight: 600;
+      line-height: 1.05;
+      }
+      .four-function-inner .four-function-tle h3{
+        font-family: 'outfit-semibold';
+        max-width: 280px;
+        font-size: 28px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 105%;
+      }
+      .four-function-inner .four-function-color1{
+        color: #063773;
+      }
+      .four-function-inner .four-function-color2{
+        color: #002C46;
+      }
+      .four-function-inner .four-function-color3{
+        color: #324209;
+      }
+      .four-function-inner .four-function-color4{
+        color: #012F50;
+      }
+       @media (min-width: 992px) and (max-width: 1450px){
+         .opal__four-function-section{
+            padding: 0 0 160px;
+          }
+          .four-function-inner{
+            gap: 8px;
+          }
+          .four-function-inner .four-function-item{
+            width: calc(50% - 4px);
+          }
+          .four-function-inner .four-function-tle{
+           padding: 32px;
+           font-size: 22px;
+          }
+          .four-function-inner .four-function-tle h3{
+            max-width: 160px;
+             font-size: 22px;
+          }
+       }
+       @media screen and (max-width: 991px) {
+        .opal__four-function-section {
+              padding: 2rem 0;
+          }
+          .four-function-inner{
+            gap: 0.12rem;
+          }
+           .four-function-inner .four-function-item{
+            width: calc(50% - 0.06rem);
+          }
+          .four-function-inner .four-function-tle{
+           padding: 0.24rem;
+           font-size: 0.32rem;
+          }
+          .four-function-inner .four-function-tle h3{
+            max-width: 2.82rem;
+            font-size: 0.36rem;
+          }
+       }
+       /* 电池容量板块 */
+       .opal__battery-stick{
+            position: relative;
+        height: 220vh;
+       }
+       .opal__battery-section{
+        background: linear-gradient(180deg, #5BC9DA 0%, #E7FCFF 100%);
+        position: sticky;
+        top: 60px;
+        width: 100%;
+        height:calc(100vh - 60px);
+       }
+       .battery__inner {
+        position: relative;
+        display: flex;
+        justify-content: center;
+         --image-aspect-ratio:1.7777777777777777;
+         height: calc(100vh - 60px);
+       }
+        /* .battery__inner::before{
+          content: '';
+          display: block;
+          width: 0;
+          padding-bottom: calc(100 / var(--image-aspect-ratio) * 1%);
+        } */
+       .battery__inner .battery__image-wrapper{
+            display: block;
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            object-fit: cover;
+            z-index: 1;
+       }
+       .battery__inner .battery__image-wrapper img{
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+       }
+       .battery__inner .battery__content-wrapper{
+        position: relative;
+        z-index: 1;
+        text-align: center;
+        max-width: 840px;
+        margin: 0 auto;
+        /* padding-top: 125px; */
+        padding-top: 11%;
+        opacity: 0;
+        transform: translateY(50%);
+       }
+       .battery__inner .battery-subtle{
+        color: #000;
+        font-family: 'DINCond-Black';
+        font-size: 28px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 0.95;
+        margin-bottom: 14px;
+       }
+       .battery__inner .battery-tle{
+        display: inline-flex;
+        justify-content: center;
+        position: relative;
+        color: #000;
+        font-family: 'DINCond-Black';
+        font-size: 72px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 0.95;
+        margin-bottom: 35px;
+       }
+       .battery__inner .battery-tle svg{
+        position: absolute;
+        top: 100%;
+        left: 10px;
+        stroke-dasharray: 400;
+        stroke-dashoffset: 400;
+       }
+        .battery__inner .battery-tle svg.active {
+          animation: draw-line 2s ease forwards 0.5s;
+        }
+       .battery__inner .battery-txt{
+          font-family: 'franie-r';
+        color: #000;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 1.45;
+       }
+        .battery__inner .opal__battery-light-inner{
+          position: absolute;
+          width: 100%;
+          text-align: center;
+          -webkit-text-stroke-width: 1px;
+          -webkit-text-stroke-color: #16506C;
+           font-family: 'DINCond-Black';
+          font-size: 160px;
+          font-style: normal;
+          font-weight: 500;
+          line-height: 95%;
+          color: transparent;
+          top: 50%;
+          left: 0;
+          z-index: -1;
+           overflow: hidden;
+        }
+        .opal__battery-light {
+            display: inline-flex;
+            white-space: nowrap;
+            opacity: 0;
+          }
+          .opal__battery-light.marquee {
+            animation: marqueeScroll 8s linear infinite;
+          }
+          @keyframes marqueeScroll {
+            0% {
+              transform: translateX(0%);
+            }
+            100% {
+              transform: translateX(-50%);
+            }
+          }
+           @media (min-width: 992px) and (max-width: 1450px){
+            .video__container {
+                  max-width: 904px;
+              }
+              .battery__inner .battery__content-wrapper{
+                    max-width: 672px;
+                    padding-top: 100px;
+              }
+              .battery__inner .battery-subtle{
+                font-size: 22px;
+                margin-bottom: 11px;
+              }
+              .battery__inner .battery-tle{
+                    font-size: 58px;
+                margin-bottom: 28px;
+              }
+              .battery__inner .battery-txt{
+                font-size: 13px;
+              }
+              .battery__inner .opal__battery-light-inner{
+                font-size: 128px;
+              }
+              .battery__inner .battery-tle svg{
+                width: 238px;
+              }
+           }
+            @media (min-width: 992px) and (max-height: 760px){
+                  .battery__inner .battery__content-wrapper {
+                    padding-top: 30px;
+                }
+                .battery__inner .battery-subtle {
+                    margin-bottom: 5px;
+                }
+            }
+            @media screen and (max-width: 991px) {
+              .opal__battery-section {
+                background: linear-gradient(180deg, #A8E7F1 0%, #ADF4FF 13.35%, #FFF 42.79%, #EEFDFF 96.53%);
+                  position: static;
+                  height: auto;
+              }
+              .opal__battery-stick{
+                height: auto;
+              }
+              .battery__inner{
+                height: auto;
+                flex-direction: column-reverse;
+              }
+              .battery__inner .battery__image-wrapper{
+                position: static;
+              }
+               .battery__inner .battery__image-wrapper.battery-scale-img{
+                --container-gutter:0.3rem;
+                 padding-inline: var(--container-gutter);
+                margin-bottom: 1.2rem;
+               }
+              .battery__inner .battery__content-wrapper{
+                transform: translateY(0);
+                opacity: 1;
+                text-align: left;
+                padding-top: 1.6rem;
+              }
+              .battery__inner .opal__battery-light-inner{
+                display: none;
+              }
+              .battery__inner .battery-subtle{
+                font-size: 0.4rem;
+                margin-bottom: 0.16rem;
+              }
+              .battery__inner .battery-tle{
+                font-size: 0.88rem;
+                margin-bottom: 0.32rem;
+                max-width: 5rem;
+                line-height: 1.1;
+              }
+              .battery__inner .battery-txt{
+                font-size: 0.26rem;
+                margin-bottom: 0.8rem;
+              }
+              .battery__inner .battery-tle svg{
+                  width: 2.5rem;
+                  top: 37%;
+                  left: 15%;
+              }
+                .battery__inner .battery-tle svg path{
+                  stroke: #FFFF93;
+              }
+            }
+
+
+            /* 浓郁口味板块 */
+            .rich__taste-stick-box{
+              position: relative;
+              height: 320vh;
+            }
+            .rich__taste-stick{
+               top: 60px;
+               position: sticky;
+               width: 100%;
+               height: calc(100dvh - 60px);
+            }
+            .rich__taste-inner{
+              overflow: hidden;
+            }
+            .rich__taste-inner .rivh__taste-image-wrapper{
+              width: 100%;
+                height: 100%;
+            }
+            .rich__taste-inner .rivh__taste-image-wrapper img{
+              width: 100%;
+              height: 100%;
+              object-fit: cover;
+            }
+            .rich__taste-inner .rivh__taste-content-wrapper{
+              position: absolute;
+              width: 50%;
+              height: 100%;
+              top: 0;
+              right: 0;
+            }
+            .rich__taste-inner .rivh__taste-content {
+              /* padding: 60px; */
+              /* padding: 120px 260px 93px 60px; */
+                  padding: 12% 27% 9% 6%;
+              background-color: #000;
+              height: 100%;
+              width: 100%;
+              overflow: hidden;
+            }
+            .rich__taste-inner .rivh__taste-content-fx{
+              padding-left: 40px;
+            }
+             .rich__taste-inner .rivh__taste-subtle{
+              color: #FFF;
+              font-family: 'DINCond-Black';
+              font-size: 28px;
+              font-style: normal;
+              font-weight: 500;
+              line-height: 95%;
+              margin-bottom: 14px;
+             }
+             .rich__taste-inner .rivh__taste-tle{
+              position: relative;
+              color: #FFF;
+              font-family: 'DINCond-Black';
+              font-size: 72px;
+              font-style: normal;
+              font-weight: 500;
+              line-height: 95%;
+              margin-bottom: 36px;
+             }
+             .rich__taste-inner .rivh__taste-tle svg{
+              position: absolute;
+              bottom: -19%;
+              left: 12%;
+              stroke-dasharray: 1000;
+              stroke-dashoffset: 1000;
+             }
+             .rich__taste-inner .rivh__taste-tle.active svg{
+                animation: draw-line 2s ease forwards 1s;
+             }
+             .rich__taste-inner .rivh__taste-txt{
+              color: #FFF;
+              font-family: 'franie-r';
+              font-size: 16px;
+              font-style: normal;
+              font-weight: 500;
+              line-height: 145%;
+              margin-bottom: 80px;
+             }
+             .rich__taste-inner .rivh__taste-table{
+              position: relative;
+             }
+             .rich__taste-inner .rivh__taste-svg {
+              position: absolute;
+              width: 100%;
+              height: 100%;
+              bottom:0;
+              left: 0;
+              stroke-dasharray: 1000;
+              stroke-dashoffset: 1000;
+              fill-opacity: 0;
+             }
+             .rich__taste-inner .table__instruct-inner{
+              position: absolute;
+              right: -5.5%;
+              top: 16%;
+              opacity: 0;
+              transition: opacity 2.5s ease-in-out;
+             }
+             .rich__taste-inner .rivh__taste-chart-txt {
+                font-family: 'franie-r';
+                font-size: 16px;
+                line-height: 1.16;
+                color: #FFF;
+              }
+             .rich__taste-inner .rivh__taste-opal {
+                position: absolute;
+                right: 25%;
+                top: 48%;
+                opacity: 0;
+                transition: opacity 2.5s ease-in-out;
+              }
+              .rich__taste-inner .rivh__taste-other {
+                text-align: center;
+                position: absolute;
+                left: 14%;
+                top: 56%;
+                opacity: 0;
+                transition: opacity 2.5s ease-in-out;
+              }
+              .rich__taste-inner .rivh__taste-table.active .rivh__taste-chart-txt{
+                  opacity: 1;
+                }
+               .rich__taste-inner .table-instruct{
+                display: flex;
+                gap: 15px;
+                align-items: center;
+               }
+                 .rich__taste-inner .table-instruct:not(:last-child){
+                  margin-bottom: 23px;
+                 }
+               .rich__taste-inner .table-instruct-bg{
+              display: block;
+              width: 42px;
+              height: 6px;
+              background-color: #D9F3FF;
+              border-radius: 10px;
+             }
+              .rich__taste-inner .able-instruct-txt {
+                color: #FFF;
+                text-align: center;
+                font-family: 'franie-r';
+                font-size: 14px;
+                font-style: normal;
+                font-weight: 500;
+                line-height: 1.3;
+              }
+              .rich__taste-inner .table-instruct-bg.ye-bg{
+                    background-color: #FAF238;
+              }
+              .rich__draw-inner{
+              position: absolute;
+              width: 100%;
+              height: 100%;
+              top: 0;
+              left: 0;
+              }
+              .rich__draw-inner lazy-video {
+                  display: block;
+                  width: 100%;
+                  height: 100%;
+              }
+              .rich__draw-inner .rich__draw-video-wrapper {
+                width: 100%;
+                object-fit: cover;
+                opacity: 0;
+                height: 100%;
+              }
+              .rich__draw-inner .rich__draw-content-wrapper{
+                position: absolute;
+                width: 100%;
+                height: 100%;
+                top: 0;
+                left: 0;
+                text-align: center;
+                padding: 5.7% 0 2.8%;
+              }
+               .rich__draw-inner .rich__draw-subtle-img{
+                max-width: 327px;
+                margin: 0 auto 20px;
+               }
+                .rich__draw-inner .rich__draw-tle-inner{
+                position: relative;
+               }
+                .rich__draw-inner .rich__draw-content-top{
+        
+                }
+                .rich__draw-inner .rich__draw-tle-img{
+                   max-width: 1273px;
+                  margin: 0 auto;
+                }
+                .rich__draw-inner .rich__draw-tle-svg{
+                  position: absolute;
+                  left: 17%;
+                  bottom: 0;
+                  stroke-dasharray: 800;
+                  stroke-dashoffset: 800;
+                }
+                  .rich__draw-inner .rich__draw-tle-svg.rivh__destoktop-visbile{
+                    display: none;
+                  }
+                .rich__draw-inner .rich__draw-tle-svg.active{
+                  animation: draw-line 2s ease forwards;
+                }
+                 .rich__draw-inner .rich__draw-content-txt{
+                  color: #000;
+                  text-align: center;
+                  font-family: 'franie-r';
+                  font-size: 16px;
+                  font-style: normal;
+                  font-weight: 500;
+                  line-height: 145%;
+                  letter-spacing: -0.3px;
+                  max-width: 840px;
+                  margin: 0 auto;
+                  opacity: 0;
+                }
+                .rich__draw-inner .longer__container{
+                  height: 100%;
+                }
+                .rich__draw-inner .rich__draw-fx{
+                  display: flex;
+                  flex-direction: column;
+                  justify-content: space-between;
+                  height: 100%;
+                }
+                .rich__taste-inner .rivh__taste-table.active .table__instruct-inner{
+                  opacity: 1;
+                }
+                .rich__taste-inner .rivh__taste-table.active .rivh__taste-svg{
+                      animation: draw-line 2s ease forwards;
+                }
+                .rich__taste-inner .rivh__taste-table.active .rivh__taste-svg path{
+                   animation: line-opacity 2s ease forwards;
+                }
+                .rivh__table__destoktop-visbile{
+                  display: none;
+                }
+                @media (min-width: 992px) and (max-width: 1450px){
+                  .rich__taste-inner .rivh__taste-content{
+                    padding: 98px 210px 75px 48px;
+                  }
+                  .rich__taste-inner .rivh__taste-content-fx {
+                      padding-left: 32px;
+                  }
+                  .rich__taste-inner .rivh__taste-subtle {
+                      font-size: 22px;
+                      margin-bottom: 11px;
+                  }
+                  .rich__taste-inner .rivh__taste-tle {
+                      font-size: 58px;
+                      margin-bottom: 29px;
+                  }
+                  .rich__taste-inner .rivh__taste-txt {
+                      font-size: 13px;
+                      margin-bottom: 48px;
+                  }
+                  .rich__taste-inner .rivh__taste-tle svg{
+                    width: 219px;
+                  }
+                  .rich__draw-inner .rich__draw-content-wrapper{
+                    padding: 90px 0 64px;
+                  }
+                  .rich__draw-inner .rich__draw-subtle-img {
+                      max-width: 262px;
+                      margin-bottom: 16px;
+                  }
+                  .rich__draw-inner .rich__draw-tle-img {
+                      max-width: 1018px;
+                  }
+                  .rich__draw-inner .rich__draw-tle-svg{
+                    width: 309px;
+                  }
+                  
+                  .rich__draw-inner .rich__draw-tle-svg.rivh__destoktop-visbile{
+                    display: none;
+                  }
+                  .rich__draw-inner .rich__draw-content-txt {
+                      font-size: 13px;
+                      max-width: 672px;
+                  }
+                }
+                  @media (min-width: 992px) and (max-height: 760px){
+                    .rich__draw-inner .rich__draw-content-wrapper{
+                      padding: 30px 0 20px;
+                    }
+                    .rich__draw-inner .rich__draw-subtle-img {
+                        max-width: 200px;
+                        margin-bottom: 10px;
+                    }
+                    .rich__draw-inner .rich__draw-tle-inner {
+                        max-width: 550px;
+                        margin: 0 auto;
+                    }
+                        .rich__draw-inner .rich__draw-content-txt {
+                        font-size: 10px;
+                        max-width: 672px;
+                    }
+                    .rich__draw-inner .rich__draw-tle-svg {
+                        width: 164px;
+                        left: 13%;
+                       bottom: -36%;
+                    }
+                  }
+                  @media (min-width: 992px) and (max-height: 1000px){
+                    .rich__taste-inner .rivh__taste-content{
+                      padding: 40px 27% 40px 6%;
+                      display: flex;
+                    flex-direction: column;
+                    justify-content: center;
+                    }
+                    .rich__taste-inner .rivh__taste-tle svg{
+                      width: 219px;
+                    }
+                    .rich__taste-inner .rivh__taste-txt{
+                      margin-bottom: 15px;
+                      font-size: 13px;
+                    }
+                    .rich__taste-inner .rivh__taste-subtle{
+                      font-size: 22px;
+                    }
+                    .rich__taste-inner .rivh__taste-tle{
+                       font-size: 58px;
+                    }
+                     .rich__taste-inner .able-instruct-txt {
+                      font-size: 12px;
+                  }
+                  .rich__taste-inner .table-instruct:not(:last-child) {
+                      margin-bottom: 13px;
+                  }
+                  .rich__taste-inner .table-instruct-bg {
+                        width: 36px;
+                        height: 4px;
+                    }
+                    .rich__taste-inner .table-instruct {
+                        gap: 7px;
+                    }
+                  }
+                  @media (min-width: 992px) and (max-height: 760px){
+                    .rich__taste-inner .rivh__taste-content{
+                      padding: 20px 27% 20px 6%;
+                    }
+                     .rich__taste-inner .rivh__taste-subtle {
+                          font-size: 16px;
+                          margin-bottom: 5px;
+                      }
+                          .rich__taste-inner .rivh__taste-tle {
+                          font-size: 42px;
+                          margin-bottom: 20px;
+                      }
+                      .rich__taste-inner .rivh__taste-tle svg {
+                        width: 159px;
+                        bottom: -21%;
+                      }
+                          .rich__taste-inner .rivh__taste-txt {
+                          margin-bottom: 10px;
+                          font-size: 10px;
+                      }
+                      .rich__taste-inner .table-instruct {
+                        gap: 2px;
+                        zoom: 0.8;
+                    }
+                    .rich__taste-inner .table-instruct-bg {
+                        display: block;
+                        width: 20px;
+                        height: 4px;
+                        border-radius: 3px;
+                    }
+                    .rich__taste-inner .able-instruct-txt {
+                        font-size: 5px;
+                        
+                    }
+                    .rich__taste-inner .table-instruct:not(:last-child) {
+                        margin-bottom: 5px;
+                    }
+                    .rich__taste-inner .rivh__taste-content-fx {
+                          padding-left: 23px;
+                      }
+                  }
+                @media screen and (max-width: 991px) {
+                  .rivh__table__destoktop-visbile{
+                  display: block;
+                }
+                .rivh__table__mobile-visbile{
+                  display: none;
+                }
+                  .rich__taste-stick-box{
+                    height: auto;
+                  }
+                  .rich__taste-stick{
+                    position: static;
+                    height: auto;
+                    display: flex;
+                    flex-direction: column;
+                  }
+                  .rich__taste-inner .rivh__taste-content-wrapper{
+                    position: static;
+                    width: 100%;
+                    order: -1;
+                  }
+                  .rich__taste-inner .rivh__taste-chart-txt {
+                    font-size: 0.24rem;
+                  }
+                  .rich__taste-inner .rivh__taste-other {
+                    top: 54%;
+                  }
+                  .rich__taste-inner .rivh__taste-opal {
+                    right: 22%;
+                  }
+                  .rich__taste-inner .table__instruct-inner {
+                    right: 4%;
+                  }
+                  .rich__draw-inner lazy-video {
+                      height: 16rem;
+              }
+                  .rich__draw-inner .rich__draw-video-wrapper{
+                    height: 16rem;
+                    opacity: 1;
+                  }
+                  .rich__draw-inner{
+                    position: relative;
+                  }
+                  .rich__taste-inner .rivh__taste-content{
+                    --container-gutter:0.3rem;
+                    padding: 1.6rem var(--container-gutter) 0.8rem;
+                  }
+                  .rich__taste-inner .rivh__taste-content-fx {
+                      padding-left: 0;
+                  }
+                  .rich__taste-inner .rivh__taste-subtle{
+                    font-size: 0.4rem;
+                    margin-bottom: 0.16rem;
+                      margin-left: 0.3rem;
+                     margin-right: 0.3rem;
+                  }
+                  .rich__taste-inner .rivh__taste-tle{
+                    font-size: 0.88rem;
+                    margin-bottom: 1.1rem;
+                     margin-left: 0.3rem;
+                    margin-right: 0.3rem;
+                  }
+                  .rich__taste-inner .rivh__taste-tle svg{
+                    width: 3.37702rem;
+                    left: 0;
+                    bottom: -32%;
+                  }
+                  .rich__taste-inner .rivh__taste-txt{
+                    font-size: 0.26rem;
+                    margin-bottom: 0;
+                    margin-top: 0.66rem;
+                    padding-left: 0.3rem;
+                    padding-right: 0.3rem;
+                  }
+                  .rich__taste-inner .rivh__taste-image-wrapper1{
+                    --container-gutter:0.3rem;
+                    padding-inline: var(--container-gutter);
+                    background: #000;
+                    padding-bottom: 1.2rem;
+                  }
+                  .rich__draw-inner .rich__draw-content-wrapper{
+                    padding: 1.6rem 0 1.2rem;
+                  }
+                  .rich__draw-inner .rich__draw-subtle-img{
+                    max-width: 4rem;
+                    margin-bottom: 0.2rem;
+                  }
+                  .rich__draw-inner .rich__draw-tle-img{
+                    max-width: 10.87908rem;
+                  }
+                  .rich__draw-inner .rich__draw-content-txt{
+                    opacity: 1;
+                    max-width: 6.3rem;
+                    font-size: 0.26rem;
+                  }
+                  .rich__draw-inner .rich__draw-tle-svg{
+                           width: 2.12466rem;
+                    left: 13%;
+                    bottom: -5%;
+                  }
+                  .rich__draw-inner .rich__draw-tle-svg.rivh__mobile-visbile{
+                    display: none;
+                  }
+                  .rich__draw-inner .rich__draw-tle-svg.rivh__destoktop-visbile{
+                    display: block;
+                  }
+                  .rich__taste-inner .table-instruct:not(:last-child){
+                  margin-bottom: 0.19rem;
+                 }
+                 .rich__taste-inner .table-instruct-bg{
+                  width: 0.42776rem;
+                  height: 0.1rem;
+                 }
+                 .rich__taste-inner .able-instruct-txt{
+                  font-size: 0.13754rem;
+                 }
+                }
+
+                /* 点亮氛围板块 start*/
+                .opal__light-atmosphere-stick-box{
+                  position: relative;
+                  height: 400vh;
+                }
+                .opal__light-atmosphere-stick{
+                  position: sticky;
+                  overflow: hidden;
+                  height: calc(100vh - 60px);
+                  top: 60px;
+                }
+                .atmosphere__container{
+                  max-width: 1527px;
+                  width: 100%;
+                  margin: 0 auto;
+                  padding-inline: var(--container-gutter);
+                }
+                .opal__light-atmosphere-wrapper{
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  position: absolute;
+                  width: 100%;
+                  height: 100%;
+                  top: 0;
+                  left: 0;
+                  text-align: center;
+                  z-index: 1;
+                }
+                .atmosphere__content-wrapper .atmosphere__content-subtle{
+                  color: #AD63D3;
+                  text-align: center;
+                  font-family: 'DINCond-Black';
+                  font-size: 28px;
+                  font-style: normal;
+                  font-weight: 500;
+                  line-height: 95%;
+                }
+                 .atmosphere__content-wrapper .atmosphere__content-tle{
+                  text-align: center;
+                  font-family: 'DINCond-Black';
+                  font-size: 200px;
+                  font-style: normal;
+                  font-weight: 500;
+                  line-height: 95%;
+                  text-transform: uppercase;
+                  margin-bottom: 20px;
+                  color: transparent;
+                 }
+                 .atmosphere__content-wrapper .atmosphere__content-txt{
+                  color: #AD63D3;
+                  text-align: center;
+                  font-family: 'franie-r';
+                  font-size: 16px;
+                  font-style: normal;
+                  font-weight: 500;
+                  line-height: 145%;
+                  max-width: 840px;
+                  margin: 0 auto;
+                 }
+                 .atmosphere__video{
+                  position: relative;
+                  z-index: 1;
+                 }
+                 .atmosphere__video canvas{
+                  width: 100%;
+                  height: 100%;
+                  object-fit: cover;
+                    max-width: 1920px;
+                    margin: 0 auto;
+                    display: block;
+                 }
+                
+                 .atmosphere__content-tle-wrapper{
+                  position: relative;
+                  display: grid;
+                 }
+                 .atmosphere__content-tle {
+                    grid-area: 1 / 1;
+                    clip-path: var(--clip, inset(100% 0% 0% 0%));
+                    transition: clip-path 1s ease;
+                    -webkit-clip-path: var(--clip, inset(100% 0% 0% 0%));
+                    mix-blend-mode: normal;
+                  }
+                  /* 线稿文字始终显示 */
+                  .atmosphere__content-tle.outline {
+                    clip-path: none;
+                    color: transparent;
+                    -webkit-text-stroke-width: 1.5px;
+                    -webkit-text-stroke-color: #AD63D3;
+                    z-index: 4;
+                  }
+                  /* 不同颜色层 */
+                  .atmosphere__content-tle.color1 {
+                    color: #9F5AD1;
+                    /* z-index: 3; */
+                  }
+                  .atmosphere__content-tle.color2 {
+                    color: #9F5AD1;
+                    /* z-index: 2; */
+                  }
+                  .atmosphere__content-tle.color3 {
+                    color: #9F5AD1;
+                    /* z-index: 1; */
+                  }
+                  .atmosphere__content-wrapper{
+                    position: relative;
+                  }
+                   .atmosphere__content-wrapper .atmosphere__content-tag{
+                    display:  flex;
+                    position: absolute;
+                    transition: transform 1.2s cubic-bezier(0.68, -0.55, 0.27, 1.55),opacity 0.8s ease;
+                  }
+                  .atmosphere__content-wrapper .atmosphere__content-tag img{
+                    display: inline-flex;
+                  }
+                  .atmosphere__content-wrapper  .atmosphere__content-tag.atmosphere__content-tag1{
+                    color: #000;
+                    text-align: center;
+                    font-family: 'franie-b';
+                    font-size: 24px;
+                    font-style: normal;
+                      transform: rotate(-6.232deg);
+                      padding: 7px 40px;
+                      border-radius: 100px;
+                     background: #F2DFFF;
+                     top: -7%;
+                  }
+
+                    .atmosphere__content-wrapper  .atmosphere__content-tag.atmosphere__content-tag2{
+                    color: #FFF;
+                    text-align: center;
+                    font-family: 'franie-b';
+                    font-size: 24px;
+                    font-style: normal;
+                     transform: rotate(10.033deg);
+                      padding: 6px 30px;
+                      border-radius: 100px;
+                      background: #000;
+                      right: 0;
+                      bottom: -24%;
+                    }
+                     .atmosphere__content-wrapper  .atmosphere__content-tag.atmosphere__content-tag3{
+                      right: -5%;
+                      top: -20%;
+                       transform: rotate(10.033deg);
+                     }
+                      @media (min-width: 992px) and (max-width: 1450px){
+                        .atmosphere__container{
+                          max-width: 1222px;
+                        }
+                        .atmosphere__content-wrapper .atmosphere__content-tag.atmosphere__content-tag1{
+                              padding: 6px 32px;
+                              border-radius: 80px;
+                              font-size: 14px;
+                        }
+                         .atmosphere__content-wrapper .atmosphere__content-tag.atmosphere__content-tag2{
+                              padding: 5px 24px;
+                              border-radius: 80px;
+                              font-size: 14px;
+                        }
+                        .atmosphere__content-wrapper .atmosphere__content-tag.atmosphere__content-tag3{
+                          max-width: 82px;
+                        }
+                        .atmosphere__content-wrapper .atmosphere__content-subtle{
+                          font-size: 22px;
+                        }
+                        .atmosphere__content-wrapper .atmosphere__content-tle{
+                              font-size: 160px;
+                              margin-bottom: 16px;
+                        }
+                        .atmosphere__content-wrapper .atmosphere__content-txt{
+                          font-size: 13px;
+                          max-width: 672px;
+                        }
+                      }
+                        @media screen and (max-width: 991px) {
+                         .atmosphere__content-wrapper .atmosphere__content-tag.atmosphere__content-tag{
+                          font-size: 0.30058rem;
+                          padding: 0.17rem 0.5rem;
+                         }
+                         .atmosphere__content-wrapper .atmosphere__content-subtle{
+                          font-size: 0.4rem;
+                          margin-bottom: 0.16rem;
+                         }
+                         .atmosphere__content-wrapper .atmosphere__content-tle{
+                         font-size: 1.6rem;
+                          margin-bottom: 0.32rem;
+                         }
+                         .atmosphere__content-wrapper .atmosphere__content-txt{
+                          font-size: 0.26rem;
+                          max-width: 6.3rem;
+                         }
+                          .atmosphere__content-wrapper .atmosphere__content-tag.atmosphere__content-tag1{
+                             top: 130%;
+                          }
+                          .atmosphere__content-wrapper .atmosphere__content-tag.atmosphere__content-tag2{
+                            bottom: -24%;
+                          }
+                         .atmosphere__content-wrapper .atmosphere__content-tag.atmosphere__content-tag3{
+                          max-width:  2rem;
+                            right: auto;
+                          top: -20%;
+                          left: -21%;
+                         }
+                         .atmosphere__video canvas{
+                         }
+                       }
+       /* 电力持久板块 */
+       .opal__power-longer-section{
+        padding: 200px 0 140px;
+        background: #000;
+        text-align: center;
+       }
+       .longer__container{
+        max-width: 1518px;
+        width: 100%;
+        margin: 0 auto;
+        padding-inline: var(--container-gutter);
+       }
+       .opal__power-longer-section .longer__content-wrapper{
+          max-width: 840px;
+          margin: 0 auto;
+       }
+       .opal__power-longer-section .power-subtle{
+        color: #FFF;
+        font-family: 'DINCond-Black';
+        font-size: 28px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 95%;
+        margin-bottom: 14px;
+       }
+        .opal__power-longer-section .power-tle{
+          display: inline-flex;
+          justify-content: center;
+          position: relative;
+          color: #FFF;
+          font-family: 'DINCond-Black';
+          font-size: 72px;
+          font-style: normal;
+          font-weight: 500;
+          line-height: 95%;
+          margin-bottom: 36px;
+        }
+
+        .opal__power-longer-section .power-tle svg {
+            position: absolute;
+            top: 100%;
+            right: 10px;
+        }
+         .opal__power-longer-section .power-txt{
+          color: #FFF;
+          font-family: 'franie-r';
+          font-size: 16px;
+          font-style: normal;
+          font-weight: 500;
+          line-height: 145%;
+          margin-bottom: 40px;
+         }
+         .opal__power-longer-section .power-longer-wrapper{
+          display: flex;
+          gap: 20px;
+          align-items: flex-end;
+         }
+         .opal__power-longer-section .power-longer-wrapper .power-longer-item{
+          flex: 1;
+         }
+         .opal__power-longer-section .power-longer-wrapper video{
+          display: block;
+          width: 100%;
+          object-fit: cover;
+         }
+          .opal__power-longer-section .power-longer-item-txt{
+            color: #FFF;
+            font-family: "franie-s";
+            font-size: 17px;
+            font-style: normal;
+            font-weight: 600;
+            line-height: 165%;
+            margin-top: 30px;
+            text-align: center;
+         }
+         .opal__power-longer-section .power-longer__image-inner{
+              position: relative;
+              overflow: hidden;
+         }
+         .power-longer__image-inner .power-longer__image-wrapper{
+              position: absolute;
+              width: 100%;
+              /* bottom: 0; */
+              left: 0;
+              bottom: -13px;
+         }
+          @media (min-width: 992px) and (max-width: 1450px){
+            .opal__power-longer-section {
+                padding: 160px 0 112px;
+            }
+            .opal__power-longer-section .longer__content-wrapper {
+                max-width: 672px;
+            }
+            .opal__power-longer-section .power-subtle {
+                font-size: 22px;
+                margin-bottom: 11px;
+            }
+            .opal__power-longer-section .power-tle{
+              font-size: 58px;
+              margin-bottom: 29px;
+            }
+            .opal__power-longer-section .power-txt{
+                  font-size: 13px;
+                  margin-bottom: 32px;
+            }
+            .opal__power-longer-section .power-longer-wrapper {
+                  gap: 16px;
+              }
+              .opal__power-longer-section .power-longer-item-txt {
+                  font-size: 14px;
+                  margin-top: 24px;
+              }
+              .opal__power-longer-section .power-tle svg{
+                width: 181px;
+              }
+          }
+        @media screen and (max-width: 991px) {
+          .opal__power-longer-section {
+              padding: 1.6rem 0 1.2rem;
+              --container-gutter: 0.3rem;
+          }
+          .opal__power-longer-section .longer__content-wrapper {
+            width: 6.3rem;
+            text-align: left;
+            margin-left: 0;
+            margin-left: 0.3rem;
+          }
+          .opal__power-longer-section .power-subtle{
+            font-size: 0.4rem;
+            margin-bottom: 0.16rem;
+          }
+          .opal__power-longer-section .power-tle{
+            font-size: 0.88rem;
+            margin-bottom: 0.32rem;
+            line-height: 1.1;
+          }
+          .opal__power-longer-section .power-tle svg{
+            top: 0.8rem;
+            width: 2.2rem;
+            right: 8%;
+          }
+          .opal__power-longer-section .power-txt{
+            font-size: 0.26rem;
+            margin-bottom: -0.4rem;
+          }
+          .opal__power-longer-section .power-longer-wrapper{
+            flex-direction: column;
+            gap: 0.96rem;
+          }
+          .opal__power-longer-section .power-longer-wrapper .power-longer-item:nth-child(2){
+            order: -1;
+          }
+          .opal__power-longer-section .power-longer-item-txt{
+            font-size: 0.28rem;
+            margin-top: 0.32rem;
+          }
+        }
+
+
+
+        /* 风味板块 */
+        .opal__flavor-section{
+          background: #F5F5F5;
+          padding: 200px 0 160px;
+        }
+        .opal__flavor-box{
+          text-align: center;
+        }
+        .opal__flavor-box .opal__flavor-tle{
+              display: inline-flex;
+              justify-content: center;
+              position: relative;
+             color: #000;
+              font-family: 'DINCond-Black';
+              font-size: 72px;
+              font-style: normal;
+              font-weight: 500;
+              line-height: 95%;
+              margin-bottom: 36px;
+              text-align: center;
+        }
+         .opal__flavor-box .opal__flavor-tle svg {
+              position: absolute;
+              top: 100%;
+              right: 8%;
+              animation-delay: 1.2s;
+          }
+          .opal__flavor-box .opal__flavor-txt {
+              color: #000;
+              font-family: 'franie-r';
+              font-size: 16px;
+              font-style: normal;
+              font-weight: 500;
+              line-height: 145%;
+              margin-bottom: 48px;
+          }
+          .opal__flavor-box .opal__flavor-inner{
+                clip-path: inset(0 -5000px 0 0);
+          }
+          .opal__flavor-box .opal__flavor-container{
+            display: flex;
+          }
+          .opal__flavor-box .opal__flavor-container .swiper-slide {
+            display: flex;
+            gap: 16px;
+          }
+
+          .opal__flavor-box .flavor-tabs{
+            display: flex;
+            border-radius: 43px;
+            background: #EBEBEB;
+            padding: 6px;
+            gap: 13px;
+            width: 100%;
+            max-width: 1157px;
+            margin: 0 auto 70px;
+            position: relative;
+          }
+           .opal__flavor-box .flavor-tab{
+            display: flex;
+            z-index: 1;
+            align-items: center;
+            justify-content: center;
+            flex: 1;
+            color: #000;
+             font-family: 'franie-r';
+            font-size: 20px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: 95%;
+            padding: 18px;
+            text-transform: uppercase;
+          }
+          .opal__flavor-box .flavor-tab.active{
+            color: #FFF;
+            font-family: 'franie-s';
+          }
+          .opal__flavor-box .opal__flavor-slide{
+            position: relative;
+            width: 26.8%;
+            flex: 0 0 calc(25% - 16px);
+            max-width: calc(25% - 16px);
+          }
+          .opal__flavor-box .flavor__content-inner{
+            position: relative;
+          }
+          .opal__flavor-box .opal__flavor-top-inner{
+           position: relative;
+          }
+           .opal__flavor-box .opal__flavor-top{
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            padding: 20px 41px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: left;
+          }
+          .opal__flavor-box .opal__flavor-bottom{
+            position: relative;
+          }
+           .opal__flavor-box .opal__flavor-bottom .flavor__txt-bottom{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            padding: 20px;
+            color: #FFF;
+            font-family: 'DINCond-Black';
+            font-size: 28px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: 100%;
+            text-transform: uppercase;
+           }
+          .opal__flavor-box .flavor-star{
+            max-width: 97px;
+            margin-bottom: 20px;
+          }
+          .opal__flavor-box .flavor-star:last-child{
+            margin-bottom: 0;
+          }
+          .opal__flavor-box .flavor__top-txt{
+            color: #000;
+            font-family: 'franie-r';
+            font-size: 16px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: 95%;
+            margin-bottom: 6px;
+          }
+           .opal__flavor-box .flavor-star1{
+            max-width: 16px;
+           }
+          .opal__flavor-box .flavor-star2{
+            max-width: 46px;
+           }
+           .opal__flavor-box .flavor-star3{
+            max-width: 71px;
+           }
+           .opal__flavor-box .flavor-button-inner{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 70px;
+           }
+           .opal__flavor-box .flavor-button-inner .flavor-button-svg.swiper-button-disabled svg circle{
+            opacity: 0.3;
+           }
+            .opal__flavor-box .flavor-button-inner > div{
+              cursor: pointer;
+            }
+            .opal__flavor-box .flavor__img-tag{
+              position: absolute;
+              top: 10px;
+              right: 20px;
+              max-width: 120px;
+              z-index: 1;
+            }
+            .flavor-tab-indicator {
+              position: absolute;
+              left: 0;
+              bottom: 6px;
+              height: calc(100% - 12px);
+              border-radius: 40px;
+              background: black;
+              transition: transform 0.3s ease, width 0.3s ease;
+              will-change: transform, width;
+            }
+          @media (min-width: 992px) and (max-width: 1450px){
+            .opal__flavor-section{
+              padding: 160px 0 128px;
+            }
+            .longer__container{
+                /* max-width: 1215px; */
+            }
+            .opal__flavor-box .opal__flavor-tle{
+              font-size: 58px;
+              margin-bottom: 29px;
+            }
+            .opal__flavor-box .opal__flavor-txt{
+              font-size: 13px;
+              margin-bottom: 38px;
+            }
+            .opal__flavor-box .opal__flavor-tle svg{
+              width: 238px;
+            }
+            .opal__flavor-box .flavor-tabs{
+              border-radius: 34px;
+              padding: 5px;
+              gap: 10px;
+              max-width: 926px;
+              margin-bottom: 56px;
+            }
+            .opal__flavor-box .flavor-tab-indicator{
+              bottom:5px;
+              height: calc(100% - 10px);
+              border-radius: 34px;
+            }
+            .opal__flavor-box .flavor-tab {
+                font-size: 16px;
+                padding: 14px;
+            }
+            .opal__flavor-box .opal__flavor-container .swiper-slide{
+              gap: 13px;
+            }
+            .opal__flavor-box .opal__flavor-slide {
+                flex: 0 0 calc(25% - 13px);
+                max-width: calc(25% - 13px);
+            }
+            .opal__flavor-box .opal__flavor-top{
+                  padding: 16px 32px;
+            }
+            .opal__flavor-box .flavor__top-txt{
+                  font-size: 12px;
+                  margin-bottom: 5px;
+            }
+            .opal__flavor-box .flavor-star{
+              max-width: 77px;
+            }
+            .opal__flavor-box .flavor-star1 {
+                  max-width: 13px;
+              }
+            .opal__flavor-box .flavor-star2 {
+                  max-width: 36px;
+              }
+              .opal__flavor-box .flavor-star3 {
+                  max-width: 56px;
+              }
+             .opal__flavor-box .flavor-star{
+              margin-bottom: 16px;
+              }
+              .opal__flavor-box .opal__flavor-bottom .flavor__txt-bottom{
+                padding: 16px;
+                font-size: 22px;
+              }
+              .opal__flavor-box .flavor__img-tag{
+                max-width: 96px;
+                top: 8px;
+                right: 16px;
+              }
+          }
+          @media screen and (max-width: 991px) {
+            .opal__flavor-section{
+              padding: 1.6rem 0 1rem;
+              --container-gutter: 0.3rem;
+            }
+            .opal__flavor-box {
+                text-align: left;
+            }
+           .opal__flavor-box .opal__flavor-tle{
+              font-size: 0.88rem;
+              margin-bottom: 0.32rem;
+              width: 5.2rem;
+              margin-left: 0;
+              text-align: left;
+              margin-left: 0.3rem;
+            }
+            .opal__flavor-box .opal__flavor-txt{
+              font-size: 0.26rem;
+              margin-bottom: 0.64rem;
+              margin-left: 0.3rem;
+            }
+            .opal__flavor-box .flavor-tabs{
+              margin-bottom: 0;
+              padding: 0.04rem;
+              gap: 0.14rem;
+              border-radius: 0.8rem;
+              max-width: none;
+              position: static;
+            }
+            .flavor-tab-indicator{
+              bottom: 0.04rem;
+              height: calc(100% - 0.08rem);
+              border-radius: 0.8rem;
+            }
+            .opal__flavor-box .flavor-tab{
+              font-size: 0.26rem;
+              padding: 0.277rem 0.2rem;
+              width: 2.28rem;
+              flex: none;
+               flex-shrink: 0;
+            }
+            .opal__flavor-box .opal__flavor-container .swiper-slide{
+              gap: 0.14rem;
+              flex-wrap: wrap;
+            }
+            .opal__flavor-box .opal__flavor-slide {
+                position: relative;
+                width: 50%;
+                flex: 0 0 calc(50% - 0.07rem);
+                max-width: calc(50% - 0.07rem);
+            }
+             .opal__flavor-box .opal__flavor-inner{
+              overflow: hidden;
+            }
+            .opal__flavor-box .flavor__img-tag{
+              width: 1.07864rem;
+              top: 0.12rem;
+              right: 0.24rem;
+            }
+            .opal__flavor-box .opal__flavor-top{
+              padding: 0.24rem;
+            }
+            .opal__flavor-box .flavor__top-txt{
+              font-size: 0.21118rem;
+              margin-bottom: 0.06rem;
+            }
+            .opal__flavor-box .flavor-star{
+              max-width: 1.18256rem;
+             margin-bottom: 0.25rem;
+            }
+            .opal__flavor-box .opal__flavor-bottom .flavor__txt-bottom{
+              font-size: 0.32rem;
+              padding: 0.18rem 0.32rem;
+            }
+            .opal__flavor-box .flavor-star1{
+              max-width: 0.2rem;
+            }
+            .opal__flavor-box .flavor-star2{
+              max-width: 0.56313rem;
+            }
+            .opal__flavor-box .flavor-star3{
+              max-width: 0.87284rem;
+            }
+            .opal__flavor-box .flavor-button-inner{
+              margin-top: 0.48rem;
+            }
+            .flavor-button-inner .flavor-button-svg svg{
+              width: 0.72rem;
+              height: 0.72rem;
+            }
+            .opal__flavor-box .opal__flavor-tle svg {
+              width: 2.99622rem;
+                position: absolute;
+                top: 89%;
+                right: auto;
+                left: 0.63rem;
+            }
+            .opal__flavor-box .flavor-tabs-scroll{
+              position: relative;
+              overflow-x: scroll;
+                margin-bottom: 0.48rem;
+                background: #EBEBEB;
+                border-radius: 0.8rem;
+            }
+            .opal__flavor-box .flavor-tabs-scroll {
+                overflow-x: auto;
+                -ms-overflow-style: none;
+                scrollbar-width: none;
+              }
+
+              .opal__flavor-box .flavor-tabs-scroll::-webkit-scrollbar {
+                display: none;
+              }
+          }
+       /* 参数板块 start*/
+       .opal__parameter-section{
+        padding: 197px 0 223px;
+       }
+       .parameter-container{
+          max-width: 1060px;
+          width: 100%;
+          margin: 0 auto;
+          padding-inline: var(--container-gutter);
+       }
+       .parameter__content-wrapper h4{
+        color: #000;
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 1.35;
+        max-width: 280px;
+       }
+       .parameter__content-wrapper{
+        display: flex;
+        gap: 80px;
+        margin-bottom: 24px;
+       }
+       .parameter__content-wrapper .parameter-cnt-tle{
+        color: #000;
+        font-size: 17px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 1.75;
+        margin-bottom: 10px;
+       }
+        .parameter__content-wrapper .parameter-cnt-p{
+          color: #000;
+          font-size: 15px;
+          font-style: normal;
+          font-weight: 400;
+          line-height: 175%;
+          margin-bottom: 24px;
+       }
+         @media (min-width: 992px) and (max-width: 1450px){
+          .opal__parameter-section{
+            padding: 158px 0 178px;
+          }
+           .parameter-container{
+                max-width: 848px;
+            }
+            .parameter__content-wrapper h4{
+              font-size: 19px;
+              max-width: 224px;
+            }
+            .parameter__content-wrapper{
+              display: flex;
+              gap: 64px;
+              margin-bottom: 19px;
+            }
+            .parameter__content-wrapper .parameter-cnt-tle{
+              font-size: 14px;
+              margin-bottom: 8px;
+            }
+            .parameter__content-wrapper .parameter-cnt-p{
+                font-size: 12px;
+                margin-bottom: 19px;
+            }
+         }
+        @media screen and (max-width: 991px) {
+          .opal__parameter-section {
+              padding: 1.6rem 0 2rem;
+          }
+          .parameter__content-wrapper{
+            flex-direction: column;
+            gap: 0.8rem;
+            margin-bottom: 0.52rem;
+          }
+          .parameter__content-wrapper h4{
+            font-size: 0.48rem;
+            width: 6.3rem;
+          }
+          .parameter__content-wrapper .parameter-cnt-tle{
+            font-size: 0.34rem;
+            margin-bottom: 0.12rem;
+          }
+          .parameter__content-wrapper .parameter-cnt-p{
+            font-size: 0.26rem;
+            margin-bottom: 0.28rem;
+          }
+          .opal__parameter-section .parameter__img-wrapper{
+            margin: 0 -0.4rem;
+          }
+         }
+    </style>
+    <div id="header"></div>
+    <div class="product">
+      <!-- kv板块 -->
+       <kv-banner>
+       <section class="kv-section">
+        <div class="kv__inner">
+          <!-- <div class="kv-logo">
+           <div class="custom__container">
+            <img src="./assets/img/product/opal-20000/1-2.svg" alt="">
+           </div>
+          </div> -->
+          <div class="kv__image-wrapper">
+            <picture class="kv__image-wrapper">
+              <source media="(max-width: 1023px)" srcset="./assets/img/product/opal-20000/english/mob-01-kv.webp">
+              <source media="(min-width: 1024px)" srcset="./assets/img/product/opal-20000/english/01-kv.webp">
+              <img src="assets/img/product/opal-20000/english/01-kv.webp" class="kv-image">
+            </picture>
+          </div>
+          <!-- <div class="custom__container">
+            <div class="kv__text-wrapper">
+              <div class="content-box">
+                <div class="kv-cnt">
+                  <h1 class="kv-opal-logo"><img class="kv-opal-logo-img" src="./assets/img/product/opal-20000/OPAL.svg" alt=""> 20000</h1>
+                  <div class="kv-txt">Spark Like An OPAL</div>
+                </div>
+
+              </div>
+            </div>
+          </div> -->
+        </div>
+       </section>
+       </kv-banner>
+       <!-- 视频板块 -->
+        <section class="opal__video-section">
+          <div class="video__container">
+            <div class="opal__video-flex">
+              <div class="opal__video-wrapper to-top">
+                <lazy-video>
+                   <video src="assets/img/product/opal-20000/2-1.mp4" muted playsinline loop poster="assets/img/product/opal-20000/2-1.webp"></video>
+                </lazy-video>
+              </div>
+              <div class="opal__video-inner to-top" style="transition-delay: 0.2s;">
+                <h3 class="">OPAL 20000 captures the feel of holding a glowing OPAL in your hand. A smooth, long-lasting vaping experience wrapped in a gentle grip, mood-reactive light, and vibrant flavors — like floating through a pastel sky with every puff.</h3>
+                <div class="paly__video-wrapper">
+                  <a href="https://www.youtube.com/watch?v=YKFGiyP43So" class="paly__video-inner video-popup">
+                    <div class="play-txt">Watch the video</div>
+                    <div class="play-ico">
+                      <svg width="" height="" viewBox="0 0 23 22" fill="none">
+                        <circle cx="11.5" cy="11" r="10" stroke="white" stroke-width="2"/>
+                        <path d="M16.2852 10.134C16.9518 10.5189 16.9518 11.4812 16.2852 11.8661L9.85658 15.5776C9.18992 15.9625 8.35658 15.4814 8.35658 14.7116L8.35658 7.28853C8.35658 6.51873 9.18992 6.03761 9.85658 6.42251L16.2852 10.134Z" fill="white"/>
+                      </svg>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- 四大功能板块 -->
+        <section class="opal__four-function-section"> 
+          <div class="video__container">
+            <div class="four-function-inner">
+              <div class="four-function-item to-top">
+                <picture class="four-function__image-wrapper">
+                  <source media="(max-width: 1023px)" srcset="./assets/img/product/opal-20000/mobile_3_1.webp">
+                  <source media="(min-width: 1024px)" srcset="./assets/img/product/opal-20000/3-1.webp">
+                  <img src="assets/img/product/opal-20000/3-1.webp" class="kv-image">
+                </picture>
+                <div class="four-function-tle">
+                 <h3 class="four-function-color1">QUAD MESH,<br/> Intense Flavor </h3>
+               </div>
+              </div>
+              <div class="four-function-item to-top" style="transition-delay: 0.2s;">
+                <picture class="four-function__image-wrapper">
+                  <source media="(max-width: 1023px)" srcset="./assets/img/product/opal-20000/mobile_3_2.webp">
+                  <source media="(min-width: 1024px)" srcset="./assets/img/product/opal-20000/3-2.webp">
+                  <img src="assets/img/product/opal-20000/3-2.webp" class="kv-image">
+                </picture>
+               <div class="four-function-tle">
+                 <h3 class="four-function-color2">COREX 2.0, <br/>Super Consistency</h3>
+               </div>
+              </div>
+              <div class="four-function-item to-top" style="transition-delay: 0.4s;">
+                <picture class="four-function__image-wrapper">
+                  <source media="(max-width: 1023px)" srcset="./assets/img/product/opal-20000/mobile_3_3.webp">
+                  <source media="(min-width: 1024px)" srcset="./assets/img/product/opal-20000/3-3.webp">
+                  <img src="assets/img/product/opal-20000/3-3.webp" class="kv-image">
+                </picture>
+                <div class="four-function-tle">
+                 <h3 class="four-function-color3">Vibe With<br/> Mood Light</h3>
+               </div>
+              </div>
+              <div class="four-function-item to-top" style="transition-delay: 0.6s;">
+                <picture class="four-function__image-wrapper">
+                  <source media="(max-width: 1023px)" srcset="./assets/img/product/opal-20000/mobile_3_4.webp">
+                  <source media="(min-width: 1024px)" srcset="./assets/img/product/opal-20000/3-4.webp">
+                  <img src="assets/img/product/opal-20000/3-4.webp" class="kv-image">
+                </picture>
+                <div class="four-function-tle">
+                 <h3 class="four-function-color4">1000mAh Long-Lasting Battery</h3>
+               </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- 电池容量板块 -->
+         <section>
+          <scroll-battery>
+            <div class="opal__battery-stick">
+              <div class="opal__battery-section">
+                <div class="battery__inner">
+                  <div class="battery__image-wrapper battery-scale-img mobile-to-top">
+                    <picture class="battery__image-wrapper">
+                      <source media="(max-width: 1023px)" srcset="./assets/img/product/opal-20000/mobile_4_1.webp">
+                      <source media="(min-width: 1024px)" srcset="./assets/img/product/opal-20000/4-1.webp">
+                      <img src="assets/img/product/opal-20000/4-1.webp" class="battery-image">
+                    </picture>
+                  </div>
+                  <div class="video__container mobile-to-top">
+                    <div class="battery__content-wrapper">
+                      <div class="battery-subtle">Long-Lasting Capacity </div>
+                      <h3 class="battery-tle">Power longer, Worry Never
+                        <svg width="298" height="31" viewBox="0 0 298 31" fill="none" class="opal20000__battery-svg">
+                          <path d="M3.51104 19.9549C62.0479 0.428808 142.741 2.82938 176.964 5.39812C219.401 8.58336 264.872 18.4932 294.559 27.8963" stroke="#90FFDF" stroke-width="6" stroke-linecap="round"/>
+                        </svg>
+                      </h3>
+                      <div class="battery-txt">With an impressive 20000 puffs and a powerful 1000mAh battery, OPAL 20000 delivers extended endurance and lasting satisfaction.</div>
+                    </div>
+                  </div>
+                  <div class="opal__battery-light-inner">
+                    <div class="opal__battery-light">
+                      <span>20000PUFFS1000mAh</span>
+                      <span>20000PUFFS1000mAh</span>
+                      <span>20000PUFFS1000mAh</span>
+                      <span>20000PUFFS1000mAh</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </scroll-battery>
+         </section>
+         <!-- 浓郁口味板块 -->
+          <section class="rich__taste-section">
+            <taste-scroll-anim>
+            <div class="rich__taste-stick-box">
+              <div class="rich__taste-inner rich__taste-stick">
+                <div class="rivh__taste-image-wrapper rivh__taste-image-wrapper1">
+                  <picture class="rivh__taste-image-wrapper rivh__taste-image-pic mobile-to-top">
+                    <source media="(max-width: 1023px)" srcset="./assets/img/product/opal-20000/mobile_5_1.webp">
+                    <source media="(min-width: 1024px)" srcset="./assets/img/product/opal-20000/5-1.webp">
+                    <img src="assets/img/product/opal-20000/5-1.webp" class="rivh__taste-image">
+                  </picture>
+                </div>
+                <div class="rivh__taste-content-wrapper">
+                  <div class="rivh__taste-content">
+                    <div class="rivh__taste-content-fx mobile-to-top">
+                      <div class="rivh__taste-subtle">COREX 2.0 Heating Technology</div>
+                      <h3 class="rivh__taste-tle">Fresh Flavor </br>Super Consistency
+                        <svg width="274" height="23" viewBox="0 0 274 23" fill="none" class="">
+                          <path d="M3.00037 17.5062C56.15 2.1637 130.338 2.72885 161.852 4.11706C200.929 5.83843 243.004 12.495 270.566 19.0135" stroke="#F0C932" stroke-width="6" stroke-linecap="round"/>
+                        </svg>
+                      </h3>
+                       <div class="rivh__taste-table-wrapper mobile-to-top rivh__table__destoktop-visbile">
+                          <div class="rivh__taste-table">
+                            <img src="assets/img/product/opal-20000/5-3.svg" alt="">
+                            <svg width="669" height="459" viewBox="0 0 669 459" fill="none" class="rivh__taste-svg rivh__taste-svg2">
+                              <path d="M306.874 112.759C236.962 84.4413 113.314 94.1641 42.8534 96.5239L42 405.06H612.841L612.841 292.101C528.398 241.759 376.786 141.076 306.874 112.759Z" fill="url(#paint1_linear_2352_2576)"/>
+                              <path d="M42.4297 94.7386C169.18 92.2891 267.255 96.4302 315.5 118.267C363.745 140.103 528.67 241.421 612.43 291.789" stroke="#FAF238" stroke-width="5.67131"/>
+                              <defs>
+                              <linearGradient id="paint1_linear_2352_2576" x1="318.194" y1="414.254" x2="318.194" y2="93.4589" gradientUnits="userSpaceOnUse">
+                              <stop stop-color="#FFE113"/>
+                              <stop offset="1" stop-color="#FFA75A"/>
+                              </linearGradient>
+                              </defs>
+                            </svg>
+                            <svg width="669" height="459" viewBox="0 0 669 459" fill="none" class="rivh__taste-svg rivh__taste-svg1">
+                              <path d="M145.434 98.2723C104.371 93.8359 52.2854 97.1287 42.4304 97.1284L42.1406 405.183L612.841 405.145V370.933C612.841 370.933 482.145 373.795 425.48 358.211C368.815 342.627 317.896 286.696 283.403 238.41L283.319 238.292C248.81 189.983 186.464 102.705 145.434 98.2723Z" fill="url(#paint1_linear_2223_1929)"/>
+                              <path d="M42.4297 94.7962C52.1924 94.7965 102.09 94 141.846 94C181.603 94 245.73 189.414 279.899 237.963C314.069 286.512 365.595 344.009 421.73 359.678C477.864 375.346 612.93 373.274 612.93 373.274" stroke="white" stroke-width="5.67131"/>
+                              <defs>
+                              <linearGradient id="paint1_linear_2223_1929" x1="288.332" y1="417.386" x2="288.332" y2="96.0685" gradientUnits="userSpaceOnUse">
+                              <stop stop-color="white" stop-opacity="0.68"/>
+                              <stop offset="1" stop-color="#7BBDDC"/>
+                              </linearGradient>
+                              </defs>
+                            </svg>
+                            <div class="rivh__taste-chart-txt rivh__taste-other">ALTERNATIVE<br >
+                              PRODUCTS</div>
+                            <div class="rivh__taste-chart-txt rivh__taste-opal">DOJO <br>OPAL 20000</div>
+                            <div class="table__instruct-inner">
+                            <div class="table-instruct">
+                              <div class="table-instruct-bg ye-bg"></div>
+                              <div class="able-instruct-txt ye-txt">DOJO OPAL 20000</div>
+                            </div>
+                            <div class="table-instruct">
+                              <div class="table-instruct-bg wt-bg"></div>
+                              <div class="able-instruct-txt wt-txt">ALTERNATIVE PRODUCTS</div>
+                            </div>
+                          </div>
+                          </div>
+                        </div>
+                      <div class="rivh__taste-txt">The advanced COREX 2.0 heating technology enhances flavor consistency by 30%, continuously delivering a fresh and true-to-taste experience. Meanwhile, it adjusts the morph mesh grid size for optimal temperature matching, ensuring efficient e-liquid delivery and preventing burnt taste.</div>
+                    </div>
+                    <div class="rivh__taste-table-wrapper rivh__table__mobile-visbile rivh__taste-table-wrapper-pc">
+                      <div class="rivh__taste-table rivh__taste-table-pc">
+                        <img src="assets/img/product/opal-20000/5-3.svg" alt="">
+                        <svg width="669" height="459" viewBox="0 0 669 459" fill="none" class="rivh__taste-svg rivh__taste-svg2">
+                          <path d="M306.874 112.759C236.962 84.4413 113.314 94.1641 42.8534 96.5239L42 405.06H612.841L612.841 292.101C528.398 241.759 376.786 141.076 306.874 112.759Z" fill="url(#paint0_linear_2352_2576)"/>
+                          <path d="M42.4297 94.7386C169.18 92.2891 267.255 96.4302 315.5 118.267C363.745 140.103 528.67 241.421 612.43 291.789" stroke="#FAF238" stroke-width="5.67131"/>
+                          <defs>
+                          <linearGradient id="paint0_linear_2352_2576" x1="318.194" y1="414.254" x2="318.194" y2="93.4589" gradientUnits="userSpaceOnUse">
+                          <stop stop-color="#FFE113"/>
+                          <stop offset="1" stop-color="#FFA75A"/>
+                          </linearGradient>
+                          </defs>
+                        </svg>
+                        <svg width="669" height="459" viewBox="0 0 669 459" fill="none" class="rivh__taste-svg rivh__taste-svg1">
+                          <path d="M145.434 98.2723C104.371 93.8359 52.2854 97.1287 42.4304 97.1284L42.1406 405.183L612.841 405.145V370.933C612.841 370.933 482.145 373.795 425.48 358.211C368.815 342.627 317.896 286.696 283.403 238.41L283.319 238.292C248.81 189.983 186.464 102.705 145.434 98.2723Z" fill="url(#paint0_linear_2223_1929)"/>
+                          <path d="M42.4297 94.7962C52.1924 94.7965 102.09 94 141.846 94C181.603 94 245.73 189.414 279.899 237.963C314.069 286.512 365.595 344.009 421.73 359.678C477.864 375.346 612.93 373.274 612.93 373.274" stroke="white" stroke-width="5.67131"/>
+                          <defs>
+                          <linearGradient id="paint0_linear_2223_1929" x1="288.332" y1="417.386" x2="288.332" y2="96.0685" gradientUnits="userSpaceOnUse">
+                          <stop stop-color="white" stop-opacity="0.68"/>
+                          <stop offset="1" stop-color="#7BBDDC"/>
+                          </linearGradient>
+                          </defs>
+                        </svg>
+
+                        <div class="rivh__taste-chart-txt rivh__taste-other">ALTERNATIVE<br >
+                          PRODUCTS</div>
+                        <div class="rivh__taste-chart-txt rivh__taste-opal">DOJO <br>OPAL 20000</div>
+                        <div class="table__instruct-inner">
+                        <div class="table-instruct">
+                          <div class="table-instruct-bg ye-bg"></div>
+                          <div class="able-instruct-txt ye-txt">DOJO OPAL 20000</div>
+                        </div>
+                        <div class="table-instruct">
+                          <div class="table-instruct-bg wt-bg"></div>
+                          <div class="able-instruct-txt wt-txt">ALTERNATIVE PRODUCTS</div>
+                        </div>
+                      </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="rich__draw-inner">
+                  <lazy-video enable-on="mobile">
+                  <video class="rich__draw-video-wrapper" muted loop playsinline poster="assets/img/product/opal-20000/poster61.webp">
+                      <source src="assets/img/product/opal-20000/6-1.mp4" type="video/mp4">
+                      <source src="assets/img/product/opal-20000/mobile-6-1.mp4" type="video/mp4" media="(max-width: 650px)">
+                  </video>
+                  </lazy-video>
+                    <div class="rich__draw-content-wrapper">
+                      <div class="longer__container">
+                        <div class="rich__draw-fx">
+                          <div class="rich__draw-content-top mobile-to-top">
+                            <img src="assets/img/product/opal-20000/quad_mesh.svg" alt="" class="rich__draw-subtle-img">
+                            <div class="rich__draw-tle-inner">
+                              <img src="assets/img/product/opal-20000/rich_draw.svg" alt=""  class="rich__draw-tle-img">
+                              <svg xmlns="http://www.w3.org/2000/svg" width="386" height="137" viewBox="0 0 386 137" fill="none" class="rivh__mobile-visbile rich__draw-tle-svg">
+                                <path d="M3.29057 133.55C65.7516 65.9581 170.906 30.5797 216.512 18.6318C273.063 3.81641 337.879 0.750113 382.102 4.53075" stroke="#C9FFFB" stroke-width="6" stroke-linecap="round"/>
+                                <path d="M3.29057 133.55C65.7516 65.9581 170.906 30.5797 216.512 18.6318C273.063 3.81641 337.879 0.750113 382.102 4.53075" stroke="#FFE3BA" stroke-width="6" stroke-linecap="round"/>
+                              </svg>
+                             
+                              <svg xmlns="http://www.w3.org/2000/svg" width="107" height="36" viewBox="0 0 107 36" fill="none" class="rich__draw-tle-svg rivh__destoktop-visbile">
+                                <path d="M2.33831 33.9119C19.4685 15.8629 47.756 7.51996 60.0006 4.85621C75.1839 1.55317 92.4883 1.67882 104.254 3.41544" stroke="#FFE3BA" stroke-width="4" stroke-linecap="round"/>
+                              </svg>
+                            </div>
+                          </div>
+                          <div class="rich__draw-content-txt mobile-to-top">
+                           DOJO OPAL 20000 combines an advanced QUAD MESH core with dynamic POWER MODE to ensure powerful flavor burst, bold flavor richness and deeply satisfying vapor throughout its full lifespan.
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                </div>
+              </div>
+            </div>
+            </taste-scroll-anim>
+          </section>
+          <!-- 点亮氛围板块 -->
+           <section class="opal__light-atmosphere-section"> 
+            <atmosphere-scroll-animation>
+            <div class="opal__light-atmosphere-stick-box">
+              <div class="opal__light-atmosphere-stick">
+                <div class="opal__light-atmosphere-wrapper">
+                  <div class="atmosphere__container">
+                     <div class="atmosphere__content-wrapper">
+                      <div class="atmosphere__content-tag atmosphere__content-tag1">E-liquid level</div>
+                      <div class="atmosphere__content-tag atmosphere__content-tag2">Eurprisingly relaxing</div>
+                      <div class="atmosphere__content-tag atmosphere__content-tag3">
+                        <img src="assets/img/product/opal-20000/7-2.svg" alt="" class="atmosphere__content-tag-img">
+                      </div>
+                      <div class="atmosphere__content-subtle">Interacting mood light and triple display</div>
+                      <div class="atmosphere__content-tle-wrapper">
+                        <h3 class="atmosphere__content-tle outline">Light up Your vibe</h3>
+                        <h3 class="atmosphere__content-tle color1">Light up Your vibe</h3>
+                        <h3 class="atmosphere__content-tle color2">Light up Your vibe</h3>
+                        <h3 class="atmosphere__content-tle color3">Light up Your vibe</h3>
+                      </div>
+                      <div class="atmosphere__content-txt">The soft-glow mood light creates a refreshing and smooth vibe to every puff, while the intuitive screen takes care of the details — showing battery, e-liquid level, and adjusted mode.It's simple, smart, and surprisingly relaxing.</div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- canvas 根据滚动绘制不同的图片 -->
+                <div class="atmosphere__video">
+                     <canvas></canvas>
+                </div>
+                
+              </div>
+            </div>
+            </atmosphere-scroll-animation>
+           </section>
+         <!-- 电力持久板块 -->
+          <section class="opal__power-longer-section">
+            <div class="longer__container">
+              <div class="longer__content-wrapper to-top">
+                <div class="power-subtle">Stylish Soft Design</div>
+                  <h3 class="power-tle">
+                   Spark in Your hand
+                    <svg xmlns="http://www.w3.org/2000/svg" width="226" height="25" viewBox="0 0 226 25" fill="none" class="draw-line">
+                    <path d="M3.0013 15.8161C47.1382 1.09333 107.981 2.90337 133.785 4.84021C165.783 7.24189 200.068 14.7139 222.452 21.8039" stroke="#FFC372" stroke-width="6" stroke-linecap="round"/>
+                    <path d="M3.0013 15.8161C47.1382 1.09333 107.981 2.90337 133.785 4.84021C165.783 7.24189 200.068 14.7139 222.452 21.8039" stroke="#D4FF6E" stroke-width="6" stroke-linecap="round"/>
+                    </svg>
+                  </h3>
+                  <div class="power-txt">With one-click mode control, a rounded grip for total comfort, and a vibrant texture panel that radiates youthful energy — it's made for both performance and personality.</div>
+                </div>
+              <div class="power-longer-wrapper">
+                <div class="power-longer-item to-top" style="transition-delay: 0.2s;">
+                  <lazy-video>
+                  <video class="power-longer__image-wrapper" muted loop  playsinline poster="assets/img/product/opal-20000/poster83.webp">
+                    <source src="assets/img/product/opal-20000/8-3.mp4">
+                  </video>
+                  </lazy-video>
+                  <div class="power-longer-item-txt">One-click mode control</div>
+                </div>
+                 <div class="power-longer-item to-top" style="transition-delay: 0.4s;">
+                  <div class="power-longer__image-inner">
+                    <picture class="power-longer__image-wrapper shake-once">
+                      <source media="(max-width: 1023px)" srcset="./assets/img/product/opal-20000/8-1.webp">
+                      <source media="(min-width: 1024px)" srcset="./assets/img/product/opal-20000/8-1.webp">
+                      <img src="assets/img/product/opal-20000/8-1.webp" class="">
+                    </picture>
+                    
+                     <picture class="power-longer__image-wrapper1">
+                      <source media="(max-width: 1023px)" srcset="./assets/img/product/opal-20000/8_1.webp">
+                      <source media="(min-width: 1024px)" srcset="./assets/img/product/opal-20000/8_1.webp">
+                      <img src="assets/img/product/opal-20000/8_1.webp" class="">
+                    </picture>
+                  </div>
+                  <div class="power-longer-item-txt">Comfortable rounded grip</div>
+                </div>
+                <div class="power-longer-item to-top" style="transition-delay: 0.6s;">
+                  <lazy-video>
+                   <video class="power-longer__image-wrapper" muted loop  playsinline poster="assets/img/product/opal-20000/poster84.webp">
+                    <source src="assets/img/product/opal-20000/8-4.mp4">
+                  </video>
+                  </lazy-video>
+                  <div class="power-longer-item-txt">Vibrant texture panel</div>
+                </div>
+              </div>
+
+            </div>
+
+          </section>
+         <!-- 风味板块 -->
+          <section class="opal__flavor-section to-top">
+            <div class="longer__container">
+              <div class="opal__flavor-box">
+                <h3 class="opal__flavor-tle">Indulge in Flavor Diversity
+                  <svg width="298" height="31" viewBox="0 0 298 31" fill="none" class="draw-line">
+                  <path d="M2.99932 19.9549C61.5362 0.428808 142.229 2.82938 176.452 5.39812C218.89 8.58336 264.36 18.4932 294.047 27.8963" stroke="#F0C932" stroke-width="6" stroke-linecap="round"/>
+                </svg>
+                </h3>
+                <div class="opal__flavor-txt">OPAL 20000 offers a wide variety of innovative flavors, ready to match your preference.</div>
+                <flavor-carousel></flavor-carousel>
+              </div>
+            </div>
+          </section>
+         <!-- 参数板块 -->
+          <section class="opal__parameter-section">
+            <div class="parameter-container">
+              <div class="parameter__content-wrapper">
+                <h4 class="font-s-b to-top">ABOUT PACKAGEAND PARAMETERS</h4>
+                <div class="parameter-txt-inner to-top" style="transition-delay: 0.2s;">
+                  <div class="parameter-cnt-tle font-s-b">PACKING LIST</div>
+                  <div class="parameter-cnt-p font-r">
+                    <p>1 x DOJO OPAL 20000 Disposable Kit</p>
+                    <p>1 x Flavor Card</p>
+                  </div>
+                  <div class="parameter-cnt-tle font-s-b">Product Parameters</div>
+                  <div class="parameter-cnt-p font-r">
+                    <p>Size: 102.73* 49.5*29.55mm</p>
+                    <p>Battery Capacity: 1000mAh</p>
+                    <p>Nicotine Strength: 20mg/ml</p>
+                    <p>Charging Port: Type-C，1A</p>
+                    <p>Output Power: ECO Mode/PWR Mode</p>
+                  </div>
+                </div>
+              </div>
+              <div class="parameter__img-wrapper to-top" style="transition-delay: 0.3s;">
+                <picture>
+                    <source media="(max-width: 1023px)" srcset="./assets/img/product/opal-20000/mobile_10_1.webp">
+                    <source media="(min-width: 1024px)" srcset="./assets/img/product/opal-20000/10_1.webp">
+                    <img src="assets/img/product/opal-20000/10_1.webp">
+                </picture>
+              </div>
+            </div>
+          </section>
+    </div>
+
+    <div id="footer"></div>
+
+     <!--<< OPAL 20000 Js >>-->
+    <script src="cdn.jsdelivr.net/npm/gsap%403.12.5/dist/gsap.min.js"></script>
+    <script src="cdn.jsdelivr.net/npm/gsap%403.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis"></script>
+    <!--<< Swiper Slider Js >>-->
+      <script
+      src="cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.js"
+      integrity="sha512-Ysw1DcK1P+uYLqprEAzNQJP+J4hTx4t/3X2nbVwszao8wD+9afLjBQYjz7Uk4ADP+Er++mJoScI42ueGtQOzEA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script src="assets/js/opal-20000/componete67d.js?v=1.3"></script>
+
+    <!--<< All JS Plugins >>-->
+    <script src="assets/js/jquery-3.7.1.min.js"></script>
+    <!--<< Viewport Js >>-->
+    <script src="assets/js/viewport.jquery.js"></script>
+    <!--<< Bootstrap Js >>-->
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <!--<< Nice Select Js >>-->
+    <script src="assets/js/jquery.nice-select.min.js"></script>
+    <!--<< Waypoints Js >>-->
+    <script src="assets/js/jquery.waypoints.js"></script>
+    <!--<< Counterup Js >>-->
+    <script src="assets/js/jquery.counterup.min.js"></script>
+   
+    <!--<< MeanMenu Js >>-->
+    <script src="assets/js/jquery.meanmenu.min.js"></script>
+    <!--<< Magnific Popup Js >>-->
+    <script src="assets/js/jquery.magnific-popup.min.js"></script>
+    <!--<< Wow Animation Js >>-->
+    <script src="assets/js/wow.min.js"></script>
+    <!--<< Circle Progress Js >>-->
+    <script src="assets/js/circle-progress.js"></script>
+    <!--<< Ajax-Mail.js >>-->
+    <script src="assets/js/ajax-mail.js"></script>
+    <!--<< Main.js >>-->
+    <script src="assets/js/layui.js"></script>
+    <script src="assets/js/mainc619.js?v=1.0"></script>
+    <script src="assets/js/init.js"></script>
+    <script src="assets/js/util.js"></script>
+    <script src="../www.vaporesso.com/hubfs/js/2022/pro/lazysizes.min.js"></script>
+  </body>
+
+<!-- Mirrored from www.dojovape.com/opal-20000 by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 07 May 2026 07:49:58 GMT -->
+</html>

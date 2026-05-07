@@ -1,0 +1,879 @@
+<!DOCTYPE html>
+<html ng-app="test" lang="en">
+  <!--<< Header Area >>-->
+
+  
+<!-- Mirrored from www.dojovape.com/liquid/dojoliq by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 07 May 2026 07:51:17 GMT -->
+<head>
+    <!-- ========== Meta Tags ========== -->
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="DOJO LIQUID" />
+    <!-- ======== Page title ============ -->
+    <title>DOJO VAPE - DOJO LIQUID</title>
+    <!--<< Favcion >>-->
+    <link rel="shortcut icon" href="../assets/img/logo/favicon.svg" />
+    <!--<< Bootstrap min.css >>-->
+    <link rel="stylesheet" href="../assets/css/bootstrap.min.css" />
+    <!--<< Font Awesome.css >>-->
+    <link rel="stylesheet" href="../assets/css/font-awesome.css" />
+    <!--<< Animate.css >>-->
+    <link rel="stylesheet" href="../assets/css/animate.css" />
+    <!--<< Magnific Popup.css >>-->
+    <link rel="stylesheet" href="../assets/css/magnific-popup.css" />
+    <!--<< MeanMenu.css >>-->
+    <link rel="stylesheet" href="../assets/css/meanmenu.css" />
+    <!--<< Swiper Bundle.css >>-->
+    <link
+      rel="stylesheet"
+      href="../cdnjs.cloudflare.com/ajax/libs/Swiper/10.1.0/swiper-bundle.min.css"
+      integrity="sha512-1mKT2l92H6btoIkk6fIotzeArJ3G59u/xMsDyBb/XROahx4zpXeXucqzVYssrrK0AHSNjSfe4QVE/loSr85jfA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!--<< Nice Select.css >>-->
+    <link rel="stylesheet" href="../assets/css/nice-select.css" />
+    <link rel="stylesheet" href="../assets/css/layui.css" />
+    <!--<< Main.css >>-->
+    <link rel="stylesheet" href="../assets/css/main7839.css?v=1.2" />
+    <link rel="stylesheet" href="../assets/css/product.css" />
+    <!--<< Style.css >>-->
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+
+  <body>
+    <style>
+      @font-face {
+        font-family: 'Din-Black-Regular';
+        src: url('../index.html') format('opentype');
+      }
+      .dojo-liquid {
+        width: 100%;
+        color: #000;
+        text-align: center;
+      }
+      .liquid-title {
+        width: 840px;
+        margin: 0 auto 48px;
+        font-family: 'DINCond-Black';
+        font-size: 72px;
+        line-height: 68px;
+        font-weight: 500;
+      }
+      .liquid-desc {
+        font-family: 'franie-r';
+        font-size: 16px;
+        line-height: 23px;
+      }
+      .liquid-desc-2 {
+        width: 840px;
+        margin: -16px auto 60px;
+      }
+      .top-banner {
+        width: 100%;
+        height: 840px;
+        padding-top: 116px;
+        text-align: left;
+        color: #070707;
+        background: url('../assets/img/product/dojo-liquid/web/01-kv.webp')
+          no-repeat center;
+        background-size: cover;
+      }
+      .banner-content {
+        width: 1440px;
+        margin: 0 auto;
+        font-family: 'D-DIN-Bold';
+        display: flex;
+        flex-direction: column;
+      }
+      .banner-brand {
+        width: 407px;
+      }
+      .brand-title {
+        margin: 142px 0 24px;
+        font-size: 36px;
+        line-height: 40px;
+      }
+      .title-thin {
+        font-family: 'D-DIN';
+      }
+      .banner-slogan {
+        font-size: 100px;
+        line-height: 100px;
+        letter-spacing: -2px;
+      }
+      .banner-tip {
+        width: fit-content;
+        height: 63px;
+        margin-top: 30px;
+        box-sizing: border-box;
+        padding: 7px 13px 7px 5px;
+        border-radius: 69px;
+        border: 2.25px solid #000;
+        font-family: 'franie-s';
+        font-size: 22px;
+        line-height: 25px;
+        display: flex;
+        align-items: center;
+        gap: 4px;
+      }
+      .banner-tip-icon {
+        width: 50px;
+      }
+      .sales {
+        width: 1050px;
+        margin: 150px auto 0;
+      }
+      .sales .liquid-title {
+        font-size: 56px;
+        line-height: 53px;
+      }
+      .sales-desc {
+        margin: 48px auto 150px;
+      }
+      .sales-list {
+        width: 1050px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      .sales-item {
+        width: 520px;
+        height: 240px;
+        padding: 40px 55px;
+        border-radius: 20px;
+        font-family: 'franie-s';
+        font-size: 22px;
+        line-height: 28px;
+        text-align: left;
+      }
+      .sales-item-1 {
+        background: url('../assets/img/product/dojo-liquid/web/03-1.webp')
+          no-repeat center;
+        background-size: cover;
+      }
+      .sales-item-2 {
+        background: url('../assets/img/product/dojo-liquid/web/03-2.webp')
+          no-repeat center;
+        background-size: cover;
+      }
+      .sales-item-3 {
+        background: url('../assets/img/product/dojo-liquid/web/03-3.webp')
+          no-repeat center;
+        background-size: cover;
+      }
+      .sales-item-4 {
+        background: url('../assets/img/product/dojo-liquid/web/03-4.webp')
+          no-repeat center;
+        background-size: cover;
+      }
+      .sales-item-2 .sales-item-text {
+        color: #fff;
+      }
+      .flavor-intro {
+        width: 100%;
+        margin: 150px auto 0;
+        padding: 160px 0 150px;
+        background-color: #000;
+      }
+      .flavor-intro .liquid-title {
+        width: 900px;
+        color: #fff;
+      }
+      .flavor-intro-list {
+        width: 1096px;
+        margin: 0 auto;
+        padding-top: 12px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+      }
+      .flavor-intro-item {
+        height: 540px;
+        border-radius: 24px;
+      }
+      .intro-pic {
+        width: 680px;
+      }
+      .intro-pic-1 {
+        background: url('../assets/img/product/dojo-liquid/web/04-1.png')
+          no-repeat center;
+        background-size: cover;
+      }
+      .intro-pic-2 {
+        background: url('../assets/img/product/dojo-liquid/web/04-2.png')
+          no-repeat center;
+        background-size: cover;
+      }
+      .intro-block {
+        width: 400px;
+        padding: 93px 50px;
+        text-align: left;
+      }
+      .intro-block-1 {
+        background-color: #c7ff01;
+      }
+      .intro-block-2 {
+        background-color: #6aabff;
+      }
+      .intro-block p {
+        font-family: 'franie-r';
+        font-size: 16px;
+        color: #000;
+        line-height: 23px;
+      }
+      .flavor-display {
+        width: 1086px;
+        margin: 200px auto 0;
+      }
+      .display-list {
+        width: 1086px;
+        margin-top: -48px;
+        display: flex;
+        flex-wrap: wrap;
+        column-gap: 9px;
+      }
+      .display-item {
+        width: 210px;
+        margin-top: 48px;
+      }
+      .display-item p {
+        width: 205px;
+        margin: 16px auto 0;
+        font-family: 'franie-r';
+        font-size: 14px;
+        line-height: 20px;
+      }
+      .tech-intro {
+        margin-top: 208px;
+      }
+      .tech-intro img {
+        max-width: 2560px;
+        margin: 0 auto;
+      }
+      .friedly {
+        margin: 200px auto 0;
+      }
+      .coils-devices {
+        width: fit-content;
+        margin: 0 auto;
+        padding: 20px 44px 0 42px;
+        font-size: 16px;
+        line-height: 23px;
+        display: flex;
+        gap: 60px;
+      }
+      .friedly-item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .coils {
+        width: 705px;
+      }
+      .coils img {
+        width: 542px;
+      }
+      .devices {
+        width: 320px;
+        padding-top: 15px;
+      }
+      .devices img {
+        width: 287px;
+      }
+      .coils-devices p {
+        margin-top: 32px;
+      }
+      /* ABOUT PACKAGE */
+      .package-border {
+        width: 1280px;
+        height: 1px;
+        background-image: linear-gradient(
+          to right,
+          #000 0%,
+          #000 50%,
+          transparent 50%
+        );
+        background-size: 15px 15px;
+        background-repeat: repeat-x;
+        margin: 0 auto 93px;
+      }
+      .package-box {
+        margin: 200px auto 0;
+        padding-bottom: 200px;
+      }
+      .package-content {
+        width: 980px;
+        margin: 0 auto;
+        text-align: left;
+      }
+      .package_container {
+        display: flex;
+      }
+      .package_title {
+        width: 280px;
+        margin-right: 80px;
+        font-family: 'franie-b';
+        font-size: 24px;
+        line-height: 32px;
+      }
+      .package_item {
+        margin-bottom: 24px;
+        font-family: 'franie-r';
+        font-size: 15px;
+        line-height: 26px;
+      }
+      .package_item_title {
+        margin-bottom: 10px;
+        font-family: 'franie-s';
+        font-size: 17px;
+        line-height: 30px;
+      }
+      .package_img_box {
+        position: relative;
+      }
+      .package_img {
+        margin: 24px 0 0;
+      }
+      .hide {
+        display: none;
+      }
+      @media screen and (min-width: 1024px) and (max-width: 1450px) {
+        .banner-content {
+          width: 1024px;
+        }
+        .banner-brand {
+          zoom: 0.8;
+        }
+        .banner-slogan {
+          font-size: 80px;
+          line-height: 80px;
+        }
+        .banner-tip {
+          zoom: 0.8;
+        }
+      }
+      @media screen and (max-width: 1023px) {
+        .liquid-title {
+          width: calc(100vw - 0.8rem);
+          margin: 0 auto 0.8rem;
+          font-size: 0.88rem;
+          line-height: 0.88rem;
+        }
+        .liquid-title-2 {
+          width: calc(100vw - 1.4rem);
+        }
+        .liquid-desc {
+          font-size: 0.26rem;
+          line-height: 0.42rem;
+        }
+        .liquid-desc-2 {
+          width: calc(100vw - 1.4rem);
+          margin: -0.44rem auto 0.8rem;
+        }
+        .top-banner {
+          width: 100%;
+          height: 13.4rem;
+          padding-top: 0.8rem;
+          text-align: center;
+          background: url('../assets/img/product/dojo-liquid/mob/Mob-01-kv.webp')
+            no-repeat center;
+          background-size: cover;
+        }
+        .banner-content {
+          width: fit-content;
+          align-items: center;
+        }
+        .banner-brand {
+          width: 5.04rem;
+        }
+        .brand-title {
+          margin: 0.8rem 0 0.24rem;
+          font-size: 0.36rem;
+          line-height: 0.4rem;
+        }
+        .banner-slogan {
+          font-size: 0.8rem;
+          line-height: 0.8rem;
+          letter-spacing: -0.04rem;
+        }
+        .banner-tip {
+          height: 0.64rem;
+          margin-top: 0.24rem;
+          padding: 0.08rem 0.18rem 0.08rem 0.08rem;
+          border-radius: 0.68rem;
+          border: 0.0224rem solid #000;
+          font-size: 0.22rem;
+          line-height: 0.24rem;
+          display: flex;
+          align-items: center;
+          gap: 4px;
+        }
+        .banner-tip-icon {
+          width: 0.5rem;
+        }
+        .sales {
+          width: calc(100vw - 0.8rem);
+          margin: 1.6rem auto 0;
+        }
+        .sales-desc {
+          width: calc(100vw - 0.8rem);
+          margin: 0.64rem auto 2rem;
+        }
+        .sales-list {
+          width: 100%;
+          gap: 0.1rem;
+        }
+        .sales-item {
+          width: 3.3rem;
+          height: 4rem;
+          padding: 0.24rem;
+          border-radius: 0.26rem;
+          font-size: 0.26rem;
+          line-height: 0.32rem;
+        }
+        .sales-item-1 {
+          background: url('../assets/img/product/dojo-liquid/mob/Mob-03-1.webp')
+            no-repeat center;
+          background-size: cover;
+        }
+        .sales-item-2 {
+          background: url('../assets/img/product/dojo-liquid/mob/Mob-03-2.webp')
+            no-repeat center;
+          background-size: cover;
+        }
+        .sales-item-3 {
+          background: url('../assets/img/product/dojo-liquid/mob/Mob-03-3.webp')
+            no-repeat center;
+          background-size: cover;
+        }
+        .sales-item-4 {
+          background: url('../assets/img/product/dojo-liquid/mob/Mob-03-4.webp')
+            no-repeat center;
+          background-size: cover;
+        }
+        .flavor-intro {
+          width: 100%;
+          margin: 1.6rem auto 0;
+          padding: 1.6rem 0 1.2rem;
+          text-align: left;
+        }
+        .flavor-intro .liquid-title {
+          width: calc(100vw - 1.2rem);
+          color: #fff;
+        }
+        .flavor-intro-list {
+          width: calc(100vw - 0.8rem);
+          padding-top: 0;
+          position: relative;
+          row-gap: 0.32rem;
+        }
+
+        .flavor-intro-item {
+          height: fit-content;
+          border-radius: 0.32rem;
+        }
+        .intro-block {
+          width: 100%;
+          padding: 0;
+          text-align: left;
+        }
+        .intro-block img {
+          width: 100%;
+        }
+        .intro-block p {
+          padding: 0.8rem 0.5rem;
+        }
+        .flavor-display {
+          width: 100%;
+          margin: 1.6rem auto 0;
+          text-align: left;
+        }
+        .flavor-display .liquid-title {
+          letter-spacing: -0.01rem;
+        }
+        .display-list {
+          width: calc(100vw - 0.8rem);
+          margin: 0 auto;
+          padding-top: 0.4rem;
+          column-gap: 0.3rem;
+          row-gap: 0.32rem;
+          text-align: center;
+        }
+        .display-item {
+          width: 3.2rem;
+          margin-top: 0;
+        }
+        .display-item p {
+          width: 2.84rem;
+          height: 0.6rem;
+          margin-top: 0.28rem;
+          font-family: 'franie-r';
+          font-size: 0.24rem;
+          line-height: 0.34rem;
+        }
+        .display-item-long p {
+          width: 3.4rem;
+          margin-left: -0.1rem;
+        }
+        .tech-intro {
+          margin-top: 2rem;
+          text-align: left;
+        }
+        .tech-intro img {
+          margin: 0 auto;
+        }
+        .friedly {
+          margin: 1.6rem auto 0;
+          text-align: left;
+        }
+        .coils-devices {
+          width: fit-content;
+          margin: 0 auto;
+          padding: 0;
+          font-size: 0.28rem;
+          line-height: 0.4rem;
+          flex-direction: column;
+          align-items: center;
+          gap: 1.2rem;
+        }
+        .friedly-item {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+        }
+        .coils {
+          width: 5.94rem;
+        }
+        .coils img {
+          width: 100%;
+        }
+        .devices {
+          width: calc(100vw - 4.36rem);
+          padding-top: 0;
+        }
+        .devices img {
+          width: 100%;
+        }
+        .coils-devices p {
+          margin-top: 0.48rem;
+          text-align: center;
+        }
+        /* ABOUT PACKAGE AND PARAMETERS */
+        .package-border {
+          width: calc(100vw - 1.4rem);
+          height: 0.02rem;
+          margin: 0 auto 1.6rem;
+        }
+        .package-box {
+          margin: 1.6rem auto 0;
+          padding-bottom: 0;
+        }
+        .package-content {
+          width: 100%;
+        }
+        .package_container {
+          width: calc(100vw - 1.4rem);
+          margin: 0 auto;
+          flex-direction: column;
+        }
+        .package_title {
+          width: 5.6rem;
+          margin-right: 0;
+          margin-bottom: 0.8rem;
+          font-size: 0.48rem;
+          line-height: 0.64rem;
+        }
+        .package_item {
+          margin-bottom: 0.28rem;
+          font-size: 0.26rem;
+          line-height: 0.46rem;
+        }
+        .package_item_title {
+          margin-bottom: 0.12rem;
+          font-size: 0.34rem;
+          line-height: 0.6rem;
+        }
+        .package_img {
+          margin: 0.52rem 0 0;
+        }
+      }
+    </style>
+    <div id="header"></div>
+    <div class="product dojo-liquid">
+      <section class="top-banner">
+        <div class="banner-content">
+          <img
+            class="banner-brand"
+            src="../assets/img/public/DOJOLIQ.svg"
+            alt="dojo, powered by vaporesso"
+            class="label"
+          />
+          <div class="brand-title">
+            DOJOLIQ <span class="title-thin">Nic Salts</span>
+          </div>
+          <h2 class="banner-slogan">AWAKEN NATURAL<br />FLAVORS</h2>
+          <div class="banner-tip">
+            <img
+              class="banner-tip-icon"
+              src="../assets/img/product/dojo-liquid/web/germanlogo.svg"
+              alt=""
+            />
+            <p>DESIGNED IN GERMANY</p>
+          </div>
+        </div>
+      </section>
+      <section class="sales">
+        <h2 class="liquid-title">DOJOLIQ</h2>
+        <picture>
+          <source
+            media="(max-width: 1023px)"
+            srcset="../assets/img/product/dojo-liquid/web/02-1.webp"
+          />
+          <source
+            media="(min-width: 1024px)"
+            srcset="../assets/img/product/dojo-liquid/mob/Mob-02.webp"
+          />
+
+          <img
+            class="sales-img"
+            src="../assets/img/product/dojo-liquid/web/02-1.webp"
+            alt=""
+          />
+        </picture>
+        <p class="liquid-desc sales-desc">
+          Premium-Quality E-Liquid for Flavor Lovers.<br />Enjoy rich flavors
+          and a smooth, satisfying vape experience.
+        </p>
+        <div class="sales-list">
+          <div class="sales-item sales-item-3">
+            <p class="sales-item-text">Natural <br class="s-hide" />Flavors</p>
+          </div>
+          <div class="sales-item sales-item-2">
+            <p class="sales-item-text">Premium <br class="s-hide" />Quality</p>
+          </div>
+          <div class="sales-item sales-item-1">
+            <p class="sales-item-text">Coil-Friendly</p>
+          </div>
+          <div class="sales-item sales-item-4">
+            <p class="sales-item-text">Available in <br />10&20 mg/ml</p>
+          </div>
+        </div>
+      </section>
+      <section class="flavor-intro">
+        <h2 class="liquid-title">
+          DESIGNED IN GERMANY, <br class="s-hide" />MASTERING FLAVOR AND QUALITY
+        </h2>
+        <div class="flavor-intro-list">
+          <div class="flavor-intro-item intro-pic intro-pic-1 s-hide"></div>
+          <div class="flavor-intro-item intro-block intro-block-1">
+            <img
+              class="x-hide"
+              src="../assets/img/product/dojo-liquid/mob/Mob-04-1.webp"
+              alt=""
+            />
+            <p>
+              Made with the finest ingredients and crafted by German e-liquid
+              experts, DOJOLIQ ensures exceptional local flavors and
+              uncompromising quality.
+            </p>
+          </div>
+          <div class="flavor-intro-item intro-block intro-block-2">
+            <img
+              class="x-hide"
+              src="../assets/img/product/dojo-liquid/mob/Mob-04-2.webp"
+              alt=""
+            />
+            <p>
+              Manufactured with advanced technology, it strictly adheres to the
+              highest safety and health standards.
+            </p>
+          </div>
+          <div class="flavor-intro-item intro-pic intro-pic-2 s-hide"></div>
+        </div>
+      </section>
+      <section class="flavor-display">
+        <h2 class="liquid-title liquid-title-2">
+          EXQUISITE FLAVORS OF NATURAL
+        </h2>
+        <p class="liquid-desc liquid-desc-2">
+          DOJOLIQ presents an exquisite range of flavors, covering classic
+          flavors to innovative creations, and the list continues to expand.
+          Every puff offers a burst of refreshing, authentic taste that
+          captivates your senses.
+        </p>
+        <div class="display-list">
+          <div class="display-item">
+            <img src="../assets/img/product/dojo-liquid/web/5-1.webp" alt="" />
+            <p>BLUEBERRY ICE</p>
+          </div>
+          <div class="display-item">
+            <img src="../assets/img/product/dojo-liquid/web/5-2.webp" alt="" />
+            <p>TEN TANGERINES</p>
+          </div>
+          <div class="display-item">
+            <img src="../assets/img/product/dojo-liquid/web/5-3.webp" alt="" />
+            <p>BLUEBERRY SOUR RASPBERRY</p>
+          </div>
+          <div class="display-item">
+            <img src="../assets/img/product/dojo-liquid/web/5-4.webp" alt="" />
+            <p>LEMON CHEESECAKE</p>
+          </div>
+          <div class="display-item">
+            <img src="../assets/img/product/dojo-liquid/web/5-5.webp" alt="" />
+            <p>BLACKBERRY LIME</p>
+          </div>
+          <div class="display-item">
+            <img src="../assets/img/product/dojo-liquid/web/5-6.webp" alt="" />
+            <p>GRAPE</p>
+          </div>
+          <div class="display-item">
+            <img src="../assets/img/product/dojo-liquid/web/5-7.webp" alt="" />
+            <p>PEACH</p>
+          </div>
+          <div class="display-item display-item-long">
+            <img src="../assets/img/product/dojo-liquid/web/5-8.webp" alt="" />
+            <p>STRAWBERRY RASPBERRY CHERRY ICE</p>
+          </div>
+          <div class="display-item">
+            <img src="../assets/img/product/dojo-liquid/web/5-9.webp" alt="" />
+            <p>TRIPLE MANGO</p>
+          </div>
+          <div class="display-item">
+            <img src="../assets/img/product/dojo-liquid/web/5-10.webp" alt="" />
+            <p>PINEAPPLE PEACH MANGO</p>
+          </div>
+        </div>
+      </section>
+      <section class="tech-intro">
+        <h2 class="liquid-title liquid-title-2">ALONGSIDE VAPORESSO</h2>
+        <p class="liquid-desc liquid-desc-2">
+          Developed alongside the team behind VAPORESSO, DOJOLIQ undergoes
+          meticulous formulation and testing to ensure you enjoy the optimal
+          vape experience.
+        </p>
+        <picture>
+          <source
+            media="(max-width: 1023px)"
+            srcset="../assets/img/product/dojo-liquid/mob/Mob-06.webp"
+          />
+          <source
+            media="(min-width: 1024px)"
+            srcset="../assets/img/product/dojo-liquid/web/06.jpg"
+          />
+          <img src="../assets/img/product/dojo-liquid/web/06.jpg" />
+        </picture>
+      </section>
+      <section class="friedly">
+        <h2 class="liquid-title liquid-title-2">
+          FRIENDLY WITH ALL <br class="s-hide" />COILS & DEVICES
+        </h2>
+        <p class="liquid-desc liquid-desc-2">
+          Our premium ingredients are specifically formulated to be more
+          coil-friendly, preventing burnt taste, delivering a consistently
+          smooth and long-lasting vaping experience with any available vapes on
+          the market.
+        </p>
+        <div class="coils-devices">
+          <div class="coils-item coils">
+            <img src="../assets/img/product/dojo-liquid/web/07-1.svg" alt="" />
+            <p>All VAPORESSO Series</p>
+          </div>
+          <div class="coils-item devices">
+            <img src="../assets/img/product/dojo-liquid/web/07-2.svg" alt="" />
+            <p>Others</p>
+          </div>
+        </div>
+      </section>
+      <section class="package-box">
+        <div class="package-border"></div>
+        <div class="package-content">
+          <div class="package_container">
+            <div class="package_title">ABOUT PACKAGE AND PARAMETERS</div>
+            <div class="package_list">
+              <div class="package_item">
+                <h4 class="package_item_title">PARAMETERS</h4>
+                <p>Size: 22*72mm</p>
+                <p>E-liquid Capacity: 10ml</p>
+                <p>Nicotine Strength: 10mg/ml; 20mg/ml</p>
+              </div>
+              <div class="package_item">
+                <h4 class="package_item_title">DOJOLIQ KIT</h4>
+                <p>Quantity: 10 pcs per medium box</p>
+                <p>Medium Box Dimensions: 56*135*29mm</p>
+                <p>Quantity: 200 pcs per carton</p>
+                <p>Carton Dimensions: 296*284*192mm</p>
+              </div>
+              <div class="package_item">
+                <h4 class="package_item_title">What's in the box?</h4>
+                <p>1 Dojoliq Bottle</p>
+                <p>1 Flavour Card</p>
+                <p>1 User Manual</p>
+              </div>
+            </div>
+          </div>
+          <div class="package_img_box">
+            <picture>
+              <source
+                media="(max-width: 1023px)"
+                srcset="../assets/img/product/dojo-liquid/mob/Mob-08.webp?v=1.0"
+              />
+              <source
+                media="(min-width: 1024px)"
+                srcset="../assets/img/product/dojo-liquid/web/08.webp?v=1.0"
+              />
+              <img
+                class="center_image_content package_img lazyload"
+                src="../assets/img/product/dojo-liquid/web/08c619.webp?v=1.0"
+                alt="DOJO iMateX 2k package"
+              />
+            </picture>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div id="footer"></div>
+
+    <!--<< All JS Plugins >>-->
+    <script src="../assets/js/jquery-3.7.1.min.js"></script>
+    <!--<< Viewport Js >>-->
+    <script src="../assets/js/viewport.jquery.js"></script>
+    <!--<< Bootstrap Js >>-->
+    <script src="../assets/js/bootstrap.bundle.min.js"></script>
+    <!--<< Nice Select Js >>-->
+    <script src="../assets/js/jquery.nice-select.min.js"></script>
+    <!--<< Waypoints Js >>-->
+    <script src="../assets/js/jquery.waypoints.js"></script>
+    <!--<< Counterup Js >>-->
+    <script src="../assets/js/jquery.counterup.min.js"></script>
+    <!--<< Swiper Slider Js >>-->
+    <script
+      src="../cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.js"
+      integrity="sha512-Ysw1DcK1P+uYLqprEAzNQJP+J4hTx4t/3X2nbVwszao8wD+9afLjBQYjz7Uk4ADP+Er++mJoScI42ueGtQOzEA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <!--<< MeanMenu Js >>-->
+    <script src="../assets/js/jquery.meanmenu.min.js"></script>
+    <!--<< Magnific Popup Js >>-->
+    <script src="../assets/js/jquery.magnific-popup.min.js"></script>
+    <!--<< Wow Animation Js >>-->
+    <script src="../assets/js/wow.min.js"></script>
+    <!--<< Circle Progress Js >>-->
+    <script src="../assets/js/circle-progress.js"></script>
+    <!--<< Ajax-Mail.js >>-->
+    <script src="../assets/js/ajax-mail.js"></script>
+    <!--<< Main.js >>-->
+    <script src="../assets/js/layui.js"></script>
+    <script src="../assets/js/mainc619.js?v=1.0"></script>
+    <script src="../assets/js/init.js"></script>
+    <script src="../assets/js/util.js"></script>
+    <script src="../cdn.jsdelivr.net/npm/gsap%403.12.5/dist/gsap.min.js"></script>
+    <script src="../cdn.jsdelivr.net/npm/gsap%403.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="../../www.vaporesso.com/hubfs/js/2022/pro/lazysizes.min.js"></script>
+  </body>
+
+<!-- Mirrored from www.dojovape.com/liquid/dojoliq by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 07 May 2026 07:51:24 GMT -->
+</html>

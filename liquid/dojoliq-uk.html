@@ -1,0 +1,2662 @@
+<!DOCTYPE html>
+<html ng-app="test" lang="en">
+<!--<< Header Area >>-->
+
+
+<!-- Mirrored from www.dojovape.com/liquid/dojoliq-uk by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 07 May 2026 07:47:58 GMT -->
+<head>
+  <!-- ========== Meta Tags ========== -->
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="DOJO LIQUID" />
+  <!-- ======== Page title ============ -->
+  <title>DOJO VAPE - DOJO LIQUID</title>
+  <!--<< Favcion >>-->
+  <link rel="shortcut icon" href="../assets/img/logo/favicon.svg" />
+  <!--<< Bootstrap min.css >>-->
+  <link rel="stylesheet" href="../assets/css/bootstrap.min.css" />
+  <!--<< Font Awesome.css >>-->
+  <link rel="stylesheet" href="../assets/css/font-awesome.css" />
+  <!--<< Animate.css >>-->
+  <link rel="stylesheet" href="../assets/css/animate.css" />
+  <!--<< Magnific Popup.css >>-->
+  <link rel="stylesheet" href="../assets/css/magnific-popup.css" />
+  <!--<< MeanMenu.css >>-->
+  <link rel="stylesheet" href="../assets/css/meanmenu.css" />
+  <!--<< Swiper Bundle.css >>-->
+  <link rel="stylesheet" href="../cdnjs.cloudflare.com/ajax/libs/Swiper/10.1.0/swiper-bundle.min.css"
+    integrity="sha512-1mKT2l92H6btoIkk6fIotzeArJ3G59u/xMsDyBb/XROahx4zpXeXucqzVYssrrK0AHSNjSfe4QVE/loSr85jfA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!--<< Nice Select.css >>-->
+  <link rel="stylesheet" href="../assets/css/nice-select.css" />
+  <link rel="stylesheet" href="../assets/css/layui.css" />
+  <!--<< Main.css >>-->
+  <link rel="stylesheet" href="../assets/css/main7839.css?v=1.2" />
+  <link rel="stylesheet" href="../assets/css/product.css" />
+  <!--<< Style.css >>-->
+  <link rel="stylesheet" href="../style.css" />
+</head>
+
+<body>
+  <style>
+    .header-main {
+      overflow: hidden;
+    }
+
+    /* 全局样式 */
+    html {
+      scroll-behavior: auto !important;
+    }
+
+    :root {
+      --container-gutter: 40px;
+      --heading-color: #fff;
+      --text-color: #000;
+    }
+
+    lazy-video1,
+    lazy-video,
+    video {
+      display: block;
+    }
+
+    picture {
+      display: block;
+    }
+
+    .custom__container {
+      max-width: 1520px;
+      width: 100%;
+      margin: 0 auto;
+      padding-inline: var(--container-gutter);
+    }
+
+    .video__container {
+      max-width: 1130px;
+      width: 100%;
+      margin: 0 auto;
+      padding-inline: var(--container-gutter);
+    }
+
+    .to-top.appear {
+      will-change: transform, opacity;
+    }
+
+    .to-top {
+      opacity: 0;
+      transform: translateY(20%);
+      transition: transform 1.2s, opacity 1.2s ease-in-out;
+    }
+
+    .to-top.appear {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .blast-x-h3 {
+      color: #000;
+      font-family: 'DINCond-Black';
+      font-size: 56px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 95%;
+      letter-spacing: -0.68px;
+    }
+
+    .blast-x-txt {
+      color: #000;
+      font-family: "franie-r";
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 145%;
+    }
+
+    .pc-break {
+      display: none;
+    }
+
+    .mb-break {
+      display: none;
+    }
+
+    @media screen and (min-width: 992px) {
+      .pc-break {
+        display: initial;
+      }
+    }
+
+    @media (min-width: 992px) and (max-width: 1450px) {
+      :root {
+        --container-gutter: 32px;
+      }
+
+      .blast-x-h3 {
+        font-size: 45px;
+      }
+
+      .blast-x-txt {
+        font-size: 13px;
+      }
+    }
+
+    @media screen and (max-width: 991px) {
+      :root {
+        --container-gutter: 0.4rem;
+      }
+
+      .blast-x-h3 {
+        font-size: 0.88rem;
+      }
+
+      .blast-x-txt {
+        font-size: 0.26rem;
+      }
+
+      .mobile-to-top {
+        opacity: 0;
+        transform: translateY(20%);
+        transition: transform 1.2s, opacity 1.2s ease-in-out;
+      }
+
+      .mobile-opacity {
+        opacity: 0;
+        transition: transform 1.2s ease-in-out;
+      }
+
+      .mobile-to-top.appear {
+        opacity: 1;
+        transform: translateY(0);
+        will-change: transform, opacity;
+      }
+
+      .mobile-opacity.appear {
+        opacity: 1;
+      }
+
+      .mb-break {
+        display: initial;
+      }
+    }
+
+    /* kv板块 start */
+    .kv__inner {
+      position: relative;
+      display: flex;
+      align-items: center;
+      --image-aspect-ratio: 2.2802850356294537;
+    }
+
+    .kv__inner:before {
+      content: '';
+      display: block;
+      width: 0;
+      padding-bottom: calc(100 / var(--image-aspect-ratio) * 1%);
+    }
+
+    .kv-section.kv-destop-840 .kv__inner:before {
+      height: 840px;
+      padding-bottom: 0;
+    }
+
+    .kv__inner .kv__image-wrapper,
+    .kv__inner .kv-image {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      object-fit: cover;
+    }
+
+    .kv__inner .kv-image {}
+
+    .kv__inner .kv__text-wrapper {
+      position: relative;
+      z-index: 1;
+      padding: 30px 0;
+    }
+
+    .kv__inner .kv__text-wrapper .kv-cnt {
+      display: inline-flex;
+      flex-direction: column;
+    }
+
+    .kv__inner .kv-logo {
+      width: 100%;
+      position: absolute;
+      top: 90px;
+      left: 0;
+      z-index: 1;
+    }
+
+    .kv__inner .kv-logo img {
+      /** max-width: 270px; **/
+      max-width: 363px;
+    }
+
+    .kv__inner .content-box {
+      max-width: 500px;
+      color: #070707;
+      margin-top: 110px;
+    }
+
+    .kv__inner h1 {
+      font-family: "D-DIN-Bold";
+      font-size: 100px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: 1;
+      letter-spacing: -2px;
+      margin-top: 24px;
+    }
+
+    .kv__inner .kv-txt {
+      font-family: "D-DIN-Bold";
+      font-size: 36px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: 111%;
+      letter-spacing: normal;
+    }
+
+    .kv__inner .kv-txt span {
+      font-family: 'D-DIN';
+      font-weight: 400;
+    }
+
+    .kv__inner .kv-ins-entry {
+      width: 277px;
+      height: 62px;
+      margin-top: 34px;
+      border-radius: 100px;
+      background-color: #FF2457;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      font-family: 'D-DIN-Bold';
+      font-size: 24px;
+      line-height: 32px;
+      color: #fff;
+    }
+
+    .kv__inner .kv-ins-entry img {
+      width: 32px;
+      height: 32px;
+    }
+
+    @media (min-width: 992px) and (max-width: 1450px) {
+      .kv__inner .kv-logo {
+        top: 72px;
+      }
+
+      .kv__inner .kv-logo img {
+        max-width: 216px;
+      }
+
+      .kv__inner h1 {
+        font-size: 80px;
+        margin-bottom: 21px;
+      }
+
+      .kv__inner .kv-txt {
+        font-size: 34px;
+      }
+
+      .kv__inner .content-box {
+        margin-top: 88px;
+        max-width: 400px;
+      }
+
+    }
+
+    @media screen and (max-width: 991px) {
+      .kv-section.kv-destop-840 .kv__inner:before {
+        height: auto;
+        padding-bottom: calc(100 / var(--image-aspect-ratio) * 1%);
+      }
+
+      .kv__inner .kv__text-wrapper {
+        text-align: center;
+        padding-top: 2.32rem;
+      }
+
+      .kv__inner {
+        min-height: 13.4rem;
+        align-items: flex-start;
+      }
+
+      .kv__inner .kv-logo {
+        top: 0.8rem;
+        text-align: center;
+      }
+
+      .kv__inner .kv-logo img {
+        max-width: 5.03622rem;
+      }
+
+      .kv__inner h1 {
+        font-size: 0.8rem;
+        letter-spacing: -0.02rem;
+        margin-top: 0.24rem;
+      }
+
+      .kv__inner .kv-txt {
+        font-size: 0.36rem;
+      }
+
+      .kv__inner .content-box {
+        max-width: 100%;
+        width: 5.6rem;
+        margin: 0 auto;
+      }
+
+      .kv__inner .kv-ins-entry {
+        width: 3.42rem;
+        height: 0.8rem;
+        margin: 0.24rem auto 0;
+        border-radius: 1.26rem;
+        gap: 0.16rem;
+        font-size: 0.3rem;
+        line-height: 0.4rem;
+      }
+
+      .kv__inner .kv-ins-entry img {
+        width: 0.4rem;
+        height: 0.4rem;
+      }
+    }
+
+    /* 视频板块 start */
+    .opal__video-section {
+      padding: 200px 0 100px;
+    }
+
+    .opal__video-section .opal__video-wrapper video {
+      width: 100%;
+      object-fit: cover;
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      display: block;
+    }
+
+
+    .opal__video-section h2 {
+      font-family: 'DINCond-Black';
+      color: #000;
+      text-align: center;
+      font-size: 56px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 95%;
+      margin-bottom: 48px;
+      letter-spacing: -1px;
+    }
+
+    .opal__video-section .video__txt-md2 {
+      color: #000;
+      text-align: center;
+      font-family: 'franie-r';
+      font-size: 20px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 95%;
+      margin-bottom: 48px;
+    }
+
+    .opal__video-section .video_md3-cnt-box {
+      font-family: 'franie-r';
+      max-width: 728px;
+      margin: 48px auto 24px;
+      color: #000;
+      text-align: center;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 1.5;
+    }
+
+    .opal__video-section .paly__video-wrapper {
+      display: flex;
+      justify-content: center;
+      display: none;
+    }
+
+    .opal__video-section .paly__video-inner {
+      display: flex;
+      font-family: 'franie-r';
+      cursor: pointer;
+      align-items: center;
+      gap: 9px;
+      padding: 8px 12px;
+      border-radius: 24px;
+      border: 2px solid #000;
+      background: #000;
+      color: #FFF;
+      text-align: center;
+      font-size: 13px;
+      font-style: normal;
+      font-weight: 300;
+      line-height: 1.3;
+    }
+
+    .opal__video-section .play-ico svg {
+      width: 22px;
+      height: 22px;
+    }
+
+    .opal__video-section .paly__video-inner:hover {
+      background: #fff;
+      color: #000;
+      border-color: #000;
+    }
+
+    .mb_show {
+      display: none;
+    }
+
+
+    @media (min-width: 992px) and (max-width: 1450px) {
+      .opal__video-section {
+        padding: 160px 0 80px;
+      }
+
+
+      .opal__video-section h2 {
+        font-size: 45px;
+        margin-bottom: 38px;
+      }
+
+      .opal__video-section .video__txt-md2 {
+        font-size: 16px;
+        margin-bottom: 38px;
+      }
+
+      .opal__video-section .video_md3-cnt-box {
+        max-width: 582px;
+        margin: 38px auto 19px;
+        font-size: 13px;
+      }
+
+      .opal__video-section .paly__video-inner {
+        gap: 7px;
+        padding: 6px 10px;
+        border-radius: 19px;
+        font-size: 10px;
+      }
+
+      .opal__video-section .play-ico svg {
+        width: 18px;
+        height: 18px;
+      }
+    }
+
+    @media screen and (max-width: 991px) {
+      .mb_show {
+        display: block;
+      }
+
+      .desk_show {
+        display: none;
+      }
+
+      .opal__video-section {
+        padding: 1.6rem 0 0.8rem;
+      }
+
+      .opal__video-flex {
+        display: flex;
+        flex-direction: column;
+        gap: 0rem;
+      }
+
+      .opal__video-section h2 {
+        font-size: 0.8rem;
+        margin: 0 auto;
+        margin-bottom: 0.6rem;
+        letter-spacing: -0.02rem;
+        text-align: left;
+        width: 6.3rem;
+      }
+
+      .opal__video-section .video__txt-md2 {
+        font-size: 0.32rem;
+        margin-bottom: 0.6rem;
+        text-align: left;
+        line-height: 145%;
+      }
+
+      .opal__video-section .paly__video-wrapper {
+        justify-content: flex-start;
+      }
+
+      .opal__video-section .video_md3-cnt-box {
+        max-width: 100%;
+        width: 6.3rem;
+        margin: 0.8rem auto 0rem;
+        text-align: left;
+        font-size: 0.26rem;
+        line-height: 1.65;
+      }
+
+
+      .opal__video-section .paly__video-inner {
+        align-items: center;
+        gap: 0.08rem;
+        padding: 0.18rem 0.28rem;
+        border-radius: 9.84rem;
+        ;
+        border: 1px solid #000;
+        font-size: 0.24rem;
+        line-height: 0.48rem;
+      }
+
+      .opal__video-section .play-ico svg {
+        width: 0.4rem;
+        height: 0.4rem;
+      }
+    }
+
+    /* 特性模块 start */
+    .feature-grid {
+      padding: 100px 0 200px;
+    }
+
+    .feature-grid-inner {
+      display: grid;
+      grid-template-columns: 4.10fr 3.10fr 3.10fr;
+      grid-template-rows: 2.40fr 2.40fr;
+      gap: 10px;
+    }
+
+    .feature-grid-inner .feature-card {
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      color: #000;
+    }
+
+    .feature-grid-inner .feature-card-1 {
+      grid-area: 1 / 1 / 3 / 2;
+    }
+
+    .feature-grid-inner .feature-card-1 .feature-card-txt {
+      max-width: 259px;
+    }
+
+    .feature-grid-inner .feature-card-2 {
+      grid-area: 1 / 2 / 2 / 4;
+    }
+
+    .feature-grid-inner .feature-card-3 {
+      grid-area: 2 / 2 / 3 / 3;
+    }
+
+    .feature-grid-inner .feature-card-4 {
+      grid-area: 2 / 3 / 3 / 4;
+    }
+
+    .feature-card-cnt {
+      position: absolute;
+      padding: 36px 36px 36px 24px;
+    }
+
+    .feature-card-cnt h3 {
+      font-family: 'outfit-semibold';
+      font-size: 26px;
+      font-weight: 600;
+      line-height: 1.05;
+    }
+
+    .feature-card-bgpic,
+    .feature-card-bgpic img {
+      width: 100%;
+      display: block;
+      border-radius: 20px;
+    }
+
+    @media (min-width: 992px) and (max-width: 1450px) {
+      .feature-grid {
+        padding: 80px 0 160px;
+      }
+
+      .feature-grid-inner {
+        gap: 8px;
+      }
+
+      .feature-card-cnt {
+        padding: 29px 29px 29px 19px;
+      }
+
+      .feature-card-cnt h3 {
+        font-size: 21px;
+      }
+
+      .feature-card-bgpic,
+      .feature-card-bgpic img {
+        border-radius: 16px;
+      }
+    }
+
+    @media screen and (max-width: 991px) {
+      .feature-grid {
+        padding: 0.8rem 0 1.6rem;
+      }
+
+      .feature-grid-inner {
+        gap: 0.1rem;
+        grid-template-columns: 1fr 1fr;
+        aspect-ratio: auto;
+        grid-template-rows: auto auto;
+      }
+
+      .feature-grid-inner .feature-card-1 {
+        grid-column: 1 / 2;
+        grid-row: 1 / 2;
+      }
+
+      .feature-grid-inner .feature-card-2 {
+        grid-column: 2 / 3;
+        grid-row: 1 / 2;
+      }
+
+      .feature-grid-inner .feature-card-3 {
+        grid-column: 1 / 2;
+        grid-row: 2 / 3;
+      }
+
+      .feature-grid-inner .feature-card-4 {
+        grid-column: 2 / 3;
+        grid-row: 2 / 3;
+      }
+
+      .feature-card-cnt {
+        padding: 0.24rem;
+      }
+
+      .feature-card-cnt h3 {
+        font-family: 'franie-r';
+        font-size: 0.26rem;
+        line-height: 1.2;
+      }
+
+      .feature-card-bgpic,
+      .feature-card-bgpic img {
+        border-radius: 0.26122rem;
+      }
+
+      .feature-grid-inner .feature-card-2 .feature-card-cnt {
+        padding-right: 0.4rem;
+      }
+    }
+
+    /* 特性模块 end */
+
+
+
+
+    /* 参数板块 start*/
+    .opal__parameter-section {
+      padding: 200px 0;
+    }
+
+    .parameter-container {
+      max-width: 1060px;
+      width: 100%;
+      margin: 0 auto;
+      padding-inline: var(--container-gutter);
+    }
+
+    .parameter__content-wrapper h4 {
+      color: #000;
+      font-size: 24px;
+      font-style: normal;
+      font-weight: 600;
+      line-height: 1.35;
+      max-width: 280px;
+    }
+
+    .parameter__content-wrapper {
+      display: flex;
+      gap: 80px;
+      margin-bottom: 24px;
+    }
+
+    .parameter__content-wrapper .parameter-cnt-tle {
+      color: #000;
+      font-size: 17px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 1.75;
+      margin-bottom: 10px;
+    }
+
+    .parameter__content-wrapper .parameter-cnt-tle1 {
+      color: #000;
+      font-size: 15px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 175%;
+    }
+
+    .parameter__content-wrapper .parameter-cnt-p {
+      color: #000;
+      font-size: 15px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 175%;
+      margin-bottom: 24px;
+    }
+
+    @media (min-width: 992px) and (max-width: 1450px) {
+      .opal__parameter-section {
+        padding: 160px 0;
+      }
+
+      .parameter-container {
+        max-width: 848px;
+      }
+
+      .parameter__content-wrapper h4 {
+        font-size: 19px;
+        max-width: 224px;
+      }
+
+      .parameter__content-wrapper {
+        display: flex;
+        gap: 64px;
+        margin-bottom: 19px;
+      }
+
+      .parameter__content-wrapper .parameter-cnt-tle {
+        font-size: 14px;
+        margin-bottom: 8px;
+      }
+
+      .parameter__content-wrapper .parameter-cnt-p {
+        font-size: 12px;
+        margin-bottom: 19px;
+      }
+
+      .parameter__content-wrapper .parameter-cnt-tle1 {
+        font-size: 12px;
+      }
+    }
+
+    @media screen and (max-width: 991px) {
+      .parameter-container {
+        --container-gutter: 0;
+      }
+
+      .opal__parameter-section {
+        padding: 1.6rem 0;
+      }
+
+      .parameter__content-wrapper {
+        flex-direction: column;
+        gap: 0.8rem;
+        margin-bottom: 0.8rem;
+        width: 6.1rem;
+        margin-left: auto;
+        margin-right: auto;
+
+      }
+
+      .parameter__content-wrapper h4 {
+        font-size: 0.48rem;
+        max-width: 100%;
+        width: 5.6rem;
+      }
+
+      .parameter__content-wrapper .parameter-cnt-tle {
+        font-size: 0.34rem;
+        margin-bottom: 0.12rem;
+      }
+
+      .parameter__content-wrapper .parameter-cnt-p {
+        font-size: 0.26rem;
+        margin-bottom: 0.28rem;
+      }
+
+      .parameter__content-wrapper .parameter-cnt-tle1 {
+        font-size: 0.26rem
+      }
+
+      .parameter__content-wrapper .parameter-cnt-tle1.parameter-cnt-mbtle1 {
+        font-size: 0.34rem;
+      }
+    }
+
+    /* 参数板块 end*/
+
+
+
+
+
+    /* 特性视觉推广横幅 start */
+
+    .product-showcase {
+      /* background-image: linear-gradient(180deg, var(--_theme---main-bg), var(--_theme---sub-bg)); */
+      width: 100%;
+      position: relative;
+      /* overflow: hidden; */
+    }
+
+    .product-showcase-item {
+      display: flex;
+      justify-content: flex-end;
+      /* position: relative; */
+      width: 100%;
+      /* height: 100vh; */
+      /* overflow: hidden; */
+    }
+
+    .product-showcase-item:nth-child(3) {
+      background: linear-gradient(180deg, #ABFF9C, #FAFFB9);
+    }
+
+    .product-showcase__content {
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 10;
+      width: 100%;
+      max-width: 1090px;
+      padding: 200px 20px 0;
+      height: 100vh;
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      /* justify-content: center; */
+      perspective: 1000px;
+    }
+
+    .product-showcase__content .product-showcase__subtitle {
+      color: #000;
+      font-family: 'DINCond-Black';
+      font-size: 28px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 95%;
+      margin-bottom: 14px;
+    }
+
+    .product-showcase__content h2 {
+      color: #000;
+      font-family: 'DINCond-Black';
+      font-size: 72px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 105.556%;
+      letter-spacing: -1px;
+      margin-bottom: 29px;
+    }
+
+    .product-showcase__content .product-showcase__description {
+      color: #000;
+      font-family: "franie-r";
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 1.45;
+    }
+
+    .product-showcase-item-full .product-showcase__content h2 {
+      color: #FFF;
+    }
+
+    .product-showcase-item-full .product-showcase__description {
+      color: #FFF;
+    }
+
+    .image-content {
+      /* position: absolute; */
+      width: 100%;
+      height: 100%;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .image-content .showcase-pic-logo {
+      position: absolute;
+    }
+
+    .image-content .showcase-pic-logo2 {
+      width: 244px;
+      height: 256px;
+      left: 1%;
+      top: 60%;
+    }
+
+    .image-content .showcase-pic-logo1 {
+      width: 109px;
+      height: 114px;
+      left: 12%;
+      top: 5%;
+      transform: translateY(-50%);
+    }
+
+    .image-content1 {
+      /* position: absolute; */
+      width: 100%;
+      height: 100%;
+      display: flex;
+      inset: 0;
+      max-width: 1706px;
+      padding: 0 20px;
+      margin: 0 auto;
+      /* align-items: center; */
+      justify-content: flex-end;
+    }
+
+    .product-flavours {
+      display: grid;
+      width: 45%;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px 26px;
+      padding-top: 60px;
+    }
+
+    .image-content picture,
+    .image-content picture img {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: cover;
+    }
+
+    .product-showcase__content h2,
+    .product-showcase__content p {
+      width: 49.5%;
+      pointer-events: none;
+      opacity: 0;
+      visibility: hidden;
+
+    }
+
+    .product-showcase__content.active h2,
+    .product-showcase__content.active p {
+      opacity: 1;
+      visibility: visible;
+      transition: opacity 0.8s ease-in-out, visibility 0.8s ease-in-out;
+    }
+
+    .product-flavour-item {
+      position: relative;
+    }
+
+    .product-flavour__content {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .flavour-content__wrapper {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .product-flavour__content .product-showcase__title {
+      color: #FFF;
+      font-family: "Din-Bold";
+      font-size: 28px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: 95%;
+      text-transform: uppercase;
+      max-width: 120px;
+      margin-bottom: auto;
+    }
+
+    .product-flavour__content .flavour-content-li {
+      display: flex;
+      gap: 4px;
+      align-items: center;
+    }
+
+    .product-flavour__content .star-txt {
+      color: #FFF;
+      font-family: "franie-r";
+      font-size: 11px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 1;
+      min-width: 70px;
+    }
+
+    .product-flavour__content .star-box {
+      display: flex;
+    }
+
+    .product-flavour__content .product-flavour-star {
+      width: 9px;
+    }
+
+    .product-flavour__content .star-box {
+      color: #FFF;
+
+      font-family: "franie-r";
+      font-size: 8px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 95%;
+      gap: 2px;
+    }
+
+    .image-content1 .image-content-pic__inner {
+      width: 45%;
+      display: flex;
+      /* align-items: center; */
+      /* padding-top: 200px; */
+      padding-bottom: 130px;
+
+    }
+
+    .image-content1 .image-content-pic1 {
+      width: 87%;
+      height: auto;
+    }
+
+    .image-content1_fo {
+      width: 45%;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      padding-top: 200px;
+      padding-bottom: 150px;
+    }
+
+    .image-content1_fo .image-content1_fo-fx {
+      width: 87%;
+      height: auto;
+      background-color: #FFF;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 0 24px 0;
+      border-radius: 20px;
+    }
+
+    /* .product-flavour-item:nth-child(3n+1) {
+      transform: translateY(230px);
+  }
+  .product-flavour-item:nth-child(3n+3) {
+      transform: translateY(80px);
+  } */
+    .image-content1_fo .image-content1_fo-fx .image-content-pic {
+      width: 70%;
+    }
+
+    .image-content1_fo-fx .image-content1_fo-txt {
+      color: #000;
+      text-align: center;
+      font-family: "franie-r";
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 600;
+      line-height: 1.45;
+      margin-top: 18px;
+    }
+
+    .image-content1_fo-fx .image-content1_fo-txt1 {
+      color: #000;
+      text-align: center;
+      font-family: "franie-r";
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 1.45;
+      margin-top: 18px;
+    }
+
+    .showcase-bg-container {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .product-showcase-wrapper {
+      position: relative;
+      z-index: 1;
+    }
+
+    .showcase-fixed-bg {
+      position: sticky;
+      top: 0;
+      width: 100%;
+      height: 100vh;
+
+      background-image: linear-gradient(var(--_theme---bg-deg, 180deg),
+          var(--_theme---main-bg) var(--_theme---main-stop, 0%),
+          var(--_theme---sub-bg) var(--_theme---sub-stop, 100%));
+    }
+
+    .product-showcase-item:nth-child(1) .image-content {
+      position: relative;
+    }
+
+    .product-showcase-item.product-showcase-item-full .product-showcase__content h2,
+    .product-showcase-item.product-showcase-item-full .product-showcase__content p {
+      width: 58%;
+    }
+
+    .image-content1.product-flavours-animate {
+      padding-top: 200px;
+    }
+
+    .product-showcase-item:nth-child(1) .product-showcase__title {
+      margin-bottom: 36px;
+    }
+
+    @media (min-width: 992px) and (max-width: 1450px) {
+      .product-showcase__content {
+        max-width: 872px;
+        padding: 160px 16px 0;
+        perspective: 800px;
+      }
+
+      .product-showcase__content .product-showcase__subtitle {
+        font-size: 22px;
+        margin-bottom: 11px;
+      }
+
+      .product-showcase__content h2 {
+        font-size: 58px;
+        margin-bottom: 23px;
+      }
+
+      .product-showcase-item:nth-child(1) .product-showcase__title {
+        margin-bottom: 29px;
+      }
+
+      .product-showcase__content .product-showcase__description {
+        font-size: 13px;
+      }
+
+      .image-content1 {
+        max-width: 1365px;
+        padding: 0 16px;
+      }
+
+      .product-flavours {
+        gap: 13px 21px;
+        padding-top: 48px;
+      }
+
+      .product-flavour__content {
+        padding: 13px;
+      }
+
+      .flavour-content__wrapper {
+        gap: 6px;
+      }
+
+      .product-flavour__content .product-showcase__title {
+        font-size: 22px;
+        max-width: 96px;
+      }
+
+      .product-flavour__content .flavour-content-li {
+        gap: 3px;
+      }
+
+      .product-flavour__content .star-txt {
+        font-size: 9px;
+        min-width: 56px;
+      }
+
+      .product-flavour__content .product-flavour-star {
+        width: 7px;
+      }
+
+      .product-flavour__content .star-box {
+        font-size: 6px;
+        gap: 1px;
+      }
+
+      .image-content1 .image-content-pic__inner {
+        /* padding-top: 160px; */
+        padding-bottom: 104px;
+      }
+
+      .image-content1_fo {
+        gap: 16px;
+        padding-top: 160px;
+        padding-bottom: 120px;
+      }
+
+      .image-content1_fo .image-content1_fo-fx {
+        padding: 32px 0 19px 0;
+        border-radius: 16px;
+      }
+
+      /* .product-flavour-item:nth-child(3n+1) {
+      transform: translateY(184px);
+  }
+  .product-flavour-item:nth-child(3n+3) {
+      transform: translateY(64px);
+  } */
+      .image-content1_fo-fx .image-content1_fo-txt {
+        font-size: 13px;
+        margin-top: 14px;
+      }
+
+      .image-content1_fo-fx .image-content1_fo-txt1 {
+        font-size: 13px;
+        margin-top: 14px;
+      }
+
+      .image-content .showcase-pic-logo1 {
+        width: 87px;
+        height: 91px;
+      }
+
+      .image-content .showcase-pic-logo2 {
+        width: 195px;
+        height: 205px;
+      }
+
+      .image-content1.product-flavours-animate {
+        /* padding-top: 160px; */
+      }
+    }
+
+    @media screen and (max-width: 1600px) {
+      .product-flavours {
+        width: 49%;
+      }
+    }
+
+    @media screen and (max-width: 991px) {
+
+      .product-showcase-item {
+        height: auto;
+        justify-content: center;
+        position: relative;
+      }
+
+      .product-showcase__content {
+        padding: 1.2rem 0.7rem 0 0.7rem;
+        height: auto;
+        max-width: 100%;
+        left: 0;
+        width: 100%;
+        transform: translateX(0px);
+      }
+
+      .product-showcase__content h2,
+      .product-showcase__content p {
+        width: 100%;
+      }
+
+      .product-showcase__content .product-showcase__subtitle {
+        font-size: 0.4rem;
+        margin-bottom: 0.24rem;
+      }
+
+      .product-showcase__content h2 {
+        font-size: 0.88rem;
+        margin-bottom: 0.36rem;
+      }
+
+      .product-showcase__content .product-showcase__description {
+        font-size: 0.26rem;
+      }
+
+      .product-showcase-item:nth-child(n+3) {
+        flex-direction: column;
+      }
+
+      .product-showcase-item:nth-child(n+3) .product-showcase__content {
+        position: static;
+      }
+
+      .image-content1 {
+        padding: 0 0.6rem;
+      }
+
+      .product-flavours {
+        width: 100%;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.16rem 0.26rem;
+        padding-top: 0.4rem;
+        padding-bottom: 5rem;
+        padding-top: 3rem;
+        padding-bottom: 0rem;
+      }
+
+      .product-flavour-item:nth-child(3n+1) {
+        transform: translateY(0px);
+      }
+
+      .product-flavour-item:nth-child(3n+3) {
+        transform: translateY(0px);
+      }
+
+      .product-flavour__content {
+        padding: 0.22rem;
+      }
+
+      .product-flavour__content .product-showcase__title {
+        width: 1.7rem;
+        max-width: 100%;
+        font-size: 0.39152rem;
+
+      }
+
+      .flavour-content__wrapper {
+        gap: 0.08rem;
+      }
+
+      .product-flavour__content .flavour-content-li {
+        gap: 0.06rem;
+      }
+
+      .product-flavour__content .star-txt {
+        font-size: 0.15382rem;
+        width: 0.97882rem;
+        min-width: auto;
+      }
+
+      .product-flavour__content .star-box {
+        font-size: 0.11186rem;
+        gap: 0.01rem;
+      }
+
+      .product-flavour__content .product-flavour-star {
+        width: 0.14rem;
+        height: 0.14rem;
+      }
+
+      .image-content1 .image-content-pic__inner {
+        width: 100%;
+        padding-top: 0.8rem;
+        padding-bottom: 0;
+      }
+
+      .image-content1 .image-content-pic1 {
+        width: 100%;
+      }
+
+      .image-content1_fo {
+        width: 100%;
+        gap: 0.19rem;
+        padding-top: 0.8rem;
+        padding-bottom: 1.2rem;
+      }
+
+      .image-content1_fo .image-content1_fo-fx {
+        width: 100%;
+        padding: 0.72rem 0.84428rem 0.48rem 0.84rem;
+        border-radius: 0.32rem;
+      }
+
+      .image-content1_fo .image-content1_fo-fx .image-content-pic {
+        width: 4.61572rem;
+
+      }
+
+      .image-content1_fo-fx .image-content1_fo-txt {
+        font-size: 0.28rem;
+        margin-top: 0.28rem;
+      }
+
+      .product-showcase-item-full .product-showcase__content h2,
+      .product-showcase-item-full .product-showcase__description {
+        color: #000;
+
+      }
+
+      .product-showcase-item.product-showcase-item-full .product-showcase__content h2,
+      .product-showcase-item.product-showcase-item-full .product-showcase__content p {
+        width: 100%;
+      }
+
+      .product-showcase-item.product-showcase-item-full .image-content {
+        margin-top: 0.8rem;
+      }
+
+      .image-content .showcase-pic-logo1 {
+        width: 0.72rem;
+        height: 0.74rem;
+        left: 2.24rem;
+        top: 0rem;
+        transform: none;
+      }
+
+      .image-content .showcase-pic-logo2 {
+        width: 1.58rem;
+        height: 1.66rem;
+        left: 0.4rem;
+        top: 70%;
+      }
+
+      /* .product-flavour-item:nth-child(2n+1) {
+              transform: translateY(1rem);
+  } */
+      .product-showcase-item:nth-child(3) .image-content1 {
+        padding: 0 0.3rem;
+      }
+
+      .product-showcase-item:nth-child(4) {
+        padding-bottom: 1.18rem;
+      }
+
+      .image-content1.product-flavours-animate {
+        padding-top: 0;
+      }
+
+      .product-showcase-item:nth-child(1) .product-showcase__title {
+        margin-bottom: 0.36rem;
+      }
+
+      .product-showcase-item:nth-child(4) .product-showcase__content {
+        padding-top: 0;
+      }
+    }
+
+
+
+
+    @media (min-width: 992px) {
+      .product-flavours {
+        grid-auto-flow: row dense;
+      }
+
+      .product-flavour-item:nth-child(-n+6) {
+        grid-column: 1;
+      }
+
+      .product-flavour-item:nth-child(n+7):nth-child(-n+14) {
+        grid-column: 2;
+      }
+
+      .product-flavour-item:nth-child(n+15) {
+        grid-column: 3;
+      }
+    }
+
+    /* 特性视觉推广横幅 end */
+
+
+    .liq-scall-img {
+      position: relative;
+      background: #E0FFA8;
+      height: 150vh;
+    }
+
+    .liq-scall-img-inner {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: sticky;
+      top: 0;
+      height: 100vh;
+    }
+
+    .liq-scall-img-inner .scall-img-cnt {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+      display: flex;
+      align-items: center;
+    }
+
+    .liq-scall-img-inner .liq-scall-container {
+      max-width: 1090px;
+      padding: 0 20px;
+      margin: 0 auto;
+    }
+
+    .liq-scall-img-inner h2 {
+      color: #fff;
+      font-family: 'DINCond-Black';
+      font-size: 72px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 105.556%;
+      letter-spacing: -1px;
+      margin-bottom: 36px;
+      width: 56%;
+    }
+
+    .liq-scall-img-inner p {
+      color: #fff;
+      font-family: "franie-r";
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 1.45;
+      width: 56%;
+    }
+
+    .liq-scall-img .image-content-pic img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    @media (min-width: 992px) and (max-width: 1450px) {
+      .liq-scall-img-inner .liq-scall-container {
+        max-width: 872px;
+        padding: 0 16px;
+      }
+
+      .liq-scall-img-inner h2 {
+        font-size: 58px;
+        margin-bottom: 29px;
+      }
+
+      .liq-scall-img-inner p {
+        font-size: 13px;
+      }
+    }
+
+    @media screen and (max-width: 991px) {
+      .liq-scall-img-inner h2 {
+        font-size: 0.88rem;
+        margin-bottom: 0.36rem;
+        width: 100%;
+        color: #000;
+      }
+
+      .liq-scall-img-inner p {
+        font-size: 0.26rem;
+        width: 100%;
+        color: #000;
+      }
+
+      .liq-scall-img {
+        height: auto;
+      }
+
+      .liq-scall-img-inner {
+        height: auto;
+        position: static;
+        flex-direction: column;
+      }
+
+      .liq-scall-img-inner .scall-img-cnt {
+        position: static;
+      }
+
+      .liq-scall-img-inner .liq-scall-container {
+        padding: 1.2rem 0.7rem 0.8rem;
+      }
+    }
+  </style>
+  <div id="header"></div>
+  <div class="product">
+    <!-- kv板块 -->
+    <kv-banner>
+      <section class="kv-section kv-destop-840">
+        <div class="kv__inner">
+          <div class="kv-logo">
+            <div class="custom__container">
+              <!-- <img src="../assets/img/2026/liq-uk/1-2.svg" alt="Logo"> -->
+              <img src="../assets/img/public/DOJOLIQ.svg" alt="Logo">
+            </div>
+          </div>
+          <div class="kv__image-wrapper">
+            <picture class="kv__image-wrapper">
+              <source media="(max-width: 1023px)" srcset="../assets/img/2026/liq-uk/Mob-01-1.webp?v=0.1">
+              <source media="(min-width: 1024px)" srcset="../assets/img/2026/liq-uk/01-1.webp">
+              <img src="../assets/img/2026/liq-uk/01-1.webp" class="kv-image">
+            </picture>
+          </div>
+          <div class="custom__container">
+            <div class="kv__text-wrapper">
+              <div class="content-box">
+                <div class="kv-cnt">
+                  <div class="kv-txt">DOJOLIQ <span>Nic Salts</span></div>
+                  <h1 class="">Real Flavour Done Right</h1>
+                  <a class="kv-ins-entry" href="https://www.instagram.com/p/DXLq3oDEpMH/" target="_blank"><img
+                      src="../assets/img/2026/liq-uk/INS.svg" alt="Instagram">TESTER WANTED</a>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </kv-banner>
+    <!-- 视频板块 -->
+    <section class="opal__video-section">
+      <div class="video__container">
+        <div class="opal__video-flex">
+          <div class="opal__video-wrapper to-top">
+            <h2>Get to Know DOJOLIQ</h2>
+            <!-- <div class="video_md3-cnt-box mb_show">
+              <div class="md3-cnt-box-txt">DOJOLIQ is a new e-liquid brand powered by VAPORESSO, created to deliver high-quality, great-tasting flavours for everyday MTL use. With natural extraction and a carefully balanced aroma–sweetness profile, it offers clean, well-defined flavour with controlled intensity and a smooth finish. Developed alongside leading MTL systems like XROS and refined through real-world testing, DOJOLIQ performs consistently across devices — from the first puff to the last.</div>
+            </div> -->
+            <!-- <lazy-video>
+                   <video src="./assets/img/product/blast-30k/03-2.mp4" muted playsinline loop poster="./assets/img/product/blast-30k/02-1.webp"></video>
+                </lazy-video> -->
+            <picture class="opal__pic-wrapper">
+              <source media="(max-width: 1023px)" srcset="../assets/img/2026/liq-uk/Mob-02-1.webp">
+              <source media="(min-width: 1024px)" srcset="../assets/img/2026/liq-uk/02-1.webp">
+              <img src="../assets/img/2026/liq-uk/02-1.webp" class="">
+            </picture>
+          </div>
+          <div class="opal__video-inner to-top" style="transition-delay: 0.2s;">
+            <div class="video_md3-cnt-box">
+              <div class="md3-cnt-box-txt">DOJOLIQ is a new e-liquid brand powered by VAPORESSO, created to deliver
+                high-quality, great-tasting flavours for everyday MTL use. With natural extraction and a carefully
+                balanced aroma–sweetness profile, it offers clean, well-defined flavour with controlled intensity and a
+                smooth finish. Developed alongside leading MTL systems like XROS and refined through real-world testing,
+                DOJOLIQ performs consistently across devices — from the first puff to the last.</div>
+
+            </div>
+            <div class="paly__video-wrapper">
+              <a href="https://www.youtube.com/watch?v=J0_kMRl56Ho" class="paly__video-inner video-popup">
+                <div class="play-txt">Watch the video</div>
+                <div class="play-ico">
+                  <svg width="23" height="22" viewBox="0 0 23 22" fill="none">
+                    <circle cx="11.5" cy="11" r="10" stroke="currentColor" stroke-width="2" />
+                    <path
+                      d="M16.2852 10.134C16.9518 10.5189 16.9518 11.4812 16.2852 11.8661L9.85658 15.5776C9.18992 15.9625 8.35658 15.4814 8.35658 14.7116L8.35658 7.28853C8.35658 6.51873 9.18992 6.03761 9.85658 6.42251L16.2852 10.134Z"
+                      fill="currentColor" />
+                  </svg>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 特性模块 -->
+    <div class="feature-grid">
+      <div class="video__container">
+        <div class="feature-grid-inner">
+          <div class="feature-card feature-card-1 to-top">
+            <div class="feature-card-cnt">
+              <h3>Naturally Extracted,</br> High Flavour Reproduction</h3>
+            </div>
+            <picture class="feature-card-bgpic">
+              <source media="(max-width: 1023px)" srcset="../assets/img/2026/liq-uk/Mob-03-1.webp">
+              <source media="(min-width: 1024px)" srcset="../assets/img/2026/liq-uk/03-1.webp">
+              <img src="../assets/img/2026/liq-uk/03-1.webp" class="">
+            </picture>
+          </div>
+          <div class="feature-card feature-card-2 to-top" style="transition-delay: 0.1s;">
+            <div class="feature-card-cnt">
+              <h3>Aroma and Sweet Sync, </br> Intense and Smooth</h3>
+            </div>
+            <picture class="feature-card-bgpic">
+              <source media="(max-width: 1023px)" srcset="../assets/img/2026/liq-uk/Mob-03-2.webp">
+              <source media="(min-width: 1024px)" srcset="../assets/img/2026/liq-uk/03-2.webp">
+              <img src="../assets/img/2026/liq-uk/03-2.webp" class="">
+            </picture>
+          </div>
+          <div class="feature-card feature-card-3 to-top" style="transition-delay: 0.2s;">
+            <div class="feature-card-cnt">
+              <h3>Available in </br> 10/20mg</h3>
+            </div>
+            <picture class="feature-card-bgpic">
+              <source media="(max-width: 1023px)" srcset="../assets/img/2026/liq-uk/Mob-03-3.webp">
+              <source media="(min-width: 1024px)" srcset="../assets/img/2026/liq-uk/03-3.webp">
+              <img src="../assets/img/2026/liq-uk/03-3.webp" class="">
+            </picture>
+          </div>
+          <div class="feature-card feature-card-4 to-top" style="transition-delay: 0.3s;">
+            <div class="feature-card-cnt">
+              <h3>20 Exquiste </br> Flavours</h3>
+            </div>
+            <picture class="feature-card-bgpic">
+              <source media="(max-width: 1023px)" srcset="../assets/img/2026/liq-uk/Mob-03-4.webp">
+              <source media="(min-width: 1024px)" srcset="../assets/img/2026/liq-uk/03-4.webp">
+              <img src="../assets/img/2026/liq-uk/03-4.webp" class="">
+            </picture>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- 特性视觉推广横幅 -->
+    <product-showcase-wrapper>
+      <div class="product-showcase">
+        <div class="showcase-bg-container">
+          <div class="showcase-fixed-bg"></div>
+        </div>
+        <div class="product-showcase-wrapper">
+          <div class="product-showcase-item" data-main-bg="#FBE887" data-sub-bg="#FBE887">
+            <div class="">
+              <div class="product-showcase__content">
+                <p class="product-showcase__subtitle">Naturally Extracted</p>
+                <h2 class="product-showcase__title">Real Flavour, <br> Not Flavouring</h2>
+                <p class="product-showcase__description">
+                  Selected flavours are crafted through natural and water-based extraction methods. From citrus to
+                  berries, each profile stays true to its source. Clean, refreshing, and easy on the palate, it delivers
+                  a realism you can recognize instantly and enjoy all day.
+                </p>
+              </div>
+            </div>
+            <div class="image-content mobile-opacity">
+              <picture class="showcase-pic-logo showcase-pic-logo1">
+                <source media="(max-width: 1023px)" srcset="../assets/img/2026/liq-uk/Mob-04-2.webp">
+                <source media="(min-width: 1024px)" srcset="../assets/img/2026/liq-uk/04-2.webp">
+                <img src="../assets/img/2026/liq-uk/04-2.webp" class="">
+              </picture>
+              <picture class="showcase-pic-logo showcase-pic-logo2">
+                <source media="(max-width: 1023px)" srcset="../assets/img/2026/liq-uk/Mob-04-3.webp">
+                <source media="(min-width: 1024px)" srcset="../assets/img/2026/liq-uk/04-3.webp">
+                <img src="../assets/img/2026/liq-uk/04-3.webp" class="">
+              </picture>
+              <picture class="image-content-pic">
+                <source media="(max-width: 1023px)" srcset="../assets/img/2026/liq-uk/Mob-04-1.webp">
+                <source media="(min-width: 1024px)" srcset="../assets/img/2026/liq-uk/04-1.webp">
+                <img src="../assets/img/2026/liq-uk/04-1.webp" class="">
+              </picture>
+            </div>
+
+          </div>
+          <div class="product-showcase-item" data-main-bg="#FBE887" data-sub-bg="#ABFF9C">
+            <div class="product-showcase__content">
+              <p class="product-showcase__subtitle">Aroma–sweetness synergy</p>
+              <h2 class="product-showcase__title">Intense and Smooth Without Burden</h2>
+              <p class="product-showcase__description">Powered by a patented aroma–sweetness synergy technology, DOJOLIQ
+                is designed to balance flavour intensity and clarity. What you experience is an immediate, satisfying
+                hit with a bold aromatic presence, followed by a smooth aftertaste that never feels heavy or sticky.</p>
+            </div>
+            <div class="image-content">
+              <picture class="image-content-pic">
+                <source media="(max-width: 1023px)" srcset="../assets/img/2026/liq-uk/Mob-05-1.webp">
+                <source media="(min-width: 1024px)" srcset="../assets/img/2026/liq-uk/05-1.webp">
+                <img src="../assets/img/2026/liq-uk/05-1.webp" class="">
+              </picture>
+            </div>
+
+          </div>
+          <div class="product-showcase-item" data-main-bg="#ABFF9C" data-sub-bg="#FAFFB9">
+            <div class="product-showcase__content">
+              <p class="product-showcase__subtitle">20 Refreshing Flavours</p>
+              <h2 class="product-showcase__title">Refreshing Flavours, Tuned by The Market</h2>
+              <p class="product-showcase__description">DOJOLIQ flavours are shaped by real MTL users. Through continuous
+                UK-based taste research and close collaboration with experienced vape retailers, each flavour is refined
+                to match local preferences and evolving trends. From trusted classics to ongoing innovation, every
+                profile is designed for everyday use.
+              </p>
+            </div>
+            <div class="image-content1 product-flavours-animate">
+              <div class="product-flavours">
+                <div class="product-flavour-item">
+                  <img src="../assets/img/2026/liq-uk/PomeloSoda.webp" alt="" class="product-flavour-ico">
+                  <div class="product-flavour__content">
+                    <h3 class="product-showcase__title">Pomelo Soda</h3>
+                    <div class="flavour-content__wrapper">
+                      <div class="flavour-content-li">
+                        <p class="star-txt">Sweetness</p>
+                        <div class="star-box">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                        </div>
+                      </div>
+                      <div class="flavour-content-li">
+                        <p class="star-txt">Coolness</p>
+                        <div class="star-box">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                        </div>
+                      </div>
+                      <div class="flavour-content-li">
+                        <p class="star-txt">PG/VG</p>
+                        <div class="star-box">
+                          50%/50%
+                        </div>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+                <div class="product-flavour-item">
+                  <img src="../assets/img/2026/liq-uk/CoolMenthol.webp" alt="" class="product-flavour-ico">
+                  <div class="product-flavour__content">
+                    <h3 class="product-showcase__title">COOl Menthol</h3>
+                    <div class="flavour-content__wrapper">
+                      <div class="flavour-content-li">
+                        <p class="star-txt">Sweetness</p>
+                        <div class="star-box">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                        </div>
+                      </div>
+                      <div class="flavour-content-li">
+                        <p class="star-txt">Coolness</p>
+                        <div class="star-box">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                        </div>
+                      </div>
+                      <div class="flavour-content-li">
+                        <p class="star-txt">PG/VG</p>
+                        <div class="star-box">55%/45%</div>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+                <div class="product-flavour-item">
+                  <img src="../assets/img/2026/liq-uk/SourPeachGummy.webp" alt="" class="product-flavour-ico">
+                  <div class="product-flavour__content">
+                    <h3 class="product-showcase__title">Sour Peach Gummy</h3>
+                    <div class="flavour-content__wrapper">
+                      <div class="flavour-content-li">
+                        <p class="star-txt">Sweetness</p>
+                        <div class="star-box">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                        </div>
+                      </div>
+                      <div class="flavour-content-li">
+                        <p class="star-txt">Coolness</p>
+                        <div class="star-box">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                        </div>
+                      </div>
+                      <div class="flavour-content-li">
+                        <p class="star-txt">PG/VG</p>
+                        <div class="star-box">
+                          55%/45%
+                        </div>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+                <div class="product-flavour-item">
+                  <img src="../assets/img/2026/liq-uk/SourWatermelonCandy.webp" alt="" class="product-flavour-ico">
+                  <div class="product-flavour__content">
+                    <h3 class="product-showcase__title">Sour Watermelon Candy</h3>
+                    <div class="flavour-content__wrapper">
+                      <div class="flavour-content-li">
+                        <p class="star-txt">Sweetness</p>
+                        <div class="star-box">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                        </div>
+                      </div>
+                      <div class="flavour-content-li">
+                        <p class="star-txt">Coolness</p>
+                        <div class="star-box">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                        </div>
+                      </div>
+                      <div class="flavour-content-li">
+                        <p class="star-txt">PG/VG</p>
+                        <div class="star-box">
+                          50%/45%
+                        </div>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+                <div class="product-flavour-item">
+                  <img src="../assets/img/2026/liq-uk/FuzzyCherry.webp" alt="" class="product-flavour-ico">
+                  <div class="product-flavour__content">
+                    <h3 class="product-showcase__title">FIzzy Cherry</h3>
+                    <div class="flavour-content__wrapper">
+                      <div class="flavour-content-li">
+                        <p class="star-txt">Sweetness</p>
+                        <div class="star-box">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                        </div>
+                      </div>
+                      <div class="flavour-content-li">
+                        <p class="star-txt">Coolness</p>
+                        <div class="star-box">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                        </div>
+                      </div>
+                      <div class="flavour-content-li">
+                        <p class="star-txt">PG/VG</p>
+                        <div class="star-box">
+                          50%/45%
+                        </div>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+                <div class="product-flavour-item">
+                  <img src="../assets/img/2026/liq-uk/TripleMange.webp" alt="" class="product-flavour-ico">
+                  <div class="product-flavour__content">
+                    <h3 class="product-showcase__title">Triple Mange</h3>
+                    <div class="flavour-content__wrapper">
+                      <div class="flavour-content-li">
+                        <p class="star-txt">Sweetness</p>
+                        <div class="star-box">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                        </div>
+                      </div>
+                      <div class="flavour-content-li">
+                        <p class="star-txt">Coolness</p>
+                        <div class="star-box">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                        </div>
+                      </div>
+                      <div class="flavour-content-li">
+                        <p class="star-txt">PG/VG</p>
+                        <div class="star-box">
+                          50%/45%
+                        </div>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+                <div class="product-flavour-item">
+                  <img src="../assets/img/2026/liq-uk/BlueBerry.webp" alt="" class="product-flavour-ico">
+                  <div class="product-flavour__content">
+                    <h3 class="product-showcase__title">BlueBerry</h3>
+                    <div class="flavour-content__wrapper">
+                      <div class="flavour-content-li">
+                        <p class="star-txt">Sweetness</p>
+                        <div class="star-box">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                        </div>
+                      </div>
+                      <div class="flavour-content-li">
+                        <p class="star-txt">Coolness</p>
+                        <div class="star-box">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                        </div>
+                      </div>
+                      <div class="flavour-content-li">
+                        <p class="star-txt">PG/VG</p>
+                        <div class="star-box">
+                          50%/45%
+                        </div>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+                <div class="product-flavour-item">
+                  <img src="../assets/img/2026/liq-uk/LemonLime.webp" alt="" class="product-flavour-ico">
+                  <div class="product-flavour__content">
+                    <h3 class="product-showcase__title">Lemon <br class="mb-break">Lime</h3>
+                    <div class="flavour-content__wrapper">
+                      <div class="flavour-content-li">
+                        <p class="star-txt">Sweetness</p>
+                        <div class="star-box">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                        </div>
+                      </div>
+                      <div class="flavour-content-li">
+                        <p class="star-txt">Coolness</p>
+                        <div class="star-box">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                        </div>
+                      </div>
+                      <div class="flavour-content-li">
+                        <p class="star-txt">PG/VG</p>
+                        <div class="star-box">
+                          53%/48%
+                        </div>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+                <div class="product-flavour-item">
+                  <img src="../assets/img/2026/liq-uk/BlackGrape.webp" alt="" class="product-flavour-ico">
+                  <div class="product-flavour__content">
+                    <h3 class="product-showcase__title">Black Grape</h3>
+                    <div class="flavour-content__wrapper">
+                      <div class="flavour-content-li">
+                        <p class="star-txt">Sweetness</p>
+                        <div class="star-box">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                        </div>
+                      </div>
+                      <div class="flavour-content-li">
+                        <p class="star-txt">Coolness</p>
+                        <div class="star-box">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                        </div>
+                      </div>
+                      <div class="flavour-content-li">
+                        <p class="star-txt">PG/VG</p>
+                        <div class="star-box">
+                          55%/45%
+                        </div>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+                <div class="product-flavour-item">
+                  <img src="../assets/img/2026/liq-uk/TenTangerines.webp" alt="" class="product-flavour-ico">
+                  <div class="product-flavour__content">
+                    <h3 class="product-showcase__title">Ten Tangerines</h3>
+                    <div class="flavour-content__wrapper">
+                      <div class="flavour-content-li">
+                        <p class="star-txt">Sweetness</p>
+                        <div class="star-box">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                        </div>
+                      </div>
+                      <div class="flavour-content-li">
+                        <p class="star-txt">Coolness</p>
+                        <div class="star-box">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                        </div>
+                      </div>
+                      <div class="flavour-content-li">
+                        <p class="star-txt">PG/VG</p>
+                        <div class="star-box">
+                          55%/45%
+                        </div>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+                <div class="product-flavour-item">
+                  <img src="../assets/img/2026/liq-uk/KIWIPassionfruitGuava.webp" alt="" class="product-flavour-ico">
+                  <div class="product-flavour__content">
+                    <h3 class="product-showcase__title">KIWI Passionfruit Guava</h3>
+                    <div class="flavour-content__wrapper">
+                      <div class="flavour-content-li">
+                        <p class="star-txt">Sweetness</p>
+                        <div class="star-box">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                        </div>
+                      </div>
+                      <div class="flavour-content-li">
+                        <p class="star-txt">Coolness</p>
+                        <div class="star-box">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                        </div>
+                      </div>
+                      <div class="flavour-content-li">
+                        <p class="star-txt">PG/VG</p>
+                        <div class="star-box">
+                          55%/45%
+                        </div>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+                <div class="product-flavour-item">
+                  <img src="../assets/img/2026/liq-uk/StrawberryRaspberryCherryIce.webp" alt=""
+                    class="product-flavour-ico">
+                  <div class="product-flavour__content">
+                    <h3 class="product-showcase__title">Strawberry Raspberry Cherry Ice</h3>
+                    <div class="flavour-content__wrapper">
+                      <div class="flavour-content-li">
+                        <p class="star-txt">Sweetness</p>
+                        <div class="star-box">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                        </div>
+                      </div>
+                      <div class="flavour-content-li">
+                        <p class="star-txt">Coolness</p>
+                        <div class="star-box">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                        </div>
+                      </div>
+                      <div class="flavour-content-li">
+                        <p class="star-txt">PG/VG</p>
+                        <div class="star-box">
+                          55%/45%
+                        </div>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+                <div class="product-flavour-item">
+                  <img src="../assets/img/2026/liq-uk/BlueRazzLemonade.webp" alt="" class="product-flavour-ico">
+                  <div class="product-flavour__content">
+                    <h3 class="product-showcase__title">Blue Razz Lemonade</h3>
+                    <div class="flavour-content__wrapper">
+                      <div class="flavour-content-li">
+                        <p class="star-txt">Sweetness</p>
+                        <div class="star-box">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                        </div>
+                      </div>
+                      <div class="flavour-content-li">
+                        <p class="star-txt">Coolness</p>
+                        <div class="star-box">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                        </div>
+                      </div>
+                      <div class="flavour-content-li">
+                        <p class="star-txt">PG/VG</p>
+                        <div class="star-box">
+                          55%/45%
+                        </div>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+                <div class="product-flavour-item">
+                  <img src="../assets/img/2026/liq-uk/BlueberrySourRaspberry.webp" alt="" class="product-flavour-ico">
+                  <div class="product-flavour__content">
+                    <h3 class="product-showcase__title">Blueberry Sour Raspberry</h3>
+                    <div class="flavour-content__wrapper">
+                      <div class="flavour-content-li">
+                        <p class="star-txt">Sweetness</p>
+                        <div class="star-box">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                        </div>
+                      </div>
+                      <div class="flavour-content-li">
+                        <p class="star-txt">Coolness</p>
+                        <div class="star-box">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                        </div>
+                      </div>
+                      <div class="flavour-content-li">
+                        <p class="star-txt">PG/VG</p>
+                        <div class="star-box">
+                          55%/45%
+                        </div>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+                <div class="product-flavour-item">
+                  <img src="../assets/img/2026/liq-uk/PeachRaspberry.webp" alt="" class="product-flavour-ico">
+                  <div class="product-flavour__content">
+                    <h3 class="product-showcase__title">Peach Raspberry</h3>
+                    <div class="flavour-content__wrapper">
+                      <div class="flavour-content-li">
+                        <p class="star-txt">Sweetness</p>
+                        <div class="star-box">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                        </div>
+                      </div>
+                      <div class="flavour-content-li">
+                        <p class="star-txt">Coolness</p>
+                        <div class="star-box">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                        </div>
+                      </div>
+                      <div class="flavour-content-li">
+                        <p class="star-txt">PG/VG</p>
+                        <div class="star-box">
+                          55%/45%
+                        </div>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+                <div class="product-flavour-item">
+                  <img src="../assets/img/2026/liq-uk/ClassicTobacco.webp" alt="" class="product-flavour-ico">
+                  <div class="product-flavour__content">
+                    <h3 class="product-showcase__title">Classic Tobacco</h3>
+                    <div class="flavour-content__wrapper">
+                      <div class="flavour-content-li">
+                        <p class="star-txt">Sweetness</p>
+                        <div class="star-box">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                        </div>
+                      </div>
+                      <div class="flavour-content-li">
+                        <p class="star-txt">Coolness</p>
+                        <div class="star-box">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                        </div>
+                      </div>
+                      <div class="flavour-content-li">
+                        <p class="star-txt">PG/VG</p>
+                        <div class="star-box">
+                          55%/45%
+                        </div>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+                <div class="product-flavour-item">
+                  <img src="../assets/img/2026/liq-uk/PineappleIce.webp" alt="" class="product-flavour-ico">
+                  <div class="product-flavour__content">
+                    <h3 class="product-showcase__title">Pineapple Ice</h3>
+                    <div class="flavour-content__wrapper">
+                      <div class="flavour-content-li">
+                        <p class="star-txt">Sweetness</p>
+                        <div class="star-box">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                        </div>
+                      </div>
+                      <div class="flavour-content-li">
+                        <p class="star-txt">Coolness</p>
+                        <div class="star-box">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                        </div>
+                      </div>
+                      <div class="flavour-content-li">
+                        <p class="star-txt">PG/VG</p>
+                        <div class="star-box">
+                          60%/40%
+                        </div>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+                <div class="product-flavour-item">
+                  <img src="../assets/img/2026/liq-uk/ApplePear.webp" alt="" class="product-flavour-ico">
+                  <div class="product-flavour__content">
+                    <h3 class="product-showcase__title">Apple Pear</h3>
+                    <div class="flavour-content__wrapper">
+                      <div class="flavour-content-li">
+                        <p class="star-txt">Sweetness</p>
+                        <div class="star-box">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                        </div>
+                      </div>
+                      <div class="flavour-content-li">
+                        <p class="star-txt">Coolness</p>
+                        <div class="star-box">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                        </div>
+                      </div>
+                      <div class="flavour-content-li">
+                        <p class="star-txt">PG/VG</p>
+                        <div class="star-box">
+                          55%/45%
+                        </div>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+                <div class="product-flavour-item">
+                  <img src="../assets/img/2026/liq-uk/StrawberryICe.webp" alt="" class="product-flavour-ico">
+                  <div class="product-flavour__content">
+                    <h3 class="product-showcase__title">Strawberry ICe</h3>
+                    <div class="flavour-content__wrapper">
+                      <div class="flavour-content-li">
+                        <p class="star-txt">Sweetness</p>
+                        <div class="star-box">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                        </div>
+                      </div>
+                      <div class="flavour-content-li">
+                        <p class="star-txt">Coolness</p>
+                        <div class="star-box">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                        </div>
+                      </div>
+                      <div class="flavour-content-li">
+                        <p class="star-txt">PG/VG</p>
+                        <div class="star-box">
+                          55%/45%
+                        </div>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+                <div class="product-flavour-item">
+                  <img src="../assets/img/2026/liq-uk/WatermelonICe.webp" alt="" class="product-flavour-ico">
+                  <div class="product-flavour__content">
+                    <h3 class="product-showcase__title">Watermelon ICe</h3>
+                    <div class="flavour-content__wrapper">
+                      <div class="flavour-content-li">
+                        <p class="star-txt">Sweetness</p>
+                        <div class="star-box">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                        </div>
+                      </div>
+                      <div class="flavour-content-li">
+                        <p class="star-txt">Coolness</p>
+                        <div class="star-box">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-2.svg" alt="" class="product-flavour-star">
+                          <img src="../assets/img/2026/liq-uk/06-3.svg" alt="" class="product-flavour-star">
+                        </div>
+                      </div>
+                      <div class="flavour-content-li">
+                        <p class="star-txt">PG/VG</p>
+                        <div class="star-box">
+                          55%/45%
+                        </div>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+          <div class="product-showcase-item" data-main-bg="#FAFFB9" data-sub-bg="#FEFFF0">
+            <div class="product-showcase__content">
+              <h2 class="product-showcase__title">Powered By VAPORESSO, Designed With XROS</h2>
+              <p class="product-showcase__description">Developed by the same team behind XROS and precisely tuned for
+                COREX 3.0, it delivers stable vaporization and a richer, smoother flavour. By reducing coil burning and
+                flavour fade, it ensures consistent performance from the first puff to the last—taking the XROS
+                experience to the next level.</p>
+            </div>
+            <div class="image-content1 mobile-to-top">
+              <div class="image-content-pic__inner">
+                <picture class="image-content-pic1">
+                  <source media="(max-width: 1023px)" srcset="../assets/img/2026/liq-uk/Mob-07-1.webp">
+                  <source media="(min-width: 1024px)" srcset="../assets/img/2026/liq-uk/07-1.webp">
+                  <img src="../assets/img/2026/liq-uk/07-1.webp" class="">
+                </picture>
+              </div>
+            </div>
+
+          </div>
+          <div class="product-showcase-item" data-main-bg="#FEFFF0" data-sub-bg="#E1FFA8">
+            <div class="product-showcase__content">
+              <h2 class="product-showcase__title">Reliable Across <br class="pc-break"> <br class="mb-break"> Any
+                Mainstream <br class="pc-break"> MTL Device</h2>
+              <p class="product-showcase__description">Through high-precision testing and sensory evaluation, DOJOLIQ
+                studies how mainstream MTL devices perform and refines its formulations for stable flavour experience
+                that performs consistently from device to device.</p>
+            </div>
+            <div class="image-content1">
+              <div class="image-content1_fo">
+                <div class="image-content1_fo-fx mobile-to-top">
+                  <picture class="image-content-pic">
+                    <source media="(max-width: 1023px)" srcset="../assets/img/2026/liq-uk/Mob-08-1.svg">
+                    <source media="(min-width: 1024px)" srcset="../assets/img/2026/liq-uk/08-1.svg">
+                    <img src="../assets/img/2026/liq-uk/08-1.svg" class="">
+                  </picture>
+                  <div class="image-content1_fo-txt">All VAPORESSO Series</div>
+                </div>
+
+                <div class="image-content1_fo-fx mobile-to-top">
+                  <picture class="image-content-pic">
+                    <source media="(max-width: 1023px)" srcset="../assets/img/2026/liq-uk/Mob-08-2.webp">
+                    <source media="(min-width: 1024px)" srcset="../assets/img/2026/liq-uk/08-2.webp">
+                    <img src="../assets/img/2026/liq-uk/08-2.webp" class="">
+                  </picture>
+                  <div class="image-content1_fo-txt1">Others</div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </product-showcase-wrapper>
+
+
+
+    <!-- 图片放大模块 -->
+    <image-scale-animation>
+      <div class="liq-scall-img">
+        <div class="liq-scall-img-inner to-top">
+          <div class="scall-img-cnt">
+            <div class="liq-scall-container">
+              <h2 class="product-showcase__title">Strictness Defines Excellence, <br class="pc-break"> Excellence Builds
+                Trust</h2>
+              <p class="product-showcase__description">From carefully selected, compliant ingredients meeting strict
+                standards to safe and clean manufacturing processes, DOJOLIQ is delicated to delivering the highest
+                standards of quality and safety for a premium vaping experience. Every step of production reflects our
+                commitment to excellence.</p>
+            </div>
+          </div>
+
+          <picture class="image-content-pic mobile-to-top">
+            <source media="(max-width: 1023px)" srcset="../assets/img/2026/liq-uk/Mob-09-1.webp">
+            <source media="(min-width: 1024px)" srcset="../assets/img/2026/liq-uk/09-1.webp">
+            <img src="../assets/img/2026/liq-uk/09-1.webp" class="">
+          </picture>
+        </div>
+      </div>
+    </image-scale-animation>
+
+
+    <!-- 参数板块 -->
+    <section class="opal__parameter-section">
+      <div class="parameter-container">
+        <div class="parameter__content-wrapper">
+          <h4 class="font-s-b to-top">ABOUT PACKAGE AND PARAMETERS</h4>
+          <div class="parameter-txt-inner to-top" style="transition-delay: 0.2s;">
+            <div class="parameter-cnt-tle font-s-b">Parameter</div>
+            <div class="parameter-cnt-p font-r">
+              <p>Dimension：φ21*71.5</p>
+              <p>Capacity：10ml</p>
+              <p>Nic Salt: 1%/2%</p>
+            </div>
+
+            <div class="parameter-cnt-tle font-s-b">Medium Pack</div>
+            <div class="parameter-cnt-p font-r">
+              <p> Quantity: 10 pcs </p>
+              <p> Dimensions: 155*64*112mm</p>
+            </div>
+          </div>
+        </div>
+        <div class="parameter__img-wrapper to-top" style="transition-delay: 0.3s;">
+          <picture>
+            <source media="(max-width: 1023px)" srcset="../assets/img/2026/liq-uk/Mob-10-1.webp">
+            <source media="(min-width: 1024px)" srcset="../assets/img/2026/liq-uk/10-1.webp">
+            <img src="../assets/img/2026/liq-uk/10-1.webp">
+          </picture>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <div id="footer"></div>
+
+  <!--<< All JS Plugins >>-->
+  <script src="../assets/js/jquery-3.7.1.min.js"></script>
+  <!--<< Viewport Js >>-->
+  <script src="../assets/js/viewport.jquery.js"></script>
+  <!--<< Bootstrap Js >>-->
+  <script src="../assets/js/bootstrap.bundle.min.js"></script>
+  <!--<< Nice Select Js >>-->
+  <script src="../assets/js/jquery.nice-select.min.js"></script>
+  <!--<< Waypoints Js >>-->
+  <script src="../assets/js/jquery.waypoints.js"></script>
+  <!--<< Counterup Js >>-->
+  <script src="../assets/js/jquery.counterup.min.js"></script>
+  <!--<< Swiper Slider Js >>-->
+  <script src="../cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.js"
+    integrity="sha512-Ysw1DcK1P+uYLqprEAzNQJP+J4hTx4t/3X2nbVwszao8wD+9afLjBQYjz7Uk4ADP+Er++mJoScI42ueGtQOzEA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+  <script src="../cdn.jsdelivr.net/npm/gsap%403.12.5/dist/gsap.min.js"></script>
+  <script src="../cdn.jsdelivr.net/npm/gsap%403.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis"></script>
+  <script src="../assets/js/2026/liq-uk/component.js"></script>
+  <!--<< MeanMenu Js >>-->
+  <script src="../assets/js/jquery.meanmenu.min.js"></script>
+  <!--<< Magnific Popup Js >>-->
+  <script src="../assets/js/jquery.magnific-popup.min.js"></script>
+  <!--<< Wow Animation Js >>-->
+  <script src="../assets/js/wow.min.js"></script>
+  <!--<< Circle Progress Js >>-->
+  <script src="../assets/js/circle-progress.js"></script>
+  <!--<< Ajax-Mail.js >>-->
+  <script src="../assets/js/ajax-mail.js"></script>
+  <!--<< Main.js >>-->
+  <script src="../assets/js/layui.js"></script>
+  <script src="../assets/js/mainc619.js?v=1.0"></script>
+  <script src="../assets/js/init.js"></script>
+  <script src="../assets/js/util.js"></script>
+</body>
+
+
+<!-- Mirrored from www.dojovape.com/liquid/dojoliq-uk by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 07 May 2026 07:48:11 GMT -->
+</html>

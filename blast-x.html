@@ -1,0 +1,3240 @@
+<!DOCTYPE html>
+<html ng-app="test" lang="en">
+<!--<< Header Area >>-->
+
+
+<!-- Mirrored from www.dojovape.com/blast-x by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 07 May 2026 07:49:17 GMT -->
+<head>
+  <!-- ========== Meta Tags ========== -->
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+  <meta name="description" content="DOJO BLAST X" />
+  <!-- ======== Page title ============ -->
+  <title>DOJO VAPE - BLAST X</title>
+  <!--<< Favcion >>-->
+  <link rel="shortcut icon" href="assets/img/logo/favicon.svg" />
+  <!--<< Bootstrap min.css >>-->
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+  <!--<< Font Awesome.css >>-->
+  <link rel="stylesheet" href="assets/css/font-awesome.css" />
+  <!--<< Animate.css >>-->
+  <link rel="stylesheet" href="assets/css/animate.css" />
+  <!--<< Magnific Popup.css >>-->
+  <link rel="stylesheet" href="assets/css/magnific-popup.css" />
+  <!--<< MeanMenu.css >>-->
+  <link rel="stylesheet" href="assets/css/meanmenu.css" />
+  <!--<< Swiper Bundle.css >>-->
+  <link rel="stylesheet" href="cdnjs.cloudflare.com/ajax/libs/Swiper/10.1.0/swiper-bundle.min.css"
+    integrity="sha512-1mKT2l92H6btoIkk6fIotzeArJ3G59u/xMsDyBb/XROahx4zpXeXucqzVYssrrK0AHSNjSfe4QVE/loSr85jfA=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!--<< Nice Select.css >>-->
+  <link rel="stylesheet" href="assets/css/nice-select.css" />
+  <link rel="stylesheet" href="assets/css/layui.css" />
+  <!--<< Main.css >>-->
+  <link rel="stylesheet" href="assets/css/main7839.css?v=1.2" />
+  <link rel="stylesheet" href="assets/css/product.css" />
+  <!--<< Style.css >>-->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <style>
+    .uppercase {
+      text-transform: uppercase;
+    }
+    .header-main {
+      overflow: hidden;
+    }
+
+    /* 全局样式 */
+    html {
+      scroll-behavior: auto !important;
+    }
+
+    :root {
+      --container-gutter: 40px;
+      --heading-color: #fff;
+      --text-color: #000;
+    }
+
+    lazy-video,
+    video {
+      display: block;
+    }
+
+    picture {
+      display: block;
+    }
+
+    .custom__container {
+      max-width: 1520px;
+      width: 100%;
+      margin: 0 auto;
+      padding-inline: var(--container-gutter);
+    }
+
+    .video__container {
+      max-width: 1130px;
+      width: 100%;
+      margin: 0 auto;
+      padding-inline: var(--container-gutter);
+    }
+
+    .appear {
+      will-change: transform, opacity;
+    }
+
+    .to-top {
+      opacity: 0;
+      transform: translateY(20%);
+      transition: transform 1.2s, opacity 1.2s ease-in-out;
+    }
+
+    .to-top.appear {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @keyframes shake-left-right {
+      0% {
+        transform: translateX(0) rotate(0deg);
+      }
+
+      15% {
+        transform: translateX(-10px) rotate(-5deg);
+      }
+
+      30% {
+        transform: translateX(10px) rotate(5deg);
+      }
+
+      45% {
+        transform: translateX(-6px) rotate(-3deg);
+      }
+
+      60% {
+        transform: translateX(6px) rotate(3deg);
+      }
+
+      75% {
+        transform: translateX(-3px) rotate(-2deg);
+      }
+
+      90% {
+        transform: translateX(3px) rotate(2deg);
+      }
+
+      100% {
+        transform: translateX(0) rotate(0deg);
+      }
+    }
+
+    .shake-once.appear {
+      animation: shake-left-right 1s ease;
+    }
+
+    .draw-line {
+      stroke-dasharray: 400;
+      stroke-dashoffset: 400;
+    }
+
+    .draw-line.appear {
+      animation: draw-line 2s ease forwards;
+    }
+
+    .blast-x-h3 {
+      color: #000;
+      font-family: 'DINCond-Black';
+      font-size: 78px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 95%;
+      letter-spacing: -0.68px;
+    }
+
+    .blast-x-txt {
+      color: #000;
+      font-family: "franie-r";
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 145%;
+    }
+
+    @keyframes draw-line {
+      to {
+        stroke-dashoffset: 0;
+      }
+    }
+
+    @keyframes line-opacity {
+      to {
+        fill-opacity: 1;
+      }
+    }
+
+    @media (min-width: 992px) and (max-width: 1450px) {
+      :root {
+        --container-gutter: 32px;
+      }
+
+      .blast-x-h3 {
+        font-size: 62px;
+      }
+
+      .blast-x-txt {
+        font-size: 13px;
+      }
+    }
+
+    @media screen and (max-width: 991px) {
+      :root {
+        --container-gutter: 0.4rem;
+      }
+
+      .blast-x-h3 {
+        font-size: 0.88rem;
+      }
+
+      .blast-x-txt {
+        font-size: 0.26rem;
+      }
+
+      .mobile-to-top {
+        opacity: 0;
+        transform: translateY(20%);
+        transition: transform 1.2s, opacity 1.2s ease-in-out;
+      }
+
+      .mobile-to-top.appear {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .mobile-to-top.appear .battery-tle svg,
+      .mobile-to-top.appear .rivh__taste-tle svg,
+      .mobile-to-top.appear .rich__draw-tle-svg {
+        animation: draw-line 2s ease forwards 1s;
+      }
+
+      .mobile-to-top.appear .rivh__taste-svg {
+        animation: draw-line 2s ease forwards 1s;
+      }
+
+      .mobile-to-top.appear .rivh__taste-svg path {
+        animation: line-opacity 2s ease forwards 1s;
+      }
+
+      .mobile-to-top.appear .table__instruct-inner {
+        opacity: 1;
+      }
+    }
+
+    /* kv板块 start */
+    .kv__inner {
+      position: relative;
+      /* min-height: 842px; */
+      display: flex;
+      align-items: center;
+      --image-aspect-ratio: 2.2802850356294537;
+    }
+
+    .kv__inner:before {
+      content: '';
+      display: block;
+      width: 0;
+      padding-bottom: calc(100 / var(--image-aspect-ratio) * 1%);
+    }
+
+    .kv-section.kv-destop-840 .kv__inner:before {
+      height: 840px;
+      padding-bottom: 0;
+    }
+
+    .kv__inner .kv__image-wrapper,
+    .kv__inner .kv-image {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      object-fit: cover;
+    }
+
+    .kv__inner .kv-image {}
+
+    .kv__inner .kv__text-wrapper {
+      position: relative;
+      z-index: 1;
+      padding: 30px 0;
+    }
+
+    .kv__inner .kv__text-wrapper .kv-cnt {
+      display: inline-flex;
+      flex-direction: column;
+    }
+
+    .kv__inner .kv-logo {
+      width: 100%;
+      position: absolute;
+      top: 68px;
+      left: 0;
+      z-index: 1;
+    }
+
+    .kv__inner .kv-logo img {
+      max-width: 270px;
+    }
+
+    .kv__inner h1 {
+      display: inline-flex;
+      font-family: 'DINCond-Black', sans-serif;
+      font-size: 200px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 100%;
+      letter-spacing: -3px;
+      background: linear-gradient(280deg, #D3FD0F 1.36%, #26FF07 98.2%);
+      background-clip: text;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .kv__inner .kv-txt {
+      font-family: 'DINCond-Black';
+      display: inline-flex;
+      font-size: 56px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 95%;
+      background: linear-gradient(43deg, #23FF07 22.25%, #D6FF0A 77.75%);
+      background-clip: text;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    @media (min-width: 992px) and (max-width: 1450px) {
+      @media screen and (min-width: 1024px) and (max-width: 1450px) {
+        .kv__inner .custom__container {
+          max-width: 1104px;
+        }
+
+        .kv-section.kv-destop-840 .kv__inner:before {
+          height: 756px;
+        }
+      }
+
+      @media screen and (min-width: 1024px) and (max-width: 1240px) {
+        .kv-section.kv-destop-840 .kv__inner:before {
+          height: 620px;
+        }
+      }
+
+      .kv__inner .kv-logo {
+        top: 54px;
+      }
+
+      .kv__inner .kv-logo img {
+        max-width: 216px;
+      }
+
+      .kv__inner h1 {
+        font-size: 160px;
+      }
+
+      .kv__inner .kv-txt {
+        font-size: 45px;
+      }
+    }
+
+    @media screen and (max-width: 991px) {
+      .kv-section.kv-destop-840 .kv__inner:before {
+        height: auto;
+        padding-bottom: calc(100 / var(--image-aspect-ratio) * 1%);
+      }
+
+      .kv__inner .kv__text-wrapper {
+        text-align: center;
+        padding-top: 2.48rem;
+      }
+
+      .kv__inner {
+        min-height: 13.4rem;
+        align-items: flex-start;
+      }
+
+      .kv__inner .kv-logo {
+        top: 0.96rem;
+        text-align: center;
+      }
+
+      .kv__inner .kv-logo img {
+        max-width: 3.60644rem;
+      }
+
+      .kv__inner h1 {
+        font-size: 2rem;
+        justify-content: center;
+        letter-spacing: -1.5px;
+      }
+
+      .kv__inner .kv-txt {
+        font-size: 0.56rem;
+        justify-content: center;
+      }
+    }
+
+    /* 视频板块 start */
+    .opal__video-section {
+      padding: 141px 0;
+      background: #F5F5F5;
+
+    }
+
+    .opal__video-section .opal__video-wrapper video {
+      width: 100%;
+      object-fit: cover;
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      display: block;
+    }
+
+    .opal__video-section h3 {
+      font-family: 'franie-r';
+      max-width: 728px;
+      margin: 48px auto 24px;
+      color: #000;
+      text-align: center;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 1.45;
+    }
+
+    .opal__video-section .paly__video-wrapper {
+      display: flex;
+      justify-content: center;
+    }
+
+    .opal__video-section .paly__video-inner {
+      display: flex;
+      font-family: 'franie-r';
+      cursor: pointer;
+      align-items: center;
+      gap: 9px;
+      padding: 8px 12px;
+      border-radius: 24px;
+      border: 2px solid #000;
+      background: #000;
+      color: #D4BAFF;
+      text-align: center;
+      font-size: 13px;
+      font-style: normal;
+      font-weight: 300;
+      line-height: 1.3;
+    }
+
+    .opal__video-section .play-ico svg {
+      width: 22px;
+      height: 22px;
+    }
+
+    .opal__video-section h2 {
+      color: #000;
+      text-align: center;
+      font-family: 'DINCond-Black';
+      font-size: 78px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 95%;
+      letter-spacing: -0.68px;
+      text-transform: uppercase;
+      margin-bottom: 48px;
+    }
+
+    .opal__video-section h2 span {
+      color: #8136FF;
+    }
+
+    @media (min-width: 992px) and (max-width: 1450px) {
+      .opal__video-section {
+        padding: 113px 0;
+      }
+
+      .opal__video-section h3 {
+        max-width: 582px;
+        margin: 38px auto 19px;
+        font-size: 13px;
+      }
+
+      .opal__video-section .paly__video-inner {
+        gap: 7px;
+        padding: 6px 10px;
+        border-radius: 19px;
+        font-size: 10px;
+      }
+
+      .opal__video-section .play-ico svg {
+        width: 18px;
+        height: 18px;
+      }
+
+      .opal__video-section h2 {
+        font-size: 62px;
+        letter-spacing: -0.544px;
+        margin-bottom: 38px;
+      }
+    }
+
+    @media screen and (max-width: 991px) {
+      .opal__video-section {
+        padding: 1.6rem 0 0.8rem;
+        background: #fff;
+      }
+
+      .opal__video-flex {
+        display: flex;
+        flex-direction: column;
+        gap: 0.6rem;
+      }
+
+      .opal__video-section .paly__video-wrapper {
+        justify-content: flex-start;
+      }
+
+      .opal__video-section h2 {
+        font-size: 0.88rem;
+        margin-bottom: 0.6rem;
+        letter-spacing: -0.0136rem;
+        text-align: left;
+      }
+
+      .opal__video-section h3 {
+        max-width: 6.3rem;
+        margin: 0 auto 0.36rem;
+        text-align: left;
+        font-size: 0.26rem;
+        line-height: 1.65;
+      }
+
+      .opal__video-section .paly__video-inner {
+        align-items: center;
+        gap: 0.08rem;
+        padding: 0.18rem 0.28rem;
+        border-radius: 9.84rem;
+        ;
+        border: 1px solid #000;
+        font-size: 0.24rem;
+        line-height: 0.48rem;
+      }
+
+      .opal__video-section .play-ico svg {
+        width: 0.4rem;
+        height: 0.4rem;
+      }
+    }
+
+    /* 四大功能板块 */
+    .opal__four-function-section {
+      padding: 200px 0;
+    }
+
+    .four-function-inner {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .four-function-inner .four-function-item {
+      width: calc(50% - 5px);
+      position: relative;
+    }
+
+    .four-function-inner .four-function-item video {
+      width: 100%;
+      object-fit: cover;
+    }
+
+    .four-function-inner .four-function-item video,
+    .four-function-inner .four-function-item img {
+      border-radius: 20px;
+    }
+
+    .four-function-inner .four-function-tle {
+      position: absolute;
+      width: 100%;
+      top: 0;
+      left: 0;
+      z-index: 1;
+      height: 100%;
+      padding: 40px;
+      color: #063773;
+      font-size: 28px;
+      font-style: normal;
+      font-weight: 600;
+      line-height: 1.05;
+    }
+
+    .four-function-inner .four-function-tle h3 {
+      font-family: 'outfit-semibold';
+      color: #fff;
+      max-width: 280px;
+      font-size: 28px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 105%;
+    }
+
+    .din-bold-and {
+      font-family: 'Din-Bold' !important;
+    }
+
+    .din-and {
+      font-family: 'Din-Regular' !important;
+      font-size: 18px !important;
+    }
+
+    .four-function-inner .four-function-txt {
+      color: #FFF;
+      font-family: 'franie-r';
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 145%;
+      margin-top: 16px;
+    }
+
+    .four-function-inner .four-function-txt .and {
+      font-family: 'Din-Regular';
+      font-size: 18px;
+    }
+
+    .four-function-inner .four-function-color1 {
+      color: #063773;
+    }
+
+    .four-function-inner .four-function-color2 {
+      color: #002C46;
+    }
+
+    .four-function-inner .four-function-color3 {
+      color: #324209;
+    }
+
+    .four-function-inner .four-function-color4 {
+      color: #012F50;
+    }
+
+    @media (min-width: 992px) and (max-width: 1450px) {
+      .opal__four-function-section {
+        padding: 160px 0;
+      }
+
+      .four-function-inner {
+        gap: 8px;
+      }
+
+      .four-function-inner .four-function-item {
+        width: calc(50% - 4px);
+      }
+
+      .four-function-inner .four-function-tle {
+        padding: 32px;
+        font-size: 22px;
+      }
+
+      .four-function-inner .four-function-tle h3 {
+        max-width: 160px;
+        font-size: 22px;
+      }
+
+      .four-function-inner .four-function-txt {
+        font-size: 13px;
+        margin-top: 13px;
+      }
+
+      .four-function-inner .four-function-item video,
+      .four-function-inner .four-function-item img {
+        border-radius: 16px;
+      }
+    }
+
+    @media screen and (max-width: 991px) {
+      .opal__four-function-section {
+        padding: 0.8rem 0 1.6rem;
+      }
+
+      .four-function-inner {
+        gap: 0.12rem;
+      }
+
+      .four-function-inner .four-function-item {
+        width: calc(50% - 0.06rem);
+      }
+
+      .four-function-inner .four-function-tle {
+        padding: 0.24rem;
+        font-size: 0.32rem;
+      }
+
+      .four-function-inner .four-function-tle h3 {
+        max-width: 2.82rem;
+        font-size: 0.36rem;
+      }
+
+      .four-function-inner .four-function-txt {
+        font-size: 0.26rem;
+        margin-top: 0.16rem;
+      }
+
+      .four-function-inner .four-function-item video,
+      .four-function-inner .four-function-item img {
+        border-radius: 0.32rem;
+      }
+    }
+
+    /* 特点模块 start */
+    .blast__feature-section {
+      background: linear-gradient(111deg, #7F26D1 4.25%, #5600FF 91.23%);
+    }
+
+    .blast__feature-wrapper {
+      position: relative;
+      height: 800vh;
+    }
+
+    .blast__feature-stick {
+      position: sticky;
+      height: calc(100vh - 60px);
+      min-height: 720px;
+      top: 60px;
+      overflow: hidden;
+    }
+
+    .blast__feature-section .blast__feature-container {
+      width: 100%;
+      height: 100%;
+      position: relative;
+    }
+
+    .blast__feature-section .blast__feature-content {
+      text-align: center;
+      position: relative;
+    }
+
+    .blast__feature-content h3 {
+      padding-top: 3vw;
+      display: block;
+      color: #FFF;
+      text-align: center;
+      text-transform: uppercase;
+    }
+
+    .blast__feature-content h3 span {
+      color: #F8ADC3;
+    }
+
+    .blast__feature-content h3.blast__feature-tle1 {
+      margin-bottom: 0;
+      position: absolute;
+      width: 100%;
+      top: 0;
+      z-index: 8;
+    }
+
+    .blast__feature-content .blast__feature-txt {
+      color: #FFF;
+      text-align: center;
+      font-family: "franie-r";
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 145%;
+      margin-top: 24px;
+    }
+
+    .blast__feature-section .blast__feature-image1,
+    .blast__feature-section .blast__feature-image1 img {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      top: 0;
+    }
+
+    .blast__feature-section .blast__feature-image-wrapper {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+    }
+
+    .blast__feature-img-txt {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .blast__feature-img-txt .blast__feature-img-txt-container {
+      max-width: 1653px;
+      display: flex;
+    }
+
+    .blast__feature-img-txt .blast__feature-img-txt1 {
+      transform: translate(25%, 15%);
+    }
+
+    .blast__feature-img-txt .blast__feature-img-txt2 {
+      transform: translate(-13%, 8%);
+    }
+
+    .blast__feature-img-txt .blast__feature-img-txt3 {
+      transform: translate(8%, 0);
+    }
+
+    .blast__feature-img-txt .blast__feature-img-txt4 {
+      transform: translate(-30%, 19%);
+    }
+
+    .blast__feature-img-box {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      z-index: 1;
+    }
+
+    .blast__feature-img-box .blast__feature-img-pts {
+      width: 100%;
+      height: 100%;
+      position: relative;
+    }
+
+    .blast__feature-img-box picture,
+    .blast__feature-img-box picture img {
+      display: block;
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      object-fit: cover;
+    }
+
+    .blast__feature-img-box .blast__feature-img2 {
+      /* transform: translate(0,27%); */
+    }
+
+    .blast__feature-img-box .blast__feature-img3 {
+      /* transform: translate(0,-19%); */
+    }
+
+    .blast__feature-note {
+      position: absolute;
+      width: 100%;
+      max-width: 596px;
+      color: #FFF;
+      text-align: center;
+      font-family: "franie-r";
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 145%;
+      /* 23.2px */
+      left: 50%;
+      transform: translateX(-50%);
+      bottom: 2vw;
+      z-index: 8;
+    }
+
+    .blast__feature-note span {
+      color: #F8ADC3;
+    }
+
+    .blast__feature-img-cnt {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .blast__feature-svg {
+      display: flex;
+      align-items: center;
+      gap: 36px;
+      padding-right: 63px;
+      width: 128%;
+      flex-shrink: 0;
+      max-width: 2449px;
+    }
+
+    .blast__feature-svg .blast__feature-svg-grid {
+      width: 100%;
+      position: relative;
+    }
+
+    .blast__feature-svg .blast__feature-svg-grid .blast__feature-svg-img02 {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      left: 0;
+    }
+
+    .blast__feature-svg .blast__feature-svg1 {
+      color: #fff;
+      text-align: center;
+      -webkit-text-stroke-width: 100px;
+      -webkit-text-stroke-color: #FFF;
+      font-family: "franie-r";
+      font-size: 550px;
+      font-style: normal;
+      font-weight: 900;
+      line-height: 145%;
+      /* 797.5px */
+      letter-spacing: 100px;
+    }
+
+    .blast__feature-svg .ct {
+      color: #FFF;
+      text-align: center;
+      font-family: "franie-r";
+      font-size: 78px;
+      font-style: normal;
+      font-weight: 600;
+      line-height: 145%;
+    }
+
+    .blast__feature-box1 {
+      display: flex;
+      align-items: center;
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      justify-content: center;
+    }
+
+    .blast__feature-box1 .blast__feature-box1-content {
+      max-width: 1094px;
+      padding: 0 20px;
+    }
+
+    .blast__feature-box1-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 60px;
+    }
+
+    .blast__feature-box1-top h3 {
+      text-transform: uppercase;
+    }
+
+    .blast__feature-box1-txt {
+      color: #000;
+      font-family: "franie-r";
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 145%;
+      max-width: 310px;
+    }
+
+    .blast__feature-box1-video video {
+      width: 100%;
+      object-fit: cover;
+      height: 100%;
+    }
+
+    @media (min-width: 992px) and (max-width: 1450px) {
+      .blast__feature-content .blast__feature-txt {
+        font-size: 14px;
+        margin-top: 16px;
+      }
+
+      .blast__feature-content h3 {
+        /* padding-top: 55px; */
+      }
+
+      .blast__feature-note {
+        max-width: 477px;
+        font-size: 14px;
+        /* bottom: 50px; */
+      }
+
+      .blast__feature-box1-txt {
+        font-size: 14px;
+      }
+
+      .blast__feature-box1-top {
+        margin-bottom: 48px;
+      }
+
+      .blast__feature-box1 .blast__feature-box1-content {
+        max-width: 875px;
+        padding: 0 16px;
+      }
+    }
+
+    @media screen and (max-width: 991px) {
+      .blast__feature-content h3 {
+        padding-top: 1.2rem;
+      }
+
+      .blast__feature-content .blast__feature-txt {
+        font-size: 0.26rem;
+        margin: 0.32rem auto 0;
+      }
+
+      .blast__feature-section .blast__feature-content {
+        width: 6.3rem;
+        margin: 0 auto;
+      }
+
+      .blast__feature-note {
+        font-size: 0.26rem;
+        max-width: 6.3rem;
+        bottom: 0.84rem;
+      }
+
+      .blast__feature-svg {
+        gap: 0.27rem;
+        padding-right: 0.54rem;
+      }
+
+      .blast__feature-svg {
+        width: 240%;
+      }
+
+      .blast__feature-svg .ct {
+        font-size: 0.78rem;
+      }
+
+      .blast__feature-box1 .blast__feature-box1-content {
+        display: flex;
+        flex-direction: column;
+        padding: 0;
+        height: 100%;
+      }
+
+      .blast__feature-box1-top {
+        flex: 1;
+        flex-direction: column;
+        width: 6.3rem;
+        margin: 0 auto 0.8rem;
+        justify-content: center;
+      }
+
+      .blast__feature-box1-txt {
+        font-size: 0.26rem;
+        max-width: 100%;
+        margin-top: 0.32rem;
+      }
+    }
+
+    /* 特点模块 end */
+
+
+    /* 视频特性模块 start */
+    .blast__video-feature-section {
+      position: relative;
+      display: block;
+      height: 900vh;
+    }
+
+    .blast__video-feature-section .blast__video-feature-wrapper {
+      position: sticky;
+      height: calc(100vh - 60px);
+      top: 60px;
+      min-height: 520px;
+    }
+
+    .blast__video-feature-section .blast__video-feature-item {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+    }
+
+    .blast__video-feature-section .blast__video-feature-item3 {
+      background: #fff;
+    }
+
+    .vfe-item3-wrapper .vfe-item3-pic {
+      /* max-width: 580px; */
+      margin: 0 auto;
+      /* width: 23vw; */
+      width: 48vh;
+    }
+
+    .vfe-item3-wrapper .vfe-item3-pic {
+      position: relative;
+    }
+
+    .vfe-item3-wrapper .vfe-item3-pic2 {
+      opacity: 0;
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+    }
+
+    .vfe-item3-wrapper .vfe-item3-pic picture,
+    .vfe-item3-wrapper .vfe-item3-pic picture img {
+      width: 100%;
+      object-fit: cover;
+    }
+
+    .vfe-item3-wrapper {
+      text-align: center;
+    }
+
+    .vfe-item3-wrapper .vfe-item3-cnt {
+      margin-top: 67px;
+    }
+
+    .vfe-item3-wrapper h3 {
+      text-transform: uppercase;
+    }
+
+    .vfe-item3-wrapper h3 span {
+      color: #8136FF;
+    }
+
+    .vfe-item3-wrapper .vfe-item3-txt {
+      color: #000;
+      font-family: 'franie-r';
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 145%;
+      max-width: 550px;
+      margin: 24px auto 0;
+    }
+
+    .blast__video-feature-item video,
+    .blast__video-feature-item .blast__feature-lazy-video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      position: relative;
+    }
+
+    .blast__video-feature-content {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+    }
+
+    .blast__video-feature-content .video-feature-wrapper {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      color: #fff;
+    }
+
+    .blast__video-feature-content .video-feature-container {
+      max-width: 1135px;
+      width: 100%;
+      margin: 0 auto;
+      padding-inline: var(--container-gutter);
+    }
+
+    .blast__video-feature-item1 .blast__video-feature-content h3 {
+      color: #fff;
+      max-width: 445px;
+      margin-bottom: 36px;
+      text-transform: uppercase;
+    }
+
+    .blast__video-feature-item1 .blast__video-feature-content h3 span {
+      color: #F8ADC3;
+      display: block;
+    }
+
+    .blast__video-feature-item2 .blast__video-feature-content .video-feature-container2 h3 {
+      margin-bottom: 24px;
+    }
+
+    .blast__video-feature-item1 .blast__video-feature-content .video-feature-txt1 {
+      color: #FFF;
+      max-width: 445px;
+    }
+
+    .blast__video-feature-item2 .blast__video-feature-content .video-feature-wrapper {
+      align-items: flex-start;
+      justify-content: center;
+    }
+
+    .blast__video-feature-item2 .blast__video-feature-content h3 {
+      color: #fff;
+      margin-bottom: 36px;
+      text-align: center;
+      padding-top: 100px;
+    }
+
+    .blast__video-feature-item2 .blast__video-feature-content h3 span {
+      color: #F8ADC3;
+    }
+
+    .blast__video-feature-item2 .blast__video-feature-content .video-feature-txt1 {
+      color: #FFF;
+      text-align: center;
+    }
+
+    .blast__video-feature-section .content-text-1 {
+      position: absolute;
+      left: 23%;
+      bottom: 110%;
+    }
+
+    .content-text-1 h3 {
+      color: #FFF;
+      text-transform: uppercase;
+      margin-bottom: 36px;
+    }
+
+    .content-text-1 .content-text-wrapper {
+      max-width: 450px;
+    }
+
+    .content-text-1 .content-text-txt1 {
+      color: #FFF;
+    }
+
+    .blast__video-feature-section .content-text-2 {
+      position: absolute;
+      left: 23%;
+      top: 100%;
+      width: 17%;
+    }
+
+    .blast__video-feature-section .content-text-2 .content-text-wrapper1 {
+      margin-top: 100%;
+    }
+
+    .content-text-com .content-text-tle {
+      color: #BEFF74;
+      font-family: 'DINCond-Black';
+      font-size: 48px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 100%;
+      margin-bottom: 24px;
+    }
+
+    .content-text-com .content-text-wrapper.leave .content-text-tle {
+      opacity: 0;
+      transition: opacity .5s;
+      -webkit-transition-delay: 1.2s;
+      -moz-transition-delay: 1.2s;
+      transition-delay: 1.2s;
+
+    }
+
+    .content-text-com .content-text-wrapper1 .content-text-tle {
+      color: #F8ADC3;
+    }
+
+    .content-text-com .content-text {
+      color: #FFF;
+      font-family: 'franie-r';
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 145%;
+    }
+
+    .content-text-com .content-text-wrapper.leave .content-text {
+      opacity: 0;
+      transition: opacity .5s;
+      -webkit-transition-delay: 1.2s;
+      -moz-transition-delay: 1.2s;
+      transition-delay: 1.2s;
+    }
+
+    .content-text-com .content-text-line {
+      width: 100%;
+      height: 1px;
+      background: #FFF;
+      margin: 24px 0;
+      -webkit-transform: scaleX(0);
+      -moz-transform: scaleX(0);
+      -ms-transform: scaleX(0);
+      transform: scaleX(0);
+      -webkit-transition-property: -webkit-transform;
+      transition-property: -webkit-transform;
+      -moz-transition-property: transform, -moz-transform;
+      transition-property: transform;
+      transition-property: transform, -webkit-transform, -moz-transform;
+      -webkit-transition-duration: .3s;
+      -moz-transition-duration: .3s;
+      transition-duration: .3s;
+      -webkit-transition-timing-function: linear;
+      -moz-transition-timing-function: linear;
+      transition-timing-function: linear;
+      transform-origin: left;
+    }
+
+    .content-text-com .content-text-wrapper.active .content-text-line {
+      -webkit-transform: scaleX(1);
+      -moz-transform: scaleX(1);
+      -ms-transform: scaleX(1);
+      transform: scaleX(1);
+      -webkit-transition-delay: 0s;
+      -moz-transition-delay: 0s;
+      transition-delay: 0s;
+    }
+
+    .blast__video-feature-section .content-text-3 {
+      position: absolute;
+      left: 23%;
+      top: 75.3%;
+      width: 21.5%;
+    }
+
+    .blast__video-feature-section .content-text-svg {
+      position: absolute;
+      left: 40%;
+      top: 0;
+      height: 100vh;
+      width: 20%;
+      overflow: inherit;
+    }
+
+    .blast__video-feature-section .content-text-svg line {
+      -webkit-transition: stroke-dashoffset 1s;
+      -moz-transition: stroke-dashoffset 1s;
+      transition: stroke-dashoffset 1s;
+      -webkit-transition-delay: .3s;
+      -moz-transition-delay: .3s;
+      transition-delay: .3s;
+      stroke-dasharray: 2000;
+      stroke-dashoffset: 2000;
+    }
+
+    .blast__video-feature-section .content-text-svg.active line {
+      stroke-dashoffset: 0%;
+    }
+
+    .blast__video-feature-section .content-text-svg circle {
+      opacity: 0;
+      -webkit-transition: opacity .1s;
+      -moz-transition: opacity .1s;
+      transition: opacity .1s;
+    }
+
+    .blast__video-feature-section .content-text-svg.active circle {
+      opacity: 1;
+      -webkit-transition-delay: var(--enter-delay, 0.6s);
+      -moz-transition-delay: var(--enter-delay, 0.6s);
+      transition-delay: var(--enter-delay, 0.6s);
+    }
+
+    .content-text-com svg {
+      position: absolute;
+      top: 0;
+    }
+
+    .blast__video-feature-section .content-text-svg.leave circle {
+      -webkit-transition-delay: 0s;
+      -moz-transition-delay: 0s;
+      transition-delay: 0s;
+    }
+
+    .blast__video-feature-section .content-text-svg.leave line {
+      transition-delay: .1s;
+    }
+
+    .content-text-com .content-text-wrapper.leave .content-text-line {
+      -webkit-transition-delay: 1.1s;
+      -moz-transition-delay: 1.1s;
+      transition-delay: 1.1s;
+      transform-origin: left;
+    }
+
+    @media (min-width: 992px) and (max-width: 1450px) {
+      .blast__video-feature-item1 .blast__video-feature-content h3 {
+        max-width: 356px;
+        margin-bottom: 29px;
+      }
+
+      .blast__video-feature-item1 .blast__video-feature-content .video-feature-txt1 {
+        max-width: 356px;
+      }
+
+      .blast__video-feature-item2 .blast__video-feature-content h3 {
+        margin-bottom: 29px;
+        padding-top: 80px;
+      }
+
+      .content-text-1 h3 {
+        margin-bottom: 29px;
+      }
+
+      .content-text-com .content-text-tle {
+        font-size: 38px;
+        margin-bottom: 19px;
+      }
+
+      .content-text-com .content-text-line {
+        margin: 19px 0;
+      }
+
+      .vfe-item3-wrapper .vfe-item3-txt {
+        font-size: 13px;
+        max-width: 450px;
+        margin: 19px auto 0;
+      }
+
+      .blast__video-feature-item2 .blast__video-feature-content .video-feature-container2 h3 {
+        margin-bottom: 19px;
+      }
+    }
+
+    @media screen and (max-width: 991px) {
+      .blast__video-feature-item1 .blast__video-feature-content h3 {
+        text-align: center;
+        width: 6.3rem;
+        max-width: 100%;
+        margin-bottom: 0.32rem;
+      }
+
+      .blast__video-feature-item1 .blast__video-feature-content .video-feature-txt1 {
+        width: 6.3rem;
+        max-width: 100%;
+        text-align: center;
+      }
+
+      .blast__video-feature-content .video-feature-wrapper {
+        align-items: flex-start;
+        padding-top: 1.6rem;
+      }
+
+      .blast__video-feature-item2 .blast__video-feature-content h3 {
+        padding-top: 0;
+        margin-bottom: 0.32rem;
+      }
+
+      .blast__video-feature-section .content-text-1 {
+        left: 0.6rem;
+        width: 6.3rem;
+      }
+
+      .content-text-1 h3 {
+        margin-bottom: 0.32rem;
+        width: 6rem;
+      }
+
+      .blast__video-feature-section .content-text-2 {
+        left: 0.6rem;
+        width: 3.2rem;
+      }
+
+      .content-text-com .content-text-tle {
+        font-size: 0.72rem;
+        margin-bottom: 0.32rem;
+      }
+
+      .content-text-com .content-text-line {
+        margin: 0.32rem 0;
+      }
+
+      .content-text-com .content-text {
+        font-size: 0.26rem;
+      }
+
+      .vfe-item3-wrapper .vfe-item3-pic {
+        width: 2.96rem;
+        margin-top: 0.7rem;
+      }
+
+      .vfe-item3-wrapper .vfe-item3-cnt {
+        width: 6.3rem;
+        margin: 0.7rem auto 0;
+      }
+
+      .vfe-item3-wrapper .vfe-item3-txt {
+        font-size: 0.26rem;
+        margin-top: 0.32rem;
+      }
+
+      .blast__video-feature-section .content-text-svg {
+        width: 8%;
+        left: 51%;
+      }
+
+      .video-feature-container3 .content-text-txt1 {
+        display: none;
+      }
+
+      .blast__video-feature-item1 .blast__video-feature-content h3 span {
+        display: inline-flex;
+      }
+    }
+
+    /* 视频特性模块 end */
+
+
+    /* 无泄漏模块 start */
+    .blast__no-leak-wrapper {
+      position: relative;
+      height: 300vh;
+    }
+
+    .blast__no-leak-wrapper .blast__no-leak-stick {
+      height: calc(100vh - 60px);
+      top: 60px;
+      position: sticky;
+      overflow: hidden;
+    }
+
+    .blast__no-leak-wrapper .blast__no-leak-stick .blast__no-leak-inner {
+      width: 100%;
+      height: 100%;
+    }
+
+    .blast__no-leak-wrapper .blast__no-leak-item {
+      position: relative;
+      width: 100%;
+      height: 100%;
+    }
+
+    .blast__no-leak-wrapper .blast__no-leak-item1 video,
+    .blast__no-leak-wrapper .blast__no-leak-item1 .blast__no-leak-lazy-video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .blast__no-leak-wrapper .blast__no-leak-item1 {
+      display: flex;
+      align-items: center;
+    }
+
+    .blast__no-leak-wrapper .blast__no-leak-content-wrapper {
+      display: flex;
+      flex-flow: column;
+      align-items: center;
+      justify-content: center;
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      top: 0;
+      left: 0;
+    }
+
+    .blast__no-leak-wrapper .blast__no-leak-content-container {
+      max-width: 1135px;
+      width: 100%;
+      margin: 0 auto;
+      padding-inline: var(--container-gutter);
+    }
+
+    .blast__no-leak-content-container h3 {
+      color: #FFF;
+      margin-bottom: 36px;
+      max-width: 459px;
+      text-transform: uppercase;
+    }
+
+    .blast__no-leak-content-container .nlk-txt {
+      max-width: 459px;
+      color: #FFF;
+    }
+
+    .blast__no-leak-wrapper .blast__no-leak-item2,
+    .blast__no-leak-wrapper .blast__no-leak-item3 {
+      position: absolute;
+      width: 33.333%;
+      height: 100%;
+      top: 0;
+      right: 0;
+    }
+
+    .blast__no-leak-item picture,
+    .blast__no-leak-item picture img {
+      display: block;
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    @media (min-width: 992px) and (max-width: 1450px) {
+      .blast__no-leak-content-container h3 {
+        margin-bottom: 29px;
+        max-width: 367px;
+      }
+
+      .blast__no-leak-content-container .nlk-txt {
+        max-width: 367px;
+      }
+    }
+
+    @media screen and (max-width: 991px) {
+      .blast__no-leak-wrapper {
+        height: auto;
+      }
+
+      .blast__no-leak-wrapper .blast__no-leak-stick {
+        height: auto;
+        position: static;
+      }
+
+      .blast__no-leak-wrapper .blast__no-leak-stick .blast__no-leak-inner {
+        width: 100%;
+        height: auto;
+        display: flex;
+        flex-wrap: wrap;
+      }
+
+      .blast__no-leak-wrapper .blast__no-leak-item2,
+      .blast__no-leak-wrapper .blast__no-leak-item3 {
+        position: static;
+        width: 50%;
+      }
+
+      .blast__no-leak-item picture,
+      .blast__no-leak-item picture img {
+        position: static;
+      }
+
+      .blast__no-leak-wrapper .blast__no-leak-content-wrapper {
+        display: block;
+      }
+
+      .blast__no-leak-wrapper .blast__no-leak-content-container {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1.6rem 0 1.14rem;
+      }
+
+      .blast__no-leak-content-container h3 {
+        color: #FFF;
+        margin-bottom: 0;
+        max-width: 100%;
+        width: 6.3rem;
+        text-align: center;
+      }
+
+      .blast__no-leak-content-container .nlk-txt {
+        width: 6.3rem;
+        max-width: 100%;
+        color: #FFF;
+        text-align: center;
+      }
+    }
+
+    /* 无泄漏模块 end */
+
+    /* 可选颜色板块 start */
+    .available_color {
+      padding-top: 200px;
+    }
+
+    .available_color .blast-x-h3 {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .available_color .available_color-wrapper {
+      position: relative;
+      height: 500px;
+      width: 100%;
+    }
+
+    .available_color .available_color-inner {
+      display: flex;
+      /* align-items: center; */
+      justify-content: center;
+      position: relative;
+      /* overflow: hidden; */
+      height: 100%;
+      width: 100%;
+    }
+
+    .available_color .available_color-item {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: absolute;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .available_color .available_color-item img {
+      max-height: 356px;
+      width: auto;
+    }
+
+    .available_color .available_color-item .available_color-name {
+      color: #000;
+      text-align: center;
+      font-family: 'franie-r';
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 1.45;
+    }
+
+    @media (min-width: 992px) and (max-width: 1450px) {
+      .available_color {
+        padding-top: 160px;
+      }
+
+      .available_color .blast-x-h3 {
+        margin-bottom: 48px;
+      }
+
+      .available_color .available_color-item .available_color-name {
+        font-size: 13px;
+      }
+    }
+
+    @media screen and (max-width: 1023px) {
+      .available_color {
+        padding-top: 1.6rem;
+      }
+
+      .available_color .blast-x-h3 {
+        margin-bottom: 0.8rem;
+      }
+
+      .available_color .available_color-item .available_color-name {
+        font-size: 0.26rem;
+      }
+
+      .available_color .available_color-wrapper {
+        height: 743px;
+      }
+
+      .available_color .available_color-item img {
+        max-height: 291px;
+      }
+
+      .available_color .available_color-item {
+        gap: 24px;
+      }
+    }
+
+    /* 可选颜色板块 end */
+
+    /* 口味模块  start*/
+    .blast__taste-section {
+      padding: 100px 0 154px;
+    }
+
+    .blast__taste-container {
+      max-width: 1380px;
+      width: 100%;
+      margin: 0 auto;
+      padding-inline: var(--container-gutter);
+    }
+
+    .blast__taste-section h3 {
+      text-transform: uppercase;
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .blast__taste-section .blast__taste-carsoule {
+      overflow: hidden;
+    }
+
+    .blast__taste-section .mobile__check__bix {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .mobile__check__bix svg.swiper-button-disabled {
+      opacity: 0.3;
+    }
+
+    .blast__taste-section .blast__taste-txt {
+      color: #000;
+      text-align: center;
+      font-family: 'franie-r';
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 145%;
+      margin-top: 15px;
+    }
+
+    .blast__taste-section .blast__taste-txt.grey {
+      opacity: 0.3;
+    }
+
+    @media (min-width: 992px) and (max-width: 1450px) {
+      .blast__taste-section {
+        padding: 80px 0 123px;
+      }
+
+      .blast__taste-section h3 {
+        margin-bottom: 40px;
+      }
+
+      .blast__taste-section .blast__taste-txt {
+        font-size: 13px;
+        margin-top: 12px;
+      }
+
+      .blast__taste-section .mobile__check__bix {
+        margin-top: 24px;
+      }
+    }
+
+    @media screen and (max-width: 991px) {
+      .blast__taste-section {
+        padding: 2.6rem 0 1.6rem;
+      }
+
+      .blast__taste-section h3 {
+        text-align: left;
+        width: 6.3rem;
+        margin: 0 auto 0.72rem;
+      }
+
+      .blast__taste-section .blast__taste-txt {
+        font-size: 0.26rem;
+        margin-top: 0.19rem;
+      }
+
+      .blast__taste-section .mobile__check__bix {
+        margin-top: 36px;
+      }
+
+      custom-swiper .swiper-slide:nth-child(n+3) {
+        margin-top: 0px !important;
+      }
+    }
+
+    /* 口味模块  end*/
+
+    /* 如何使用板块 start */
+    .blast__how-to-use-section {
+      background: #C2C9F9;
+      padding: 160px 0 194px;
+    }
+
+    .how-to-use-container {
+      max-width: 1129px;
+      width: 100%;
+      margin: 0 auto;
+      padding-inline: var(--container-gutter);
+    }
+
+    .blast__how-to-use-section h3 {
+      text-align: center;
+      text-transform: uppercase;
+      margin-bottom: 48px;
+    }
+
+    .blast__how-to-use-section .hs-tabs {
+      display: flex;
+      border-radius: 43px;
+      background: #EBEBEB;
+      padding: 6px;
+      gap: 13px;
+      width: 100%;
+      max-width: 325px;
+      margin: 0 auto 48px;
+      position: relative;
+      cursor: pointer;
+    }
+
+    .hs-tabs .hs-tab-indicator {
+      position: absolute;
+      left: 0;
+      bottom: 6px;
+      height: calc(100% - 12px);
+      border-radius: 40px;
+      background: black;
+      transition: transform 0.3s ease, width 0.3s ease;
+      will-change: transform, width;
+    }
+
+    .blast__how-to-use-section .hs-tab {
+      display: flex;
+      z-index: 1;
+      align-items: center;
+      justify-content: center;
+      flex: 1;
+      color: #000;
+      font-family: 'franie-r';
+      font-size: 20px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 95%;
+      padding: 18px;
+      text-transform: uppercase;
+    }
+
+    .blast__how-to-use-section .hs-tab.active {
+      color: #FFF;
+      font-family: 'franie-s';
+    }
+
+    .blast__how-to-use-section .hs__item-step-wrapper {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .hs__item-step-wrapper .hs__item-step {
+      position: relative;
+      flex: 0 0 calc((100% - 15px * 2) / 3);
+      background: #EEF6FD;
+      padding: 20px;
+      display: flex;
+      /* align-items: center; */
+      gap: 26px;
+      flex-direction: column;
+    }
+
+    .hs__item-step-wrapper .hs__step-img {
+      text-align: center;
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 50px;
+    }
+
+    .hs__item-step-wrapper .hs__step-img img {
+      width: 100%;
+      object-fit: cover;
+    }
+
+    .hs__item-step-wrapper .hs__step-num {
+      display: inline-flex;
+      width: 36px;
+      height: 36px;
+      align-items: center;
+      justify-content: center;
+      border-radius: 18px;
+      background: #FFF;
+      color: #000;
+      text-align: right;
+      font-family: "D-DIN-Bold";
+      font-size: 20px;
+      font-style: normal;
+      font-weight: normal;
+      line-height: 1;
+      /* position: absolute; */
+      left: 30px;
+      top: 20px;
+    }
+
+    .hs__step-txt {
+      color: #000;
+      font-family: "franie-s-l";
+      font-size: 15px;
+      font-style: normal;
+      font-weight: normal;
+      line-height: 150%;
+      flex: 1;
+      /* max-width: 179px;  */
+    }
+
+    .blast__how-to-use-section .hs__item-video-wrapper {
+      display: flex;
+      flex-direction: column;
+      background: #FFF;
+      padding: 30px 25px;
+    }
+
+    .hs__item-video-wrapper .hs__item-video-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+
+    .hs__item-video-wrapper .hs__item-video-top img {
+      width: auto;
+    }
+
+    .hs__item-video-wrapper .hs__item-video-top .hs__item-video-txt {
+      color: #000;
+      text-align: right;
+      font-family: "D-DIN";
+      font-size: 30px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: 95%;
+    }
+
+    .hs__item-video {
+      width: 100%;
+      object-fit: cover;
+      border-radius: 16px;
+    }
+
+    .hs__item-video-txt1 {
+      color: #000;
+      text-align: center;
+      font-family: "D-DIN";
+      font-size: 22px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: 95%;
+      margin-top: 26px;
+    }
+
+    @media (min-width: 992px) and (max-width: 1450px) {
+      .blast__how-to-use-section {
+        padding: 128px 0 155px;
+      }
+
+      .blast__how-to-use-section h3 {
+        margin-bottom: 38px;
+      }
+
+      .blast__how-to-use-section .hs-tabs {
+        border-radius: 34px;
+        padding: 5px;
+        gap: 10px;
+        max-width: 260px;
+        margin: 0 auto 38px;
+      }
+
+      .hs-tabs .hs-tab-indicator {
+        bottom: 5px;
+        height: calc(100% - 10px);
+        border-radius: 34px;
+      }
+
+      .blast__how-to-use-section .hs-tab {
+        font-size: 16px;
+        padding: 14px;
+      }
+
+      .blast__how-to-use-section .hs__item-step-wrapper {
+        gap: 20px;
+      }
+
+      .hs__item-step-wrapper .hs__item-step {
+        flex: 0 0 calc((100% - 20px * 2) / 3);
+        padding: 16px;
+      }
+
+      .hs__item-step-wrapper .hs__step-num {
+        width: 29px;
+        height: 29px;
+        border-radius: 14px;
+        font-size: 16px;
+        right: 16px;
+        top: 16px;
+      }
+
+      .hs__item-step-wrapper .hs__step-img {
+        margin-top: 40px;
+      }
+
+      .hs__step-txt {
+        font-size: 11px;
+      }
+    }
+
+    @media screen and (max-width: 991px) {
+      .blast__how-to-use-section {
+        padding: 1.6rem 0;
+      }
+
+      .blast__how-to-use-section h3 {
+        margin-bottom: 0.72rem;
+      }
+
+      .blast__how-to-use-section .hs-tabs {
+        border-radius: 1rem;
+        padding: 0.08rem;
+        gap: 0.14rem;
+        max-width: 4.86rem;
+        margin: 0 auto 0.72rem;
+      }
+
+      .hs-tabs .hs-tab-indicator {
+        bottom: 0.08rem;
+        height: calc(100% - 0.16rem);
+        border-radius: 0.8rem;
+      }
+
+      .blast__how-to-use-section .hs-tab {
+        font-size: 0.26rem;
+        padding: 0.2rem;
+      }
+
+      .blast__how-to-use-section .hs__item-step-wrapper {
+        gap: 0.16rem;
+      }
+
+      .hs__item-step-wrapper .hs__item-step {
+        flex: 0 0 calc(100%);
+        padding: 0.24rem 0.24rem 0.24rem 0.32rem;
+        gap: 0.32rem;
+        flex-direction: row;
+        align-items: center;
+      }
+
+      .hs__item-step-wrapper .hs__step-img {
+        margin-top: 0px;
+        width: 3.12rem;
+        height: 3.12rem;
+      }
+
+      .hs__item-step-wrapper .hs__step-img img {
+        width: 100%;
+        height: 100%;
+      }
+
+      .hs__item-step-wrapper .hs__step-num {
+        position: absolute;
+        width: 0.52rem;
+        height: 0.52rem;
+        padding: 0.04rem;
+        gap: 0.12rem;
+        font-size: 0.36rem;
+        left: 0.32rem;
+        top: 0.24rem;
+        border-radius: 0.26rem;
+      }
+
+      .hs__step-txt {
+        font-size: 0.28rem;
+        width: 2.7rem;
+        max-width: 100%;
+        margin-top: 0.52rem;
+      }
+    }
+
+    /* 如何使用板块 end */
+
+    /* 参数板块 start*/
+    .opal__parameter-section {
+      padding: 197px 0 223px;
+    }
+
+    .parameter-container {
+      max-width: 1060px;
+      width: 100%;
+      margin: 0 auto;
+      padding-inline: var(--container-gutter);
+    }
+
+    .why-buy-container {
+      max-width: 1130px;
+      width: 100%;
+      margin: 0 auto;
+      padding-inline: var(--container-gutter);
+    }
+
+    .parameter__content-wrapper h4 {
+      color: #000;
+      font-size: 24px;
+      font-style: normal;
+      font-weight: 600;
+      line-height: 1.35;
+      max-width: 280px;
+    }
+
+    .parameter__content-wrapper {
+      display: flex;
+      gap: 80px;
+      margin-bottom: 24px;
+    }
+
+    .parameter__content-wrapper .parameter-cnt-tle {
+      color: #000;
+      font-size: 17px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 1.75;
+      margin-bottom: 10px;
+    }
+
+    .parameter__content-wrapper .parameter-cnt-p {
+      color: #000;
+      font-size: 15px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 175%;
+      margin-bottom: 24px;
+    }
+
+    .why-buy-wrapper {
+      margin-bottom: 180px;
+    }
+
+    .why-buy-wrapper h3 {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    .why-buy-wrapper h3 span {
+      color: #8136FF;
+    }
+
+    .why-buy-wrapper .why-buy-inner {
+      display: flex;
+      gap: 8px;
+    }
+
+    .why-buy-wrapper .why-buy-inner .why-buy-li {
+      background: #EEF6FD;
+      text-align: center;
+    }
+
+    .why-buy-wrapper .why-buy-inner .why-buy-li img {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+    }
+
+    .why-buy-wrapper .why-buy-inner .why-buy-lt {
+      padding: 60px 43px 70px 41px;
+    }
+
+    .why-buy-wrapper .why-buy-inner .why-buy-rt {
+      padding: 60px 25px 70px 25px;
+    }
+
+    .why-buy-wrapper .why-buy-prt {
+      margin-bottom: 24px;
+    }
+
+    .why-buy-wrapper .why-buy-txt-box {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      padding-right: 10px;
+    }
+
+    .why-buy-wrapper .why-buy-txt-box:nth-child(2) {
+      gap: 43px;
+    }
+
+    .why-buy-wrapper .why-buy-txt {
+      color: #000;
+      text-align: center;
+      font-family: 'franie-r';
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 145%;
+      flex: 1;
+    }
+
+    .why-buy-wrapper .why-buy-txt.why-buy-pr {
+      padding-right: 12px;
+    }
+
+    .why-buy-wrapper .why-buy-lt .why-buy-tle {
+      max-width: 278px;
+      margin: 0 auto 70px;
+    }
+
+    .why-buy-wrapper .why-buy-rt .why-buy-tle {
+      max-width: 335px;
+      margin: 0 auto 70px;
+    }
+
+    @media (min-width: 992px) and (max-width: 1450px) {
+      .opal__parameter-section {
+        padding: 158px 0 178px;
+      }
+
+      .parameter-container {
+        max-width: 848px;
+      }
+
+      .why-buy-container {
+        max-width: 904px;
+      }
+
+      .parameter__content-wrapper h4 {
+        font-size: 19px;
+        max-width: 224px;
+      }
+
+      .parameter__content-wrapper {
+        display: flex;
+        gap: 64px;
+        margin-bottom: 19px;
+      }
+
+      .parameter__content-wrapper .parameter-cnt-tle {
+        font-size: 14px;
+        margin-bottom: 8px;
+      }
+
+      .parameter__content-wrapper .parameter-cnt-p {
+        font-size: 12px;
+        margin-bottom: 19px;
+      }
+
+      .why-buy-wrapper .why-buy-txt-box {
+        gap: 16px;
+        padding-right: 10px;
+      }
+
+      .why-buy-wrapper .why-buy-txt-box:nth-child(2) {
+        gap: 34px;
+      }
+
+      .why-buy-wrapper {
+        margin-bottom: 144px;
+      }
+
+      .why-buy-wrapper h3 {
+        margin-bottom: 38px;
+      }
+
+      .why-buy-wrapper .why-buy-inner {
+        gap: 6px;
+      }
+
+      .why-buy-wrapper .why-buy-tle {
+        margin-bottom: 56px;
+      }
+
+      .why-buy-wrapper .why-buy-inner .why-buy-lt {
+        padding: 48px 34px 56px 33px;
+      }
+
+      .why-buy-wrapper .why-buy-inner .why-buy-rt {
+        padding: 48px 20px 56px 20px;
+      }
+
+      .why-buy-wrapper .why-buy-prt {
+        margin-bottom: 19px;
+      }
+
+      .why-buy-wrapper .why-buy-txt {
+        font-size: 13px;
+      }
+
+      .why-buy-wrapper .why-buy-txt.why-buy-pr {
+        padding-right: 10px;
+      }
+    }
+
+    @media screen and (max-width: 991px) {
+      .opal__parameter-section {
+        padding: 1.6rem 0 2rem;
+      }
+
+      .parameter__content-wrapper {
+        flex-direction: column;
+        gap: 0.8rem;
+        margin-bottom: 0.52rem;
+      }
+
+      .parameter__content-wrapper h4 {
+        font-size: 0.48rem;
+        width: 6.3rem;
+      }
+
+      .parameter__content-wrapper .parameter-cnt-tle {
+        font-size: 0.34rem;
+        margin-bottom: 0.12rem;
+      }
+
+      .parameter__content-wrapper .parameter-cnt-p {
+        font-size: 0.26rem;
+        margin-bottom: 0.28rem;
+      }
+
+      .why-buy-wrapper h3 {
+        width: 6.3rem;
+        margin: 0 auto 0.72rem;
+        text-align: left;
+        padding-right: 0.02rem;
+      }
+
+      .why-buy-wrapper .why-buy-inner {
+        flex-direction: column;
+        gap: 0.16rem;
+      }
+
+      .why-buy-wrapper .why-buy-inner .why-buy-lt {
+        padding: 0.72rem 0.28rem 0.72rem 0.34rem;
+      }
+
+      .why-buy-wrapper .why-buy-inner .why-buy-rt {
+        /* padding: 0.72rem 1.24rem 0.72rem 1.26rem; */
+        padding: 0.72rem 0.28rem 0.72rem 0.34rem;
+      }
+
+      .why-buy-wrapper .why-buy-lt .why-buy-tle {
+        max-width: 100%;
+        width: 3.34rem;
+        margin: 0 auto 0.52rem;
+      }
+
+      .why-buy-wrapper .why-buy-rt .why-buy-tle {
+        max-width: 100%;
+        width: 4.02rem;
+        margin: 0 auto 0.53rem;
+      }
+
+      .why-buy-wrapper .why-buy-prt {
+        margin-bottom: 0.3rem;
+      }
+
+      .why-buy-wrapper .why-buy-txt-box {
+        gap: 0.4rem;
+        padding-right: 0.19rem;
+      }
+
+      .why-buy-wrapper .why-buy-txt {
+        font-size: 0.24rem;
+      }
+      .why-buy-wrapper .why-buy-txt.why-buy-pr {
+        padding-right: 0px;
+      }
+
+      .why-buy-wrapper {
+        margin-bottom: 2.42rem;
+      }
+
+      .why-buy-wrapper .why-buy-inner .why-buy-rt .why-buy-txt-box {
+        gap: 0rem;
+      }
+
+      .why-buy-wrapper .why-buy-inner .why-buy-rt .why-buy-prt {
+        width: 4.2rem;
+        margin: 0 auto 0.3rem;
+      }
+
+      .opal__parameter-section .parameter__img-wrapper {
+        /* margin: 0 -0.4rem; */
+      }
+    }
+  </style>
+  <div id="header"></div>
+  <div class="product">
+    <!-- kv板块 -->
+    <kv-banner>
+      <section class="kv-section kv-destop-840">
+        <div class="kv__inner">
+          <div class="kv-logo">
+            <div class="custom__container">
+              <img src="assets/img/product/blast-x/1-2.svg" alt="">
+            </div>
+          </div>
+          <div class="kv__image-wrapper">
+            <picture class="kv__image-wrapper">
+              <source media="(max-width: 1023px)" srcset="assets/img/product/blast-x/en-Mob-01-1.webp">
+              <source media="(min-width: 1024px)" srcset="assets/img/product/blast-x/en-01-1.webp">
+              <img src="assets/img/product/blast-x/en-01-1.webp" class="kv-image">
+            </picture>
+          </div>
+          <div class="custom__container">
+            <div class="kv__text-wrapper">
+              <div class="content-box">
+                <div class="kv-cnt">
+                  <h1 class="">BLAST X</h1>
+                  <div class="kv-txt">BIG PUFFS, INTENSE FLAVOUR</div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </kv-banner>
+    <!-- 视频板块 -->
+    <section class="opal__video-section">
+      <div class="video__container">
+        <div class="opal__video-flex">
+          <div class="opal__video-wrapper to-top">
+            <h2>Get to Know DOJO <span>BLAST X</span></h2>
+            <lazy-video>
+                <video src="assets/img/product/blast-x/blast-x-video-en.mp4" muted playsinline loop poster="assets/img/product/blast-x/poster-english.webp"></video>
+            </lazy-video>
+            <!-- <picture class="opal__pic-wrapper">
+              <source media="(max-width: 1023px)" srcset="assets/img/product/blast-x/Mob-02-1.webp">
+              <source media="(min-width: 1024px)" srcset="assets/img/product/blast-x/02-1.webp">
+              <img src="assets/img/product/blast-x/02-1.webp" class="">
+            </picture> -->
+          </div>
+          <div class="opal__video-inner to-top" style="transition-delay: 0.2s;">
+            <h3 class="">The DOJO BLAST X is a fully legal pod system that combines modern design with ease of use.
+              Offering a diverse range of flavours, it is the ideal choice for both beginners and experienced vapers who
+              prioritize quality, safety, and everyday convenience.</h3>
+            <!-- <div class="paly__video-wrapper">
+                <a href="https://www.youtube.com/watch?v=J0_kMRl56Ho" class="paly__video-inner video-popup">
+                  <div class="play-txt">Watch the video</div>
+                  <div class="play-ico">
+                    <svg width="" height="" viewBox="0 0 23 22" fill="none">
+                      <circle cx="11.5" cy="11" r="10" stroke="currentColor" stroke-width="2" />
+                      <path
+                        d="M16.2852 10.134C16.9518 10.5189 16.9518 11.4812 16.2852 11.8661L9.85658 15.5776C9.18992 15.9625 8.35658 15.4814 8.35658 14.7116L8.35658 7.28853C8.35658 6.51873 9.18992 6.03761 9.85658 6.42251L16.2852 10.134Z"
+                        fill="currentColor" />
+                    </svg>
+                  </div>
+                </a>
+              </div> -->
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- 四大功能板块 -->
+    <section class="opal__four-function-section">
+      <div class="video__container">
+        <div class="four-function-inner">
+          <div class="four-function-item to-top">
+            <picture class="four-function__image-wrapper">
+              <source media="(max-width: 1023px)" srcset="assets/img/product/blast-x/Mob-03-1.webp?v=0.1">
+              <source media="(min-width: 1024px)" srcset="assets/img/product/blast-x/03-1.webp?v=0.1">
+              <img src="assets/img/product/blast-x/03-17e0c.webp?v=0.1" class="kv-image">
+            </picture>
+            <div class="four-function-tle">
+              <h3 class="four-function-color">10ml Large<br /> Capacity </h3>
+              <div class="four-function-txt">For Extended <br /> Use </div>
+            </div>
+          </div>
+          <div class="four-function-item to-top" style="transition-delay: 0.2s;">
+            <lazy-video>
+              <video class="four-function__image-wrapper" muted loop playsinline autoplay>
+                <source src="assets/img/product/blast-x/03-2.mp4" type="video/mp4" media="(min-width: 992px)">
+                <source src="assets/img/product/blast-x/Mob-03-2.mp4" type="video/mp4" media="(max-width: 991px)">
+              </video>
+            </lazy-video>
+            <div class="four-function-tle">
+              <h3 class="four-function-color">Dual Mesh <span class="din-bold-and">&</span> <br />Dual Mode</h3>
+              <div class="four-function-txt">For Intense <span class="and">&</span> <br /> Richer Flavour </div>
+            </div>
+          </div>
+          <div class="four-function-item to-top" style="transition-delay: 0.4s;">
+            <lazy-video>
+              <video class="four-function__image-wrapper" muted loop playsinline autoplay>
+                <source src="assets/img/product/blast-x/03-3.mp4" type="video/mp4" media="(min-width: 992px)">
+                <source src="assets/img/product/blast-x/Mob-03-3.mp4" type="video/mp4" media="(max-width: 991px)">
+              </video>
+            </lazy-video>
+            <div class="four-function-tle">
+              <h3 class="four-function-color">Replaceable<br /> Pod</h3>
+              <div class="four-function-txt">Eco-Friendly <span class="and">&</span> <br /> Budget-Friendly </div>
+            </div>
+          </div>
+          <div class="four-function-item to-top" style="transition-delay: 0.6s;">
+            <picture class="four-function__image-wrapper">
+              <source media="(max-width: 1023px)" srcset="assets/img/product/blast-x/Mob-03-4.webp">
+              <source media="(min-width: 1024px)" srcset="assets/img/product/blast-x/03-4.webp">
+              <img src="assets/img/product/blast-x/03-4.webp" class="kv-image">
+            </picture>
+            <div class="four-function-tle">
+              <h3 class="four-function-color">1000mAh <br /> Battery</h3>
+              <div class="four-function-txt">More Than <br /> 2 Days Of Use <br /> Per Charge </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- 特点模块 -->
+    <section class="blast__feature-section">
+      <feature-product>
+        <div class="blast__feature-wrapper">
+          <div class="blast__feature-stick">
+            <div class="blast__feature-container">
+              <div class="blast__feature-content">
+                <div class="blast__feature-tle">
+                  <h3 class="blast-x-h3 blast__feature-tle0">Easy to Carry</h3>
+                  <div class="blast__feature-txt">Compact, Pocket-friendly and Comfortable Grip</div>
+                </div>
+                <h3 class="blast-x-h3 blast__feature-tle1"><span>10ml Larger Capacity</span> <br /> for Extended Use
+                </h3>
+              </div>
+              <picture class="blast__feature-image1">
+                <source media="(max-width: 1023px)" srcset="assets/img/product/blast-x/Mob-04-1.webp">
+                <source media="(min-width: 1024px)" srcset="assets/img/product/blast-x/04-1.webp">
+                <img src="assets/img/product/blast-x/04-1.webp" class="">
+              </picture>
+              <div class="blast__feature-image-wrapper">
+                <div class="blast__feature-img-txt">
+                  <div class="blast__feature-img-txt-container">
+                    <picture class="blast__feature-img-txt1">
+                      <source media="(max-width: 1023px)" srcset="assets/img/product/blast-x/Mob-05-3.webp">
+                      <source media="(min-width: 1024px)" srcset="assets/img/product/blast-x/05-3.webp">
+                      <img src="assets/img/product/blast-x/05-3.webp" class="">
+                    </picture>
+                    <picture class="blast__feature-img-txt2">
+                      <source media="(max-width: 1023px)" srcset="assets/img/product/blast-x/Mob-05-4.webp">
+                      <source media="(min-width: 1024px)" srcset="assets/img/product/blast-x/05-4.webp">
+                      <img src="assets/img/product/blast-x/05-4.webp" class="">
+                    </picture>
+                    <picture class="blast__feature-img-txt3">
+                      <source media="(max-width: 1023px)" srcset="assets/img/product/blast-x/Mob-05-5.webp">
+                      <source media="(min-width: 1024px)" srcset="assets/img/product/blast-x/05-5.webp">
+                      <img src="assets/img/product/blast-x/05-5.webp" class="">
+                    </picture>
+                    <picture class="blast__feature-img-txt4">
+                      <source media="(max-width: 1023px)" srcset="assets/img/product/blast-x/Mob-05-6.webp">
+                      <source media="(min-width: 1024px)" srcset="assets/img/product/blast-x/05-6.webp">
+                      <img src="assets/img/product/blast-x/05-6.webp" class="">
+                    </picture>
+                  </div>
+                </div>
+                <div class="blast__feature-img-box">
+                  <div class="blast__feature-img-pts">
+                    <picture class="blast__feature-img2">
+                      <source media="(max-width: 1023px)" srcset="assets/img/product/blast-x/Mob-05-2.webp">
+                      <source media="(min-width: 1024px)" srcset="assets/img/product/blast-x/05-2.webp">
+                      <img src="assets/img/product/blast-x/05-2.webp" class="">
+                    </picture>
+                    <picture class="blast__feature-img3">
+                      <source media="(max-width: 1023px)" srcset="assets/img/product/blast-x/Mob-05-1.webp">
+                      <source media="(min-width: 1024px)" srcset="assets/img/product/blast-x/05-1.webp">
+                      <img src="assets/img/product/blast-x/05-1.webp" class="">
+                    </picture>
+                  </div>
+                </div>
+                <div class="blast__feature-img-cnt">
+                  <div class="blast__feature-svg">
+                    <div class="blast__feature-svg-grid">
+                      <svg version="1.1" viewBox="0 0 2419 527" class="blast__feature-svg-img01">
+                        <path class="st0"
+                          d="M152.251,134.9H108.281V8.5h178.62v439.67H152.251V134.9ZM557.839,292.35C557.839,301.622,555.087,310.492,549.394,317.084C543.657,323.727,535.107,327.85,523.99,327.85C508.77,327.85,497.058,319.657,492.926,305.85H354.361C355.01,348.335,372.21,384.408,401.34,410.029C431.063,436.172,473.345,451.55,523.439,451.55C571.575,451.55,612.19,436.054,640.746,409.591C669.288,383.141,685.939,345.594,685.939,301.149C685.939,257.168,671.15,219.861,646.001,193.565C620.86,167.278,585.227,151.85,543.24,151.85C533.587,151.85,522.776,153.462,511.829,155.651L508.333,156.351L511.94,132.55H660.639V11.0498H394.732L360.19,273.35H495.158C497.702,269.7,500.931,266.504,505.187,264.17C509.882,261.595,515.673,260.149,522.889,260.149C530.919,260.149,539.622,262.005,546.382,267.038C553.259,272.157,557.839,280.357,557.839,292.35ZM738.32,483.89l54.41-187.96,128.6,41.77-65.4,184.66-117.61-38.47ZM738.32,483.89l54.41-187.96,128.6,41.77-65.4,184.66-117.61-38.47ZM954.3,229.98c0-134.1,93.98-227.53,228.63-227.53s228.63,93.43,228.63,227.53-93.98,228.63-228.63,228.63-228.63-93.98-228.63-228.63ZM1182.93,321.21c50.56,0,85.74-37.37,85.74-91.23s-35.17-90.13-85.74-90.13-85.74,36.82-85.74,90.13,35.17,91.23,85.74,91.23ZM1455.52,229.98c0-134.1,93.98-227.53,228.63-227.53s228.63,93.43,228.63,227.53-93.98,228.63-228.63,228.63-228.63-93.98-228.63-228.63ZM1684.15,321.21c50.56,0,85.74-37.37,85.74-91.23s-35.17-90.13-85.74-90.13-85.74,36.82-85.74,90.13,35.17,91.23,85.74,91.23ZM1956.75,229.98c0-134.1,93.98-227.53,228.63-227.53s228.63,93.43,228.63,227.53-93.98,228.63-228.63,228.63-228.63-93.98-228.63-228.63ZM2185.38,321.21c50.56,0,85.74-37.37,85.74-91.23s-35.17-90.13-85.74-90.13-85.74,36.82-85.74,90.13,35.17,91.23,85.74,91.23Z" />
+                      </svg>
+                      <svg version="1.1" viewBox="0 0 2419 527" class="blast__feature-svg-img02">
+                        <defs>
+                          <style>
+                            .st0 {
+                              fill: none;
+                              stroke: #fff;
+                              stroke-miterlimit: 10;
+                              stroke-width: 4.9px;
+                            }
+
+                            .st1 {
+                              fill: #fff;
+                            }
+
+                            .st2 {
+                              clip-path: url(#clippath);
+                            }
+                          </style>
+                          <clipPath id="clippath">
+                            <path class="st0"
+                              d="M152.251,134.9H108.281V8.5h178.62v439.67H152.251V134.9ZM557.839,292.35C557.839,301.622,555.087,310.492,549.394,317.084C543.657,323.727,535.107,327.85,523.99,327.85C508.77,327.85,497.058,319.657,492.926,305.85H354.361C355.01,348.335,372.21,384.408,401.34,410.029C431.063,436.172,473.345,451.55,523.439,451.55C571.575,451.55,612.19,436.054,640.746,409.591C669.288,383.141,685.939,345.594,685.939,301.149C685.939,257.168,671.15,219.861,646.001,193.565C620.86,167.278,585.227,151.85,543.24,151.85C533.587,151.85,522.776,153.462,511.829,155.651L508.333,156.351L511.94,132.55H660.639V11.0498H394.732L360.19,273.35H495.158C497.702,269.7,500.931,266.504,505.187,264.17C509.882,261.595,515.673,260.149,522.889,260.149C530.919,260.149,539.622,262.005,546.382,267.038C553.259,272.157,557.839,280.357,557.839,292.35ZM738.32,483.89l54.41-187.96,128.6,41.77-65.4,184.66-117.61-38.47ZM738.32,483.89l54.41-187.96,128.6,41.77-65.4,184.66-117.61-38.47ZM954.3,229.98c0-134.1,93.98-227.53,228.63-227.53s228.63,93.43,228.63,227.53-93.98,228.63-228.63,228.63-228.63-93.98-228.63-228.63ZM1182.93,321.21c50.56,0,85.74-37.37,85.74-91.23s-35.17-90.13-85.74-90.13-85.74,36.82-85.74,90.13,35.17,91.23,85.74,91.23ZM1455.52,229.98c0-134.1,93.98-227.53,228.63-227.53s228.63,93.43,228.63,227.53-93.98,228.63-228.63,228.63-228.63-93.98-228.63-228.63ZM1684.15,321.21c50.56,0,85.74-37.37,85.74-91.23s-35.17-90.13-85.74-90.13-85.74,36.82-85.74,90.13,35.17,91.23,85.74,91.23ZM1956.75,229.98c0-134.1,93.98-227.53,228.63-227.53s228.63,93.43,228.63,227.53-93.98,228.63-228.63,228.63-228.63-93.98-228.63-228.63ZM2185.38,321.21c50.56,0,85.74-37.37,85.74-91.23s-35.17-90.13-85.74-90.13-85.74,36.82-85.74,90.13,35.17,91.23,85.74,91.23Z" />
+                          </clipPath>
+                        </defs>
+                        <g class="st2">
+                          <g>
+                            <rect class="st1" x="1549.36" y="-543.94" width="1503.9" height="1503.9" rx="751.95"
+                              ry="751.95" />
+                            <path class="st1"
+                              d="M2301.31,960.72c-101.17,0-199.5-19.98-292.27-59.39-89.55-38.05-170.08-92.45-239.34-161.71s-123.67-149.79-161.71-239.34c-39.41-92.77-59.39-191.1-59.39-292.27s19.98-199.5,59.39-292.27c38.04-89.55,92.45-170.08,161.71-239.34,69.26-69.26,149.78-123.67,239.34-161.71,92.77-39.41,191.1-59.39,292.27-59.39s199.5,19.98,292.27,59.39c89.55,38.04,170.08,92.45,239.34,161.71,69.26,69.26,123.67,149.79,161.71,239.34,39.41,92.77,59.39,191.1,59.39,292.27s-19.98,199.5-59.39,292.27c-38.04,89.55-92.45,170.08-161.71,239.34-69.26,69.26-149.78,123.67-239.34,161.71-92.77,39.41-191.1,59.39-292.27,59.39ZM2301.31-543.18c-100.96,0-199.09,19.94-291.67,59.27-89.37,37.97-169.73,92.27-238.86,161.39-69.12,69.12-123.42,149.48-161.39,238.86-39.33,92.58-59.27,190.71-59.27,291.67s19.94,199.09,59.27,291.67c37.97,89.37,92.27,169.73,161.39,238.86,69.12,69.12,149.48,123.42,238.86,161.39,92.58,39.33,190.71,59.27,291.67,59.27s199.09-19.94,291.67-59.27c89.37-37.97,169.73-92.27,238.86-161.39,69.12-69.12,123.42-149.49,161.39-238.86,39.33-92.58,59.27-190.71,59.27-291.67s-19.94-199.09-59.27-291.67c-37.97-89.37-92.27-169.73-161.39-238.86-69.12-69.12-149.48-123.42-238.86-161.39-92.58-39.33-190.71-59.27-291.67-59.27h0Z" />
+                          </g>
+                          <g>
+                            <path
+                              d="M2669.99-546.26c.74.32,1.62.83,2.07,1.23l-.47.65c-.42-.41-1.3-.96-2.03-1.3l.43-.58ZM2669.85-539.29c.57-.94,1.39-2.54,1.98-3.89l.59.43c-.53,1.26-1.27,2.75-1.79,3.67.05.06.06.12.06.16s-.01.09-.04.13l-.81-.51ZM2670.53-549.48c.71.34,1.59.89,2.01,1.3l-.47.63c-.42-.42-1.28-1-2-1.36l.46-.58ZM2676.86-543.43c-.04.07-.12.11-.25.11.22.68.54,1.32.94,1.87.63-.4,1.41-.99,1.9-1.41l.61.6s-.08.05-.14.05c-.04,0-.06,0-.09-.01-.47.38-1.26.89-1.89,1.27.68.75,1.55,1.33,2.58,1.66-.16.15-.38.42-.48.62-1.87-.68-3.18-2.14-3.91-4.08-.29.31-.63.59-.99.86h.18c-.01.08-.07.14-.22.16v1.9l2.4-.42.02.62c-1.42.29-2.91.59-3.85.75-.01.09-.08.14-.15.16l-.32-.81c.34-.05.73-.11,1.16-.19v-1.66c-.59.35-1.21.66-1.83.89-.09-.14-.31-.43-.44-.56,1.35-.49,2.8-1.33,3.67-2.37-.78.06-1.48.12-2.03.15-.01.08-.08.13-.16.15l-.28-.82,1.02-.05c.39-.56.86-1.39,1.13-1.96l.89.26c-.04.07-.12.11-.25.12-.25.45-.64,1.05-1,1.54l2.96-.16c-.34-.33-.71-.66-1.05-.93l.57-.28c.76.59,1.65,1.45,2.07,2l-.6.34c-.13-.18-.29-.38-.48-.58l-1.86.15.16.06ZM2675.19-546.65c-.02.06-.11.11-.24.09-.47.79-1.32,1.56-2.13,2.04-.12-.13-.36-.36-.51-.48.76-.41,1.57-1.14,2.01-1.94l.86.28ZM2680.46-548.55v.69h-7.71v-.69h3.31v-1.05l1.01.07c-.01.08-.08.14-.24.16v.81h3.62ZM2675.47-547.2h2.8c.42.89,1.4,1.67,2.31,2.04-.16.13-.41.4-.53.59-.86-.43-1.73-1.14-2.23-1.97h-2.35v-.66Z" />
+                            <path
+                              d="M2681.74-546.26c.74.32,1.62.83,2.07,1.23l-.47.65c-.42-.41-1.3-.96-2.03-1.3l.43-.58ZM2681.6-539.29c.57-.94,1.39-2.54,1.98-3.89l.59.43c-.53,1.26-1.27,2.75-1.79,3.67.05.06.06.12.06.16s-.01.09-.04.13l-.81-.51ZM2682.28-549.48c.71.34,1.59.89,2.01,1.3l-.47.63c-.42-.42-1.28-1-2-1.36l.46-.58ZM2688.62-543.43c-.04.07-.12.11-.25.11.22.68.54,1.32.94,1.87.63-.4,1.41-.99,1.9-1.41l.61.6s-.08.05-.14.05c-.04,0-.06,0-.09-.01-.47.38-1.26.89-1.89,1.27.68.75,1.55,1.33,2.58,1.66-.16.15-.38.42-.48.62-1.87-.68-3.18-2.14-3.91-4.08-.29.31-.63.59-.99.86h.18c-.01.08-.07.14-.22.16v1.9l2.4-.42.02.62c-1.42.29-2.91.59-3.85.75-.01.09-.08.14-.15.16l-.32-.81c.34-.05.73-.11,1.16-.19v-1.66c-.59.35-1.21.66-1.83.89-.09-.14-.31-.43-.44-.56,1.35-.49,2.8-1.33,3.67-2.37-.78.06-1.48.12-2.03.15-.01.08-.08.13-.16.15l-.28-.82,1.02-.05c.39-.56.86-1.39,1.13-1.96l.89.26c-.04.07-.12.11-.25.12-.25.45-.64,1.05-1,1.54l2.96-.16c-.34-.33-.71-.66-1.05-.93l.57-.28c.76.59,1.65,1.45,2.07,2l-.6.34c-.13-.18-.29-.38-.48-.58l-1.86.15.16.06ZM2686.95-546.65c-.02.06-.11.11-.24.09-.47.79-1.32,1.56-2.13,2.04-.12-.13-.36-.36-.51-.48.76-.41,1.57-1.14,2.01-1.94l.86.28ZM2692.21-548.55v.69h-7.71v-.69h3.31v-1.05l1.01.07c-.01.08-.08.14-.24.16v.81h3.62ZM2687.23-547.2h2.8c.42.89,1.4,1.67,2.31,2.04-.16.13-.41.4-.53.59-.86-.43-1.73-1.14-2.23-1.97h-2.35v-.66Z" />
+                            <path
+                              d="M2693.84-550.01h9.4v11.75h-9.4v-11.75ZM2694.42-539.33l3.74-4.8-3.74-4.8v9.61ZM2702.27-549.42h-7.47l3.74,4.8,3.74-4.8ZM2702.27-538.85l-3.74-4.8-3.74,4.8h7.47ZM2702.65-539.33v-9.61l-3.74,4.8,3.74,4.8Z" />
+                            <path
+                              d="M2705.23-546.26c.81.26,1.83.72,2.35,1.1l-.44.68c-.51-.39-1.5-.89-2.33-1.19l.41-.6ZM2705.24-539.37c.65-.92,1.6-2.5,2.28-3.85l.58.53c-.62,1.25-1.47,2.73-2.07,3.64.03.06.06.11.06.15,0,.06-.02.11-.06.14l-.79-.61ZM2705.92-549.49c.8.31,1.79.83,2.28,1.26l-.46.67c-.48-.45-1.45-1.01-2.26-1.34l.43-.59ZM2712.16-540.15h3.58v.78h-7.98v-.78h3.57v-7.4h-2.74v-.78h6.72v.78h-3.16v7.4Z" />
+                            <path
+                              d="M2717.35-550.01h9.4v11.75h-9.4v-11.75ZM2717.93-539.33l3.74-4.8-3.74-4.8v9.61ZM2725.78-549.42h-7.47l3.74,4.8,3.74-4.8ZM2725.78-538.85l-3.74-4.8-3.74,4.8h7.47ZM2726.16-539.33v-9.61l-3.74,4.8,3.74,4.8Z" />
+                            <path
+                              d="M2730.66-544.88v3.88c.92,1.41,2.65,1.41,4.67,1.41,1.35,0,3-.03,3.97-.09-.11.18-.22.53-.26.75-.81.02-2.11.05-3.3.05-2.62,0-4.25,0-5.42-1.46-.52.53-1.07,1.05-1.5,1.46,0,.09-.02.13-.11.18l-.45-.8c.49-.39,1.1-.9,1.63-1.41v-3.21h-1.52v-.75h2.27ZM2729.1-549.3c.72.56,1.52,1.39,1.86,1.99l-.66.46c-.32-.61-1.1-1.47-1.81-2.04l.61-.4ZM2731.64-543.47c-.01.09-.07.15-.13.19l-.38-.83c.41-.12.93-.28,1.5-.46v-2.13h-1.39v-.71h1.39v-2.15l.95.06c-.01.08-.07.13-.22.15v1.94h1.27v.71h-1.27v1.89l1.22-.4.11.63-1.33.49v2.85c0,.8-.42.86-1.7.86-.05-.19-.15-.48-.26-.67.25,0,.48.01.66.01.52,0,.58,0,.58-.2v-2.6l-1,.35ZM2735.8-545.42c0,1.21-.02,3.56-1.57,5.17-.09-.16-.34-.42-.53-.53,1.23-1.29,1.37-3.04,1.37-4.48v-3.55l.63.16c.99-.25,2.02-.58,2.63-.88l.71.58s-.07.05-.13.05c-.02,0-.06,0-.09-.01-.73.32-1.93.65-3.02.88v1.9h3.36v.7h-1.25v5.18h-.72v-5.18h-1.4Z" />
+                            <path
+                              d="M2743.98-546.48l.56.26s-.07.11-.13.14c-.61,2.96-2.06,5.15-3.81,6.33-.14-.2-.45-.51-.63-.63,1.59-.99,2.9-2.81,3.5-5.26h-3.18v-.8h3.55l.14-.03ZM2745.98-547.4c.26.98.61,1.92,1.03,2.78.99-.83,2.19-2.07,2.91-3.02l.83.62c-.06.07-.16.08-.26.07-.81.89-2.13,2.15-3.15,2.97.94,1.64,2.2,2.97,3.81,3.65-.2.16-.47.48-.61.72-2.14-1.02-3.61-3.11-4.57-5.66v5.44c0,1.07-.49,1.16-2.7,1.16-.05-.23-.2-.63-.33-.86.45.01.86.01,1.19.01.99,0,1.02,0,1.02-.32v-9.74l1.06.06c-.01.09-.07.15-.23.16v1.94Z" />
+                          </g>
+                        </g>
+                        <path class="st0"
+                          d="M152.251,134.9H108.281V8.5h178.62v439.67H152.251V134.9ZM557.839,292.35C557.839,301.622,555.087,310.492,549.394,317.084C543.657,323.727,535.107,327.85,523.99,327.85C508.77,327.85,497.058,319.657,492.926,305.85H354.361C355.01,348.335,372.21,384.408,401.34,410.029C431.063,436.172,473.345,451.55,523.439,451.55C571.575,451.55,612.19,436.054,640.746,409.591C669.288,383.141,685.939,345.594,685.939,301.149C685.939,257.168,671.15,219.861,646.001,193.565C620.86,167.278,585.227,151.85,543.24,151.85C533.587,151.85,522.776,153.462,511.829,155.651L508.333,156.351L511.94,132.55H660.639V11.0498H394.732L360.19,273.35H495.158C497.702,269.7,500.931,266.504,505.187,264.17C509.882,261.595,515.673,260.149,522.889,260.149C530.919,260.149,539.622,262.005,546.382,267.038C553.259,272.157,557.839,280.357,557.839,292.35ZM738.32,483.89l54.41-187.96,128.6,41.77-65.4,184.66-117.61-38.47ZM738.32,483.89l54.41-187.96,128.6,41.77-65.4,184.66-117.61-38.47ZM954.3,229.98c0-134.1,93.98-227.53,228.63-227.53s228.63,93.43,228.63,227.53-93.98,228.63-228.63,228.63-228.63-93.98-228.63-228.63ZM1182.93,321.21c50.56,0,85.74-37.37,85.74-91.23s-35.17-90.13-85.74-90.13-85.74,36.82-85.74,90.13,35.17,91.23,85.74,91.23ZM1455.52,229.98c0-134.1,93.98-227.53,228.63-227.53s228.63,93.43,228.63,227.53-93.98,228.63-228.63,228.63-228.63-93.98-228.63-228.63ZM1684.15,321.21c50.56,0,85.74-37.37,85.74-91.23s-35.17-90.13-85.74-90.13-85.74,36.82-85.74,90.13,35.17,91.23,85.74,91.23ZM1956.75,229.98c0-134.1,93.98-227.53,228.63-227.53s228.63,93.43,228.63,227.53-93.98,228.63-228.63,228.63-228.63-93.98-228.63-228.63ZM2185.38,321.21c50.56,0,85.74-37.37,85.74-91.23s-35.17-90.13-85.74-90.13-85.74,36.82-85.74,90.13,35.17,91.23,85.74,91.23Z" />
+                      </svg>
+                    </div>
+                    <div class="ct">puffs</div>
+                  </div>
+
+                </div>
+              </div>
+              <div class="blast__feature-note">DOJO BLAST X features a high-capacitys <span> 10ml replaceable
+                  pod</span>, delivering up to <span>15,000 puffs</span> while reducing long-term costs and minimizing
+                environmental impact.</div>
+              <div class="blast__feature-box1">
+                <div class="blast__feature-box1-content">
+                  <div class="blast__feature-box1-top">
+                    <h3 class="blast-x-h3">Click and Vape, Instantly Ready</h3>
+                    <div class="blast__feature-box1-txt">With a click, the e-liquid flows to the mesh coil, eliminating
+                      wait times and letting you vape immediately. </div>
+                  </div>
+                  <div class="blast__feature-box1-video">
+                    <video class="blast__feature__video-wrapper" muted loop playsinline>
+                      <source src="assets/img/product/blast-x/07-1.mp4" type="video/mp4" media="(min-width: 992px)">
+                      <source src="assets/img/product/blast-x/Mob-07-1.mp4" type="video/mp4"
+                        media="(max-width: 991px)">
+                    </video>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </feature-product>
+    </section>
+    <!-- 视频特性模块 -->
+    <feature-video>
+      <section class="blast__video-feature-section">
+        <div class="blast__video-feature-wrapper">
+          <div class="blast__video-feature-item blast__video-feature-item1">
+            <lazy-video class="blast__feature-lazy-video">
+              <video class="blast__video-features" muted loop playsinline autoplay>
+                <source src="assets/img/product/blast-x/08-1.mp4" type="video/mp4" media="(min-width: 992px)">
+                <source src="assets/img/product/blast-x/Mob-08-1.mp4" type="video/mp4" media="(max-width: 991px)">
+              </video>
+            </lazy-video>
+            <div class="blast__video-feature-content">
+              <div class="video-feature-wrapper">
+                <div class="video-feature-container">
+                  <h3 class="blast-x-h3"><span>Dual Mesh</span> For Intense Flavour Blast</h3>
+                  <div class="blast-x-txt video-feature-txt1">Ensures efficient atomization and even heating, delivering
+                    consistent vapour production and exceptional flavour extraction for richer, dense clouds.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="blast__video-feature-item blast__video-feature-item2">
+            <div class="blast__video-feature-item blast__video-feature-item3">
+              <div class="vfe-item3-container">
+                <div class="vfe-item3-wrapper">
+                  <div class="vfe-item3-pic">
+                    <picture class="vfe-item3-pic1">
+                      <source media="(max-width: 1023px)" srcset="assets/img/product/blast-x/Mob-10-1.webp">
+                      <source media="(min-width: 1024px)" srcset="assets/img/product/blast-x/10-1.webp">
+                      <img src="assets/img/product/blast-x/10-1.webp" class="">
+                    </picture>
+                    <picture class="vfe-item3-pic2">
+                      <source media="(max-width: 1023px)" srcset="assets/img/product/blast-x/Mob-10-2.webp">
+                      <source media="(min-width: 1024px)" srcset="assets/img/product/blast-x/10-2.webp">
+                      <img src="assets/img/product/blast-x/10-2.webp" class="">
+                    </picture>
+                  </div>
+                  <div class="vfe-item3-cnt">
+                    <h3 class="blast-x-h3"><span>LED</span> Screen Display</h3>
+                    <div class="vfe-item3-txt">Monitor Battery Power and Dual Mode, stay informed</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="blast__video-feature-item blast__video-feature-item21">
+              <video class="blast__video-features" muted loop playsinline>
+                <source src="assets/img/product/blast-x/09-1.mp4" type="video/mp4" media="(min-width: 992px)">
+                <source src="assets/img/product/blast-x/Mob-09-1.mp4" type="video/mp4" media="(max-width: 991px)">
+              </video>
+              <div class="blast__video-feature-content">
+                <div class="video-feature-wrapper">
+                  <div class="video-feature-container video-feature-container2">
+                    <h3 class="blast-x-h3 uppercase">Powerful <span>1000mAh</span> Battery</h3>
+                    <div class="blast-x-txt video-feature-txt1">More than 2 days of use per charge</div>
+                  </div>
+                </div>
+              </div>
+              <div class="content-text-1">
+                <div class="content-text-wrapper video-feature-container3">
+                  <h3 class="blast-x-h3">Eco & Power Mode Switch</h3>
+                  <div class="blast-x-txt content-text-txt1">Eco Mode: long-lasting vaping, up to 15,000 puffs</div>
+                </div>
+              </div>
+              <div class="content-text-com content-text-2">
+                <div class="content-text-wrapper content-text-wrapper0">
+                  <div class="content-text-tle">Eco Mode</div>
+                  <div class="content-text-line"></div>
+                  <div class="content-text">Long-lasting vaping, up to 15,000 puffs</div>
+                </div>
+                <div class="content-text-wrapper content-text-wrapper1">
+                  <div class="content-text-tle">Power Mode</div>
+                  <div class="content-text-line"></div>
+                  <div class="content-text">richer flavour and thicker vapour</div>
+                </div>
+              </div>
+              <svg class="content-text-svg content-text-svg1">
+                <line x1="0%" y1="96%" x2="100%" y2="620" stroke="#FFF" stroke-width="1" class="prepare"></line>
+                <circle cx="100%" cy="620" r="4" fill="#BEFF74" class="svg__circle"></circle>
+              </svg>
+              <svg class="content-text-svg content-text-svg2">
+                <line x1="0%" y1="96%" x2="100%" y2="550" stroke="#FFF" stroke-width="1" class="prepare"></line>
+                <circle cx="100%" cy="550" r="4" fill="#F8ADC3" class="svg__circle"></circle>
+              </svg>
+            </div>
+          </div>
+
+        </div>
+      </section>
+    </feature-video>
+    <!-- 无泄漏模块 -->
+    <section class="blast__no-leak-section">
+      <leak-scroll>
+        <div class="blast__no-leak-wrapper">
+          <div class="blast__no-leak-stick">
+            <div class="blast__no-leak-inner">
+              <div class="blast__no-leak-item blast__no-leak-item1">
+                <lazy-video class="blast__no-leak-lazy-video">
+                  <video class="blast__no-leak-video-wrapper" muted loop playsinline autoplay>
+                    <source src="assets/img/product/blast-x/11-1.mp4" type="video/mp4" media="(min-width: 992px)">
+                    <source src="assets/img/product/blast-x/Mob-11-1.mp4" type="video/mp4" media="(max-width: 991px)">
+                  </video>
+                </lazy-video>
+                <div class="blast__no-leak-content-wrapper">
+                  <div class="blast__no-leak-content-container">
+                    <h3 class="blast-x-h3">Leak-Free Design</h3>
+                    <div class="blast-x-txt nlk-txt">Powered by VAPORESSO's SSS Leak-Resistant Technology, it guarantees
+                      a mess-free vaping experience, you can carry it in your pocket or bag without worrying about
+                      leaks.</div>
+                  </div>
+                </div>
+
+              </div>
+              <div class="blast__no-leak-item blast__no-leak-item2">
+                <picture class="">
+                  <source media="(max-width: 1023px)" srcset="assets/img/product/blast-x/Mob-11-2.webp">
+                  <source media="(min-width: 1024px)" srcset="assets/img/product/blast-x/11-2.webp">
+                  <img src="assets/img/product/blast-x/11-2.webp" class="">
+                </picture>
+              </div>
+              <div class="blast__no-leak-item blast__no-leak-item3">
+                <picture class="">
+                  <source media="(max-width: 1023px)" srcset="assets/img/product/blast-x/Mob-11-3.webp">
+                  <source media="(min-width: 1024px)" srcset="assets/img/product/blast-x/11-3.webp">
+                  <img src="assets/img/product/blast-x/11-3.webp" class="">
+                </picture>
+              </div>
+            </div>
+          </div>
+        </div>
+      </leak-scroll>
+    </section>
+    <!-- 可选颜色板块 -->
+    <c-product-stack>
+      <section class="blast__available_color-section available_color">
+        <div class="video__container">
+          <h3 class="blast-x-h3 to-top uppercase">Available Colours</h3>
+          <div class="available_color-wrapper">
+            <div class="available_color-inner">
+              <div class="available_color-item">
+                <img src="assets/img/product/blast-x/14-1.webp" alt="Pink White">
+                <div class="available_color-name">White</div>
+              </div>
+              <div class="available_color-item">
+                <img src="assets/img/product/blast-x/14-2.webp" alt="Pink Black">
+                <div class="available_color-name">Black</div>
+              </div>
+              <div class="available_color-item">
+                <img src="assets/img/product/blast-x/14-3.webp" alt="Pink Pink">
+                <div class="available_color-name">Pink</div>
+              </div>
+              <div class="available_color-item">
+                <img src="assets/img/product/blast-x/14-4.webp" alt="Pink Blue">
+                <div class="available_color-name">Blue</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </c-product-stack>
+    <!-- 口味板块 -->
+    <section class="blast__taste-section">
+      <div class="blast__taste-container">
+        <h3 class="blast-x-h3 to-top">A Choice of 14 </br>vibrant Flavours</h3>
+        <div class="blast__taste-carsoule to-top">
+          <custom-swiper slides-per-view="2" space-between="24" loop="false" centered-slides="false" pagination="false"
+            navigation="true" disable-on="" grid='{"rows":2,"fill":"row"}' breakpoints='{
+                "991": {
+                  "slidesPerView": 5,
+                  "grid": { "rows": 1 }
+                }
+              }'>
+            <div class="swiper-container">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <picture class="blast__taste-picture">
+                    <source media="(max-width: 1023px)" srcset="assets/img/product/blast-x/12-1.webp">
+                    <source media="(min-width: 1024px)" srcset="assets/img/product/blast-x/12-1.webp">
+                    <img src="assets/img/product/blast-x/12-1.webp" class="">
+                  </picture>
+                  <div class="blast__taste-txt">Double Apple</div>
+                </div>
+                <div class="swiper-slide">
+                  <picture class="blast__taste-picture">
+                    <source media="(max-width: 1023px)" srcset="assets/img/product/blast-x/12-2.webp">
+                    <source media="(min-width: 1024px)" srcset="assets/img/product/blast-x/12-2.webp">
+                    <img src="assets/img/product/blast-x/12-2.webp" class="">
+                  </picture>
+                  <div class="blast__taste-txt">Peach</div>
+                </div>
+                <div class="swiper-slide">
+                  <picture class="blast__taste-picture">
+                    <source media="(max-width: 1023px)" srcset="assets/img/product/blast-x/12-3.webp">
+                    <source media="(min-width: 1024px)" srcset="assets/img/product/blast-x/12-3.webp">
+                    <img src="assets/img/product/blast-x/12-3.webp" class="">
+                  </picture>
+                  <div class="blast__taste-txt">Blueberry Ice</div>
+                </div>
+                <div class="swiper-slide">
+                  <picture class="blast__taste-picture">
+                    <source media="(max-width: 1023px)" srcset="assets/img/product/blast-x/12-4.webp">
+                    <source media="(min-width: 1024px)" srcset="assets/img/product/blast-x/12-4.webp">
+                    <img src="assets/img/product/blast-x/12-4.webp" class="">
+                  </picture>
+                  <div class="blast__taste-txt">Blueberry Sour Raspberry</div>
+                </div>
+                <div class="swiper-slide">
+                  <picture class="blast__taste-picture">
+                    <source media="(max-width: 1023px)" srcset="assets/img/product/blast-x/12-5.webp">
+                    <source media="(min-width: 1024px)" srcset="assets/img/product/blast-x/12-5.webp">
+                    <img src="assets/img/product/blast-x/12-5.webp" class="">
+                  </picture>
+                  <div class="blast__taste-txt">Strawberry Ice</div>
+                </div>
+                <div class="swiper-slide">
+                  <picture class="blast__taste-picture">
+                    <source media="(max-width: 1023px)" srcset="assets/img/product/blast-x/12-6.webp">
+                    <source media="(min-width: 1024px)" srcset="assets/img/product/blast-x/12-6.webp">
+                    <img src="assets/img/product/blast-x/12-6.webp" class="">
+                  </picture>
+                  <div class="blast__taste-txt">Straw-Rasp Cherry Ice</div>
+                </div>
+
+                <div class="swiper-slide">
+                  <picture class="blast__taste-picture">
+                    <source media="(max-width: 1023px)" srcset="assets/img/product/blast-x/12-7.webp">
+                    <source media="(min-width: 1024px)" srcset="assets/img/product/blast-x/12-7.webp">
+                    <img src="assets/img/product/blast-x/12-7.webp" class="">
+                  </picture>
+                  <div class="blast__taste-txt">Grape</div>
+                </div>
+                <div class="swiper-slide">
+                  <picture class="blast__taste-picture">
+                    <source media="(max-width: 1023px)" srcset="assets/img/product/blast-x/12-8.webp">
+                    <source media="(min-width: 1024px)" srcset="assets/img/product/blast-x/12-8.webp">
+                    <img src="assets/img/product/blast-x/12-8.webp" class="">
+                  </picture>
+                  <div class="blast__taste-txt">Lemon Lime</div>
+                </div>
+                <div class="swiper-slide">
+                  <picture class="blast__taste-picture">
+                    <source media="(max-width: 1023px)" srcset="assets/img/product/blast-x/12-9.webp">
+                    <source media="(min-width: 1024px)" srcset="assets/img/product/blast-x/12-9.webp">
+                    <img src="assets/img/product/blast-x/12-9.webp" class="">
+                  </picture>
+                  <div class="blast__taste-txt">Ten Tangerines</div>
+                </div>
+                <div class="swiper-slide">
+                  <picture class="blast__taste-picture">
+                    <source media="(max-width: 1023px)" srcset="assets/img/product/blast-x/12-10.webp">
+                    <source media="(min-width: 1024px)" srcset="assets/img/product/blast-x/12-10.webp">
+                    <img src="assets/img/product/blast-x/12-10.webp" class="">
+                  </picture>
+                  <div class="blast__taste-txt">Mango Ice</div>
+                </div>
+                <div class="swiper-slide">
+                  <picture class="blast__taste-picture">
+                    <source media="(max-width: 1023px)" srcset="assets/img/product/blast-x/12-11.webp">
+                    <source media="(min-width: 1024px)" srcset="assets/img/product/blast-x/12-11.webp">
+                    <img src="assets/img/product/blast-x/12-11.webp" class="">
+                  </picture>
+                  <div class="blast__taste-txt">Pineapple Ice</div>
+                </div>
+                <div class="swiper-slide">
+                  <picture class="blast__taste-picture">
+                    <source media="(max-width: 1023px)" srcset="assets/img/product/blast-x/12-12.webp">
+                    <source media="(min-width: 1024px)" srcset="assets/img/product/blast-x/12-12.webp">
+                    <img src="assets/img/product/blast-x/12-12.webp" class="">
+                  </picture>
+                  <div class="blast__taste-txt">Watermelon Ice</div>
+                </div>
+                <div class="swiper-slide">
+                  <picture class="blast__taste-picture">
+                    <source media="(max-width: 1023px)" srcset="assets/img/product/blast-x/12-13.webp">
+                    <source media="(min-width: 1024px)" srcset="assets/img/product/blast-x/12-13.webp">
+                    <img src="assets/img/product/blast-x/12-13.webp" class="">
+                  </picture>
+                  <div class="blast__taste-txt">Fizzy Cherry</div>
+                </div>
+                <div class="swiper-slide">
+                  <picture class="blast__taste-picture">
+                    <source media="(max-width: 1023px)" srcset="assets/img/product/blast-x/12-14.webp">
+                    <source media="(min-width: 1024px)" srcset="assets/img/product/blast-x/12-14.webp">
+                    <img src="assets/img/product/blast-x/12-14.webp" class="">
+                  </picture>
+                  <div class="blast__taste-txt">Menthol</div>
+                </div>
+                <div class="swiper-slide">
+                  <picture class="blast__taste-picture">
+                    <source media="(max-width: 1023px)" srcset="assets/img/product/blast-x/12-15.webp">
+                    <source media="(min-width: 1024px)" srcset="assets/img/product/blast-x/12-15.webp">
+                    <img src="assets/img/product/blast-x/12-15.webp" class="">
+                  </picture>
+                  <div class="blast__taste-txt grey">More to come...</div>
+                </div>
+
+              </div>
+            </div>
+            <div class="mobile__check__bix">
+              <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none"
+                class="swiper-prev">
+                <circle cx="18" cy="18" r="18" transform="matrix(-1 0 0 1 36 0)" fill="black"></circle>
+                <path
+                  d="M14.3753 18.6615C14.0106 18.2959 14.0103 17.7036 14.3743 17.3375L14.3739 17.3371L21.1998 10.5C21.9308 11.2322 21.9308 12.4194 21.1998 13.1517L16.3594 18L21.1998 22.8483C21.9308 23.5806 21.9308 24.7678 21.1998 25.5L14.3739 18.6629L14.3753 18.6615Z"
+                  fill="white"></path>
+              </svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none"
+                class="swiper-next">
+                <circle cx="18" cy="18" r="18" fill="black"></circle>
+                <path
+                  d="M21.6247 18.6615C21.9894 18.2959 21.9897 17.7036 21.6257 17.3375L21.6261 17.3371L14.8002 10.5C14.0692 11.2322 14.0692 12.4194 14.8002 13.1517L19.6406 18L14.8002 22.8483C14.0692 23.5806 14.0692 24.7678 14.8002 25.5L21.6261 18.6629L21.6247 18.6615Z"
+                  fill="white"></path>
+              </svg>
+            </div>
+          </custom-swiper>
+        </div>
+      </div>
+    </section>
+    <!-- 如何使用板块 -->
+    <section class="blast__how-to-use-section">
+      <div class="how-to-use-container">
+        <h3 class="blast-x-h3 to-top">How to Use</h3>
+        <use-switch>
+          <!-- <div class="hs-tabs to-top">
+                  <div class="hs-tab-indicator"></div>
+                  <div class="hs-tab tab active">Steps</div>
+                  <div class="hs-tab tab">Video</div>
+                </div> -->
+          <div class="hs__item-wrapper to-top">
+            <div class="hs__item-list hs__item-step-wrapper">
+              <div class="hs__item-step">
+                <div class="hs__step-num">1</div>
+                <div class="hs__step-txt">Insert the empty pod into the 10ml refill container until it is assembled in
+                  place.</div>
+                <picture class="hs__step-img">
+                  <source media="(max-width: 1023px)" srcset="assets/img/product/blast-x/13-1.webp" width="156"
+                    height="156">
+                  <source media="(min-width: 1024px)" srcset="assets/img/product/blast-x/13-1.webp" width="300"
+                    height="300">
+                  <img src="assets/img/product/blast-x/13-1.webp" class="" width="300" height="300">
+                </picture>
+
+              </div>
+              <div class="hs__item-step">
+                <div class="hs__step-num">2</div>
+                <div class="hs__step-txt">Insert the pod and container into the battery.</div>
+                <picture class="hs__step-img">
+                  <source media="(max-width: 1023px)" srcset="assets/img/product/blast-x/13-2.webp" width="156"
+                    height="156">
+                  <source media="(min-width: 1024px)" srcset="assets/img/product/blast-x/13-2.webp" width="300"
+                    height="300">
+                  <img src="assets/img/product/blast-x/13-2.webp" class="" width="300" height="300">
+                </picture>
+
+              </div>
+              <div class="hs__item-step">
+                <div class="hs__step-num">3</div>
+                <div class="hs__step-txt">Press the bottom switch on PWR/ECO, then draw three times within 2 seconds to
+                  unlock the child safety lock.</div>
+                <picture class="hs__step-img">
+                  <source media="(max-width: 1023px)" srcset="assets/img/product/blast-x/13-3.webp" width="156"
+                    height="156">
+                  <source media="(min-width: 1024px)" srcset="assets/img/product/blast-x/13-3.webp" width="300"
+                    height="300">
+                  <img src="assets/img/product/blast-x/13-3.webp" class="" width="300" height="300">
+                </picture>
+
+              </div>
+              <!-- <div class="hs__item-step">
+                      <div class="hs__step-num">4</div>
+                      <div class="hs__step-txt">Open the pod plug & fill E-Juice</div>
+                       <picture class="hs__step-img">
+                        <source media="(max-width: 1023px)" srcset="assets/img/product/blast-x/13-4.webp" width="156" height="156">
+                        <source media="(min-width: 1024px)" srcset="assets/img/product/blast-x/13-4.webp" width="240" height="240">
+                        <img src="assets/img/product/blast-x/13-4.webp" class="" width="240" height="240">
+                      </picture>
+                      
+                    </div> -->
+            </div>
+            <div class="hs__item-list hs__item-video-wrapper" style="display: none;">
+              <div class="hs__item-video-top">
+                <img src="assets/img/product/blast-x/01-2.svg" alt="" width="169" height="34">
+                <div class="hs__item-video-txt">Blast 10K</div>
+              </div>
+              <video class="hs__item-video" muted loop playsinline>
+                <source src="assets/img/product/blast-x/07-1.mp4" type="video/mp4" media="(min-width: 992px)">
+                <source src="assets/img/product/blast-x/Mob-07-1.mp4" type="video/mp4" media="(max-width: 991px)">
+              </video>
+              <div class="hs__item-video-txt1">DOJO Blast 10K Device</div>
+            </div>
+          </div>
+        </use-switch>
+      </div>
+    </section>
+    <!-- 参数板块 -->
+    <section class="opal__parameter-section">
+      <div class="why-buy-container">
+        <div class="why-buy-wrapper">
+          <h3 class="blast-x-h3 to-top uppercase">How to Buy Your Dojo <span>BLAST X</span>?</h3>
+          <div class="why-buy-inner to-top">
+            <div class="why-buy-li why-buy-lt">
+              <picture class="why-buy-tle">
+                <source media="(max-width: 1023px)" srcset="./assets/img/product/blast-x/Mob-16-1.svg" width="147"
+                  height="32">
+                <source media="(min-width: 1024px)" srcset="./assets/img/product/blast-x/16-1.svg" width="278"
+                  height="60">
+                <img src="assets/img/product/blast-x/16-1.svg" class="" width="278" height="60">
+              </picture>
+              <picture class="why-buy-prt">
+                <source media="(max-width: 1023px)" srcset="./assets/img/product/blast-x/Mob-16-2.webp" width="287"
+                  height="78">
+                <source media="(min-width: 1024px)" srcset="./assets/img/product/blast-x/16-2.webp" width="544"
+                  height="147">
+                <img src="assets/img/product/blast-x/16-2.webp" class="" width="544" height="147">
+              </picture>
+              <div class="why-buy-txt-box">
+                <div class="why-buy-txt">1. BLAST X Battery</div>
+                <div class="why-buy-txt why-buy-pr">2. Empty Pod</div>
+                <div class="why-buy-txt">3. Refill Container</div>
+              </div>
+            </div>
+            <div class="why-buy-li why-buy-rt">
+              <picture class="why-buy-tle">
+                <source media="(max-width: 1023px)" srcset="./assets/img/product/blast-x/Mob-16-3.svg" width="177"
+                  height="32">
+                <source media="(min-width: 1024px)" srcset="./assets/img/product/blast-x/16-3.svg" width="335"
+                  height="60">
+                <img src="assets/img/product/blast-x/16-3.svg" class="" width="335" height="60">
+              </picture>
+              <picture class="why-buy-prt">
+                <source media="(max-width: 1023px)" srcset="./assets/img/product/blast-x/Mob-16-4.webp" width="197"
+                  height="78">
+                <source media="(min-width: 1024px)" srcset="./assets/img/product/blast-x/16-4.webp" width="358"
+                  height="147">
+                <img src="assets/img/product/blast-x/16-4.webp" class="" width="358" height="147">
+              </picture>
+              <div class="why-buy-txt-box">
+                <div class="why-buy-txt why-buy-pr">2. Empty Pod</div>
+                <div class="why-buy-txt">3. Refill Container</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="parameter-container">
+        <div class="parameter__content-wrapper">
+          <h4 class="font-s-b to-top">Product <span class="din-bold-and">&</span> <br />Packing Information </h4>
+          <div class="parameter-txt-inner to-top" style="transition-delay: 0.2s;">
+            <div class="parameter-cnt-tle font-s-b">Product Specifications</div>
+            <div class="parameter-cnt-p font-r">
+              <p>Size: 43.5*26*102.5 mm</p>
+              <p>E-liquid Capacity: 10 ml</p>
+              <p>Nicotine Strength: 20 mg/mL</p>
+              <p>Battery: 1000 mAh</p>
+            </div>
+            <div class="parameter-cnt-tle font-s-b">Packing Specifications</div>
+            <div class="parameter-cnt-tle font-s-b">BLAST X BATTERY</div>
+            <div class="parameter-cnt-p font-r">
+              <p>Quantity: 5 Pcs Per Medium Box</p>
+              <p>Medium Box Dimensions: 55*145*92 mm</p>
+              <p>Quantity: 100 Pcs Per Carton</p>
+              <p>Carton Dimensions: 303*292*210 mm</p>
+            </div>
+            <div class="parameter-cnt-tle font-s-b">BLAST X POD</div>
+            <div class="parameter-cnt-p font-r">
+              <p>Quantity: 5 Pcs Per Medium Box</p>
+              <p>Medium Box Dimensions: 55*145*77 mm</p>
+              <p>Quantity: 200 Pcs Per Carton</p>
+              <p>Carton Dimensions: 572*304*176 mm</p>
+            </div>
+            <div class="parameter-cnt-tle font-s-b">BLAST X CONTAINER</div>
+            <div class="parameter-cnt-p font-r">
+              <p>Quantity: 5 Pcs Per Medium Box</p>
+              <p>Medium Box Dimensions: 55*145*77 mm</p>
+              <p>Quantity: 200 Pcs Per Carton</p>
+              <p>Carton Dimensions: 572*304*176 mm</p>
+            </div>
+          </div>
+        </div>
+        <div class="parameter__img-wrapper to-top" style="transition-delay: 0.3s;">
+          <picture>
+            <source media="(max-width: 1023px)" srcset="assets/img/product/blast-x/Mob-15-1.webp">
+            <source media="(min-width: 1024px)" srcset="assets/img/product/blast-x/15-1.webp">
+            <img src="assets/img/product/blast-x/15-1.webp">
+          </picture>
+        </div>
+      </div>
+    </section>
+    </div>
+
+    <div id="footer"></div>
+
+    <script src="cdn.jsdelivr.net/npm/gsap%403.12.5/dist/gsap.min.js"></script>
+    <script src="cdn.jsdelivr.net/npm/gsap%403.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis"></script>
+    <!--<< Swiper Slider Js >>-->
+    <script src="cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.js"
+      integrity="sha512-Ysw1DcK1P+uYLqprEAzNQJP+J4hTx4t/3X2nbVwszao8wD+9afLjBQYjz7Uk4ADP+Er++mJoScI42ueGtQOzEA=="
+      crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="assets/js/blast-x/componet7839.js?v=1.2"></script>
+
+    <!--<< All JS Plugins >>-->
+    <script src="assets/js/jquery-3.7.1.min.js"></script>
+    <!--<< Viewport Js >>-->
+    <script src="assets/js/viewport.jquery.js"></script>
+    <!--<< Bootstrap Js >>-->
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <!--<< Nice Select Js >>-->
+    <script src="assets/js/jquery.nice-select.min.js"></script>
+    <!--<< Waypoints Js >>-->
+    <script src="assets/js/jquery.waypoints.js"></script>
+    <!--<< Counterup Js >>-->
+    <script src="assets/js/jquery.counterup.min.js"></script>
+
+    <!--<< MeanMenu Js >>-->
+    <script src="assets/js/jquery.meanmenu.min.js"></script>
+    <!--<< Magnific Popup Js >>-->
+    <script src="assets/js/jquery.magnific-popup.min.js"></script>
+    <!--<< Wow Animation Js >>-->
+    <script src="assets/js/wow.min.js"></script>
+    <!--<< Circle Progress Js >>-->
+    <script src="assets/js/circle-progress.js"></script>
+    <!--<< Ajax-Mail.js >>-->
+    <script src="assets/js/ajax-mail.js"></script>
+    <!--<< Main.js >>-->
+    <script src="assets/js/layui.js"></script>
+    <script src="assets/js/mainc619.js?v=1.0"></script>
+    <script src="assets/js/init.js"></script>
+    <script src="assets/js/util.js"></script>
+    <script src="../www.vaporesso.com/hubfs/js/2022/pro/lazysizes.min.js"></script>
+</body>
+
+
+<!-- Mirrored from www.dojovape.com/blast-x by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 07 May 2026 07:49:36 GMT -->
+</html>
