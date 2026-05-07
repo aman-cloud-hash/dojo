@@ -45,6 +45,7 @@
 </head>
 
 <body>
+  <div id="header"></div>
   <style>
     .product-blast2000go {
       width: 100vw;
@@ -232,7 +233,7 @@
       }
     }
 
-    /* 放大图片 start */
+    /* æ”¾å¤§å›¾ç‰‡ start */
     #scroll_container {
       position: relative;
       width: 100%;
@@ -320,7 +321,7 @@
       color: #000;
     }
 
-    /* 放大图片 end */
+    /* æ”¾å¤§å›¾ç‰‡ end */
     .section-pro .sales {
       justify-content: center;
     }
@@ -334,7 +335,7 @@
     }
 
     .product {
-      /* 防止横向滚动条 */
+      /* é˜²æ­¢æ¨ªå‘æ»šåŠ¨æ¡ */
       /* overflow-x: hidden;  */
 
     }
@@ -864,7 +865,7 @@
       left: 0;
       z-index: 5;
       will-change: transform;
-      /* 优化性能 */
+      /* ä¼˜åŒ–æ€§èƒ½ */
     }
 
     .fullscreen-video {
@@ -1717,7 +1718,7 @@
   <div id="header"></div>
 
   <div class="product product-blast2000go">
-    <!-- 第一屏幕 banner -->
+    <!-- ç¬¬ä¸€å±å¹• banner -->
     <section class="section-banner banner-main">
       <div class="section-content wow fadeInUp" data-wow-duration="1s">
         <img src="assets/img/product/blast2000go-webp/01/01-2.svg" alt="" class="label" />
@@ -1740,7 +1741,7 @@
         </div>
       </div>
     </section>
-    <!-- 第二模块 -->
+    <!-- ç¬¬äºŒæ¨¡å— -->
     <section class="section-banner banner-content banner-desc">
       <div class="section-pro">
         <h3 class="f_56 f-d-black text-cap" data-wow-duration="1s">
@@ -1893,7 +1894,7 @@
     </section>
 
     <!-- <div class="product-detail _12000"> -->
-    <!-- 卖点集合  -->
+    <!-- å–ç‚¹é›†åˆ  -->
     <section class="blast-10k-center_box Double-Puffs">
       <div class="section-pro">
         <div class="center_content sales_collect">
@@ -1963,7 +1964,7 @@
           </div>
         </div>
       </section> -->
-    <!-- 第五个模块 -->
+    <!-- ç¬¬äº”ä¸ªæ¨¡å— -->
     <section class="blast-10k-center_box stylish stylish-wow stylish-white ">
       <div class="section-pro">
         <div class="stylish-title wow fadeInUp">Small, Stylish and Ready to GO</div>
@@ -2053,7 +2054,7 @@
             markers: false,
           }
         })
-        stylish_white.to(['.stylish-wow .stylish-title', '.stylish-wow .stylish-detail', '.stylish-wow-text-1'], {  // 修正选择器数组的写法
+        stylish_white.to(['.stylish-wow .stylish-title', '.stylish-wow .stylish-detail', '.stylish-wow-text-1'], {  // ä¿®æ­£é€‰æ‹©å™¨æ•°ç»„çš„å†™æ³•
           color: '#ffffff',
           ease: 'power2.inOut',
           duration: 1,
@@ -2091,14 +2092,14 @@
           }
         })
 
-          // 隐藏元素（相当于 display: none）
+          // éšè—å…ƒç´ ï¼ˆç›¸å½“äºŽ display: noneï¼‰
           .to('.stylish-wow-img-1', {
             autoAlpha: 0,
             duration: 1,
             ease: 'power2.inOut'
           }, '<')
 
-          // 显示元素（相当于 display: block）
+          // æ˜¾ç¤ºå…ƒç´ ï¼ˆç›¸å½“äºŽ display: blockï¼‰
           .to('.stylish-wow-img-2', {
             autoAlpha: 1,
             duration: 1,
@@ -2121,7 +2122,7 @@
             backgroundColor: '#fff',
             ease: 'power2.inOut'
           }, '<')
-          .to(['.stylish-wow .stylish-title', '.stylish-wow .stylish-detail'], {  // 修正选择器数组的写法
+          .to(['.stylish-wow .stylish-title', '.stylish-wow .stylish-detail'], {  // ä¿®æ­£é€‰æ‹©å™¨æ•°ç»„çš„å†™æ³•
             color: '#ffffff',
             ease: 'power2.inOut',
             duration: 1,
@@ -2192,7 +2193,7 @@
       // var ml4_1_width = document.querySelector('.ml4-1 .mb-img').getBoundingClientRect().width;
 
       var Animation_1 = document.querySelector('.ml4 svg').getBoundingClientRect().width;
-      // 获取当前window的宽度
+      // èŽ·å–å½“å‰windowçš„å®½åº¦
       var window_width = window.innerWidth;
       var window_height = window.innerHeight;
       var Animation_1_width = Animation_1;
@@ -2219,31 +2220,31 @@
 
 
       // Add animation to timeline
-      // 重新组织动画序列
+      // é‡æ–°ç»„ç»‡åŠ¨ç”»åºåˆ—
       if (window.innerWidth > 1023) {
         puffs_Animation
           .set('.ml4', {
             y: -Animation_1_y + 'px',
-            duration: 0,  // 缩短动画时间
-            ease: 'power2.inOut'  // 使用更平滑的缓动函数
+            duration: 0,  // ç¼©çŸ­åŠ¨ç”»æ—¶é—´
+            ease: 'power2.inOut'  // ä½¿ç”¨æ›´å¹³æ»‘çš„ç¼“åŠ¨å‡½æ•°
           })
           .to('.ml4', {
             x: -Animation_1_width * 0.3 + 'px',
             y: -Animation_1_y + 'px',
-            duration: 1.5,  // 缩短动画时间
-            ease: 'power2.inOut'  // 使用更平滑的缓动函数
+            duration: 1.5,  // ç¼©çŸ­åŠ¨ç”»æ—¶é—´
+            ease: 'power2.inOut'  // ä½¿ç”¨æ›´å¹³æ»‘çš„ç¼“åŠ¨å‡½æ•°
           })
 
           // .to('.ml4-1', {
           //   x: -window_width*0.1+'px',
           //           duration: 0.5,
           //   ease: 'power2.inOut'
-          // }, '<')  // 同时执行
+          // }, '<')  // åŒæ—¶æ‰§è¡Œ
           .to('.ml4', {
             scale: Puffs_scale,
             opacity: 0,
-            duration: 1,  // 缩短动画时间
-            ease: 'power2.inOut'  // 使用更平滑的缓动函数
+            duration: 1,  // ç¼©çŸ­åŠ¨ç”»æ—¶é—´
+            ease: 'power2.inOut'  // ä½¿ç”¨æ›´å¹³æ»‘çš„ç¼“åŠ¨å‡½æ•°
           }, '>')
           .to('.section-pro-wow-text', {
             autoAlpha: 0,
@@ -2255,11 +2256,11 @@
           //   ease: 'power2.inOut',
           //   duration: 1.5,
 
-          //   stagger: 0.2  // 添加细微的错开效果
+          //   stagger: 0.2  // æ·»åŠ ç»†å¾®çš„é”™å¼€æ•ˆæžœ
           // }, '>') 
 
 
-          // 显示元素（相当于 display: block）
+          // æ˜¾ç¤ºå…ƒç´ ï¼ˆç›¸å½“äºŽ display: blockï¼‰
           .to('.section-pro-wow-posi', {
             autoAlpha: 1,
             duration: 1,
@@ -2272,10 +2273,10 @@
             startAt: { opacity: 0 }
           }, '<')
           //   .to(".ml4-2-1", {
-          //   x: "-=15", // 相对当前位置向右15px
+          //   x: "-=15", // ç›¸å¯¹å½“å‰ä½ç½®å‘å³15px
           //   duration: 1,
           //   yoyo: true,
-          //   repeat: 1, // 重复3次（总共播放4次）
+          //   repeat: 1, // é‡å¤3æ¬¡ï¼ˆæ€»å…±æ’­æ”¾4æ¬¡ï¼‰
           //   ease: "sine.inOut"
           // })
           .to('.ml4-2', {
@@ -2285,37 +2286,37 @@
             opacity: 1,
             onComplete: function (val) {
               gsap.to(".ml4-2-1", {
-                x: "-=25", // 相对当前位置向右15px
+                x: "-=25", // ç›¸å¯¹å½“å‰ä½ç½®å‘å³15px
                 duration: .3,
                 yoyo: true,
-                repeat: 1, // 重复3次（总共播放4次）
+                repeat: 1, // é‡å¤3æ¬¡ï¼ˆæ€»å…±æ’­æ”¾4æ¬¡ï¼‰
                 ease: "sine.inOut"
               });
             }
           }, '>')
           .to({}, { duration: 2 });
       } else {
-        // 移动端
+        // ç§»åŠ¨ç«¯
         puffs_Animation
           .set('.ml4', {
             y: Animation_1_y + 'px',
-            ease: 'power2.inOut'  // 使用更平滑的缓动函数
+            ease: 'power2.inOut'  // ä½¿ç”¨æ›´å¹³æ»‘çš„ç¼“åŠ¨å‡½æ•°
           })
           .to('.ml4', {
             x: -Animation_1_width * 0.15 + 'px',
-            duration: 2,  // 缩短动画时间
-            ease: 'power2.inOut'  // 使用更平滑的缓动函数
+            duration: 2,  // ç¼©çŸ­åŠ¨ç”»æ—¶é—´
+            ease: 'power2.inOut'  // ä½¿ç”¨æ›´å¹³æ»‘çš„ç¼“åŠ¨å‡½æ•°
           })
 
           // .to('.ml4-1', {
           //   x: -(window_width*0.65)+'px',
           //           duration: 1.5,
           //   ease: 'power2.inOut'
-          // }, '<')  // 同时执行
+          // }, '<')  // åŒæ—¶æ‰§è¡Œ
           .to('.ml4', {
             scale: Puffs_scale,
-            duration: 2,  // 缩短动画时间
-            ease: 'power2.inOut'  // 使用更平滑的缓动函数
+            duration: 2,  // ç¼©çŸ­åŠ¨ç”»æ—¶é—´
+            ease: 'power2.inOut'  // ä½¿ç”¨æ›´å¹³æ»‘çš„ç¼“åŠ¨å‡½æ•°
           }, '>')
           // .to('.ml4-1', {
           //   x: -window_width*0.95+'px',
@@ -2323,13 +2324,13 @@
           //   ease: 'power2.inOut'
           // }, '<')
 
-          // 显示元素（相当于 display: block）
+          // æ˜¾ç¤ºå…ƒç´ ï¼ˆç›¸å½“äºŽ display: blockï¼‰
 
           .to(['.ml4'], {
             x: -window_width + 'px',
             ease: 'power2.inOut',
             duration: 1.5,
-            stagger: 0.2  // 添加细微的错开效果
+            stagger: 0.2  // æ·»åŠ ç»†å¾®çš„é”™å¼€æ•ˆæžœ
           }, '>')
           .to('.section-pro-wow-text', {
             autoAlpha: 0,
@@ -2340,11 +2341,11 @@
           //   x: -window_width+'px',
           //   ease: 'power2.inOut',
           //   duration: 1.5,
-          //   stagger: 0.2  // 添加细微的错开效果
+          //   stagger: 0.2  // æ·»åŠ ç»†å¾®çš„é”™å¼€æ•ˆæžœ
           // }, '>') 
 
 
-          // 显示元素（相当于 display: block）
+          // æ˜¾ç¤ºå…ƒç´ ï¼ˆç›¸å½“äºŽ display: blockï¼‰
           .to('.section-pro-wow-posi', {
             autoAlpha: 1,
             duration: 0.5,
@@ -2357,10 +2358,10 @@
             startAt: { opacity: 0 }
           }, '<')
           //   .to(".ml4-2-1", {
-          //   x: "-=30", // 相对当前位置向右15px
+          //   x: "-=30", // ç›¸å¯¹å½“å‰ä½ç½®å‘å³15px
           //   duration: 1,
           //   yoyo: true,
-          //   repeat: 1, // 重复3次（总共播放4次）
+          //   repeat: 1, // é‡å¤3æ¬¡ï¼ˆæ€»å…±æ’­æ”¾4æ¬¡ï¼‰
           //   ease: "sine.inOut"
           // })
 
@@ -2371,10 +2372,10 @@
             opacity: 1,
             // onComplete: function() {
             //   gsap.to(".ml4-2-1", {
-            //     x: "-=25", // 相对当前位置向右15px
+            //     x: "-=25", // ç›¸å¯¹å½“å‰ä½ç½®å‘å³15px
             //     duration: .3,
             //     yoyo: true,
-            //     repeat: 1, // 重复3次（总共播放4次）
+            //     repeat: 1, // é‡å¤3æ¬¡ï¼ˆæ€»å…±æ’­æ”¾4æ¬¡ï¼‰
             //     ease: "sine.inOut"
             //   });
             // }
@@ -2392,7 +2393,7 @@
                     One-Press Assembly
                   </div>
                   <div class="Assembly-content-title-2">
-                    No waiting—just press and start vaping instantly.
+                    No waitingâ€”just press and start vaping instantly.
                   </div>
               </div>
             </div>
@@ -2412,7 +2413,7 @@
                   One-Press Assembly
                 </div>
                 <div class="Assembly-content-title-2">
-                  No waiting—just press and start vaping instantly.
+                  No waitingâ€”just press and start vaping instantly.
                 </div>
               </div>
             </div>
@@ -2435,7 +2436,7 @@
                 One-Press Assembly
               </div>
               <div class="Assembly-content-title-2">
-                No waiting—just press and start vaping instantly.
+                No waitingâ€”just press and start vaping instantly.
               </div>
             </div>
           </div>
@@ -2459,7 +2460,7 @@
     </section>
     <script>
       window.addEventListener('DOMContentLoaded', function () {
-        // 判断手机端
+        // åˆ¤æ–­æ‰‹æœºç«¯
         var Assembly_mb_dom = '';
         var assembly_mb_height = 0;
         var Assembly_content_bg_height = document.querySelector('.Assembly-content-right-img-bg').getBoundingClientRect().height
@@ -2691,14 +2692,14 @@
       </div>
   </div>
   </section>
-  <!-- 序列帧动画部分 -->
+  <!-- åºåˆ—å¸§åŠ¨ç”»éƒ¨åˆ† -->
   <div class="sequence-container">
     <section class="blast-10k-center_box Flavour stylish pc-img Always-Ready ">
       <div class="section-pro">
         <div class="Flavour-title ">
           <div class="stylish-title wow fadeInUp">Always Ready <br>
             with a 700mAh Battery</div>
-          <div class="stylish-detail wow fadeInUp">No battery anxiety—BLAST2000 GO keeps up with you, delivering up to
+          <div class="stylish-detail wow fadeInUp">No battery anxietyâ€”BLAST2000 GO keeps up with you, delivering up to
             2000 puffs without interruption. The three-color LED indicator at the bottom provides real-time battery
             status, so you always know when it's time to recharge.</div>
         </div>
@@ -2712,7 +2713,7 @@
             <br>
             with a 700mAh Battery
           </div>
-          <div class="stylish-detail wow fadeInUp">No battery anxiety—BLAST2000 GO keeps up with you, delivering up to
+          <div class="stylish-detail wow fadeInUp">No battery anxietyâ€”BLAST2000 GO keeps up with you, delivering up to
             2000 puffs without interruption. The three-color LED indicator at the bottom provides real-time battery
             status, so you always know when it's time to recharge.</div>
         </div>
@@ -2720,7 +2721,7 @@
     </section>
     <section class="sequence-animation-section">
       <canvas class="sequence-canvas"></canvas>
-      <!-- 文本提示 - 这些将根据序列帧播放进度显示 -->
+      <!-- æ–‡æœ¬æç¤º - è¿™äº›å°†æ ¹æ®åºåˆ—å¸§æ’­æ”¾è¿›åº¦æ˜¾ç¤º -->
       <div class="sequence-overlay">
         <div class="sequence-text-container">
           <div class="sequence-text sequence-text-1">
@@ -2742,9 +2743,9 @@
     </section>
   </div>
   <script>
-    // 序列帧动画
+    // åºåˆ—å¸§åŠ¨ç”»
     document.addEventListener('DOMContentLoaded', function () {
-      // 注册ScrollTrigger插件
+      // æ³¨å†ŒScrollTriggeræ’ä»¶
       gsap.registerPlugin(ScrollTrigger);
 
       const canvas = document.querySelector('.sequence-canvas');
@@ -2907,7 +2908,7 @@
     </div>
   </section>
 
-  <!-- 口味模块 modile -->
+  <!-- å£å‘³æ¨¡å— modile -->
   <section class="blast2k-sec9 m-1">
     <div class="blast2k-sec9-imgs wow ">
       <div class="section-pro">
@@ -3011,7 +3012,7 @@
     </div>
   </section>
 
-  <!-- 颜色模块 产品散开模块 pc -->
+  <!-- é¢œè‰²æ¨¡å— äº§å“æ•£å¼€æ¨¡å— pc -->
   <section class="section-banner banner-content padding-title count-section" id="colors">
     <div class="section-pro">
       <div class="info text-center wow fadeInUp" data-wow-duration="1s">
@@ -3057,7 +3058,7 @@
     </div>
   </section>
 
-  <!-- 操作视频模块 modile -->
+  <!-- æ“ä½œè§†é¢‘æ¨¡å— modile -->
   <section class="blast2k-sec10 mobile-title">
     <div class="blast2k-sec10__content">
       <h3 class="blast10k_title blast2k-sec10__title blast2k-sec__title text-center wow fadeInUp"
@@ -3076,7 +3077,7 @@
     </div>
   </section>
 
-  <!-- 操作视频模块 pc -->
+  <!-- æ“ä½œè§†é¢‘æ¨¡å— pc -->
   <section class="blast2k-sec10 pc-title">
     <div class="blast2k-sec10__content">
       <h3 class="f_56 f-d-black text-center wow fadeInUp DINCond-Black" data-wow-duration="1s">
@@ -3094,7 +3095,7 @@
     </div>
   </section>
 
-  <!-- 参数模块 -->
+  <!-- å‚æ•°æ¨¡å— -->
   <section class="section-banner banner-content banner-spec pack">
     <div class="section-pro" style="border: none">
       <div class="info wow fadeInUp" data-wow-duration="1s">
@@ -3177,7 +3178,7 @@
   <!--<< Main.js >>-->
   <script src="assets/js/layui.js"></script>
   <script src="assets/js/mainc619.js?v=1.0"></script>
-  <script src="assets/js/init.js"></script>
+  
   <script src="assets/js/util.js"></script>
   <script src="../www.vaporesso.com/hubfs/js/2022/pro/lazysizes.min.js"></script>
   <script src="cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/gsap.min.js"></script>
@@ -3185,7 +3186,7 @@
 
   <script>
 
-    // 轮播图动画
+    // è½®æ’­å›¾åŠ¨ç”»
     $(function () {
       if (window.innerWidth > 1023) {
         const swiper1 = new Swiper(".pic-swiper", {
@@ -3226,7 +3227,7 @@
         },
         pagination: {
           el: ".swiper-pagination",
-          clickable: true, // 使分页器的指示点可点击
+          clickable: true, // ä½¿åˆ†é¡µå™¨çš„æŒ‡ç¤ºç‚¹å¯ç‚¹å‡»
         },
         navigation: {
           nextEl: ".swiper-button-next",
@@ -3235,13 +3236,13 @@
       });
     });
 
-    // 产品散开动画
+    // äº§å“æ•£å¼€åŠ¨ç”»
     document.addEventListener('DOMContentLoaded', function () {
-      // 注册GSAP的ScrollTrigger插件
+      // æ³¨å†ŒGSAPçš„ScrollTriggeræ’ä»¶
       gsap.registerPlugin(ScrollTrigger);
 
       function initColorAnimation() {
-        // 确保jQuery可用
+        // ç¡®ä¿jQueryå¯ç”¨
         if (typeof jQuery === 'undefined') {
           setTimeout(initColorAnimation, 100);
           return;
@@ -3257,10 +3258,10 @@
           return;
         }
 
-        // 判断是否为移动设备
+        // åˆ¤æ–­æ˜¯å¦ä¸ºç§»åŠ¨è®¾å¤‡
         const isMobile = window.innerWidth <= 1023;
 
-        // 重置所有产品状态 - 移除opacity和scale，只保留位置重置
+        // é‡ç½®æ‰€æœ‰äº§å“çŠ¶æ€ - ç§»é™¤opacityå’Œscaleï¼Œåªä¿ç•™ä½ç½®é‡ç½®
         products.each(function (index) {
           const $product = $(this);
           gsap.set($product[0], {
@@ -3270,20 +3271,20 @@
           });
         });
 
-        // 初始时中心产品可见 - 不再需要设置opacity和scale
+        // åˆå§‹æ—¶ä¸­å¿ƒäº§å“å¯è§ - ä¸å†éœ€è¦è®¾ç½®opacityå’Œscale
         if (isMobile) {
-          // 移动端：所有产品都从对应行的中心位置开始
+          // ç§»åŠ¨ç«¯ï¼šæ‰€æœ‰äº§å“éƒ½ä»Žå¯¹åº”è¡Œçš„ä¸­å¿ƒä½ç½®å¼€å§‹
           products.each(function (index) {
             const $product = $(this);
-            // 索引0-2是上排，3-5是下排
+            // ç´¢å¼•0-2æ˜¯ä¸ŠæŽ’ï¼Œ3-5æ˜¯ä¸‹æŽ’
             if (index <= 2) {
-              // 上排产品从product-2位置开始
+              // ä¸ŠæŽ’äº§å“ä»Žproduct-2ä½ç½®å¼€å§‹
               gsap.set($product[0], {
                 x: 0,
                 y: -130
               });
             } else {
-              // 下排产品从product-5位置开始
+              // ä¸‹æŽ’äº§å“ä»Žproduct-5ä½ç½®å¼€å§‹
               gsap.set($product[0], {
                 x: 0,
                 y: 130
@@ -3291,7 +3292,7 @@
             }
           });
         } else {
-          // PC端：处理中心产品
+          // PCç«¯ï¼šå¤„ç†ä¸­å¿ƒäº§å“
           const product3 = $('#colors .product-3');
           if (product3.length > 0) {
             gsap.set(product3[0], {
@@ -3309,21 +3310,21 @@
           }
         }
 
-        // PC端和移动端的目标位置设置
+        // PCç«¯å’Œç§»åŠ¨ç«¯çš„ç›®æ ‡ä½ç½®è®¾ç½®
         let targetPositions;
 
         if (isMobile) {
-          // 移动端：两行布局（每行3个产品）- 修改为从每行中间向两侧展开
+          // ç§»åŠ¨ç«¯ï¼šä¸¤è¡Œå¸ƒå±€ï¼ˆæ¯è¡Œ3ä¸ªäº§å“ï¼‰- ä¿®æ”¹ä¸ºä»Žæ¯è¡Œä¸­é—´å‘ä¸¤ä¾§å±•å¼€
           targetPositions = [
-            { x: -115, y: -180 }, // product-1（左上）
-            { x: 0, y: -180 },    // product-2（中上）- 保持在上排中间 
-            { x: 115, y: -180 },  // product-3（右上）
-            { x: -115, y: 180 },  // product-4（左下）
-            { x: 0, y: 180 },     // product-5（中下）- 保持在下排中间
-            { x: 115, y: 180 }    // product-6（右下）
+            { x: -115, y: -180 }, // product-1ï¼ˆå·¦ä¸Šï¼‰
+            { x: 0, y: -180 },    // product-2ï¼ˆä¸­ä¸Šï¼‰- ä¿æŒåœ¨ä¸ŠæŽ’ä¸­é—´ 
+            { x: 115, y: -180 },  // product-3ï¼ˆå³ä¸Šï¼‰
+            { x: -115, y: 180 },  // product-4ï¼ˆå·¦ä¸‹ï¼‰
+            { x: 0, y: 180 },     // product-5ï¼ˆä¸­ä¸‹ï¼‰- ä¿æŒåœ¨ä¸‹æŽ’ä¸­é—´
+            { x: 115, y: 180 }    // product-6ï¼ˆå³ä¸‹ï¼‰
           ];
         } else {
-          // PC端：单行布局（原有逻辑）
+          // PCç«¯ï¼šå•è¡Œå¸ƒå±€ï¼ˆåŽŸæœ‰é€»è¾‘ï¼‰
           targetPositions = [
             { x: -250, y: 0 }, // product-1
             { x: -150, y: 0 }, // product-2
@@ -3333,7 +3334,7 @@
             { x: 250, y: 0 }   // product-6
           ];
 
-          // 适配中等屏幕尺寸
+          // é€‚é…ä¸­ç­‰å±å¹•å°ºå¯¸
           if (window.innerWidth <= 1450 && window.innerWidth > 1023) {
 
             targetPositions = [
@@ -3343,32 +3344,32 @@
               { x: 40, y: 0 },  // product-4
               { x: 120, y: 0 },  // product-5
               { x: 220, y: 0 }   // product-6
-              // { x: -155, y: -160 }, // product-1（左上）
-              // { x: 0, y: -160 },    // product-2（中上）- 保持在上排中间
-              // { x: 155, y: -160 },  // product-3（右上）
-              // { x: -155, y: 160 },  // product-4（左下）
-              // { x: 0, y: 160 },     // product-5（中下）- 保持在下排中间
-              // { x: 155, y: 160 }    // product-6（右下）
+              // { x: -155, y: -160 }, // product-1ï¼ˆå·¦ä¸Šï¼‰
+              // { x: 0, y: -160 },    // product-2ï¼ˆä¸­ä¸Šï¼‰- ä¿æŒåœ¨ä¸ŠæŽ’ä¸­é—´
+              // { x: 155, y: -160 },  // product-3ï¼ˆå³ä¸Šï¼‰
+              // { x: -155, y: 160 },  // product-4ï¼ˆå·¦ä¸‹ï¼‰
+              // { x: 0, y: 160 },     // product-5ï¼ˆä¸­ä¸‹ï¼‰- ä¿æŒåœ¨ä¸‹æŽ’ä¸­é—´
+              // { x: 155, y: 160 }    // product-6ï¼ˆå³ä¸‹ï¼‰
             ];
           }
         }
 
-        // 创建自定义动画逻辑
+        // åˆ›å»ºè‡ªå®šä¹‰åŠ¨ç”»é€»è¾‘
         let lastProgress = 0;
 
         function updateAnimation() {
-          // 获取元素的边界框信息
+          // èŽ·å–å…ƒç´ çš„è¾¹ç•Œæ¡†ä¿¡æ¯
           const rect = colorsSection[0].getBoundingClientRect();
           const windowHeight = window.innerHeight;
 
-          // 计算进度
+          // è®¡ç®—è¿›åº¦
           let viewProgress = 0;
           if (rect.top < windowHeight && rect.bottom > 0) {
             viewProgress = 1 - (rect.top / windowHeight);
             viewProgress = Math.max(0, Math.min(1, viewProgress * 1.5));
           }
 
-          // 只有当进度变化足够时才更新
+          // åªæœ‰å½“è¿›åº¦å˜åŒ–è¶³å¤Ÿæ—¶æ‰æ›´æ–°
           if (Math.abs(viewProgress - lastProgress) > 0.005) {
             lastProgress = viewProgress;
 
@@ -3378,11 +3379,11 @@
               products.each(function (index) {
                 const $product = $(this);
 
-                // 获取当前产品的目标位置
+                // èŽ·å–å½“å‰äº§å“çš„ç›®æ ‡ä½ç½®
                 const targetX = targetPositions[index].x * viewProgress;
                 const targetY = targetPositions[index].y * viewProgress;
 
-                // 使用gsap.to添加平滑过渡（仅控制x和y）
+                // ä½¿ç”¨gsap.toæ·»åŠ å¹³æ»‘è¿‡æ¸¡ï¼ˆä»…æŽ§åˆ¶xå’Œyï¼‰
                 gsap.to($product[0], {
                   x: targetX,
                   y: targetY,
@@ -3391,7 +3392,7 @@
                   overwrite: "auto"
                 });
 
-                // 产品名称处理 - 保留原来的逻辑
+                // äº§å“åç§°å¤„ç† - ä¿ç•™åŽŸæ¥çš„é€»è¾‘
                 const $productName = $product.find('.product-name');
                 if ($productName.length > 0) {
                   if (viewProgress > 0.8) {
@@ -3420,7 +3421,7 @@
                 const $product = $(this);
 
                 if (isMobile) {
-                  // 移动端：根据所在行重置位置
+                  // ç§»åŠ¨ç«¯ï¼šæ ¹æ®æ‰€åœ¨è¡Œé‡ç½®ä½ç½®
                   const yPos = index <= 2 ? -130 : 130;
                   gsap.to($product[0], {
                     x: 0,
@@ -3430,7 +3431,7 @@
                     overwrite: "auto"
                   });
                 } else {
-                  // PC端：全部回到中心
+                  // PCç«¯ï¼šå…¨éƒ¨å›žåˆ°ä¸­å¿ƒ
                   gsap.to($product[0], {
                     x: 0,
                     y: 0,
@@ -3448,46 +3449,46 @@
             }
           }
 
-          // 继续请求下一帧动画
+          // ç»§ç»­è¯·æ±‚ä¸‹ä¸€å¸§åŠ¨ç”»
           requestId = requestAnimationFrame(updateAnimation);
         }
 
-        // 启动动画循环
+        // å¯åŠ¨åŠ¨ç”»å¾ªçŽ¯
         let requestId = requestAnimationFrame(updateAnimation);
 
-        // 监听窗口大小变化
+        // ç›‘å¬çª—å£å¤§å°å˜åŒ–
         window.addEventListener('resize', () => {
           const newIsMobile = window.innerWidth <= 1023;
 
-          // 如果设备类型发生变化，重新初始化动画
+          // å¦‚æžœè®¾å¤‡ç±»åž‹å‘ç”Ÿå˜åŒ–ï¼Œé‡æ–°åˆå§‹åŒ–åŠ¨ç”»
           if (newIsMobile !== isMobile) {
             if (requestId) {
               cancelAnimationFrame(requestId);
             }
 
-            // 刷新页面以重新应用样式和动画
+            // åˆ·æ–°é¡µé¢ä»¥é‡æ–°åº”ç”¨æ ·å¼å’ŒåŠ¨ç”»
             location.reload();
           }
         });
 
-        // 清理函数
+        // æ¸…ç†å‡½æ•°
         function cleanup() {
           if (requestId) {
             cancelAnimationFrame(requestId);
           }
         }
 
-        // 初始触发一次滚动更新
+        // åˆå§‹è§¦å‘ä¸€æ¬¡æ»šåŠ¨æ›´æ–°
         $(window).trigger('scroll');
       }
 
-      // 开始初始化
+      // å¼€å§‹åˆå§‹åŒ–
       initColorAnimation();
     });
 
-    // 动画计数器
+    // åŠ¨ç”»è®¡æ•°å™¨
     document.addEventListener('DOMContentLoaded', function () {
-      // 检查元素是否在视口中的函数
+      // æ£€æŸ¥å…ƒç´ æ˜¯å¦åœ¨è§†å£ä¸­çš„å‡½æ•°
       function isInViewport(element) {
         const rect = element.getBoundingClientRect();
         return (
@@ -3496,7 +3497,7 @@
         );
       }
 
-      // 动画计数递增的函数
+      // åŠ¨ç”»è®¡æ•°é€’å¢žçš„å‡½æ•°
       function animateCounter(counter, target, duration) {
         let startTime = null;
         const startValue = parseInt(counter.textContent, 10);
@@ -3519,51 +3520,58 @@
         window.requestAnimationFrame(updateCounter);
       }
 
-      // 获取计数器元素
+      // èŽ·å–è®¡æ•°å™¨å…ƒç´ 
       const statItems = document.querySelectorAll('.stat-item');
       const counters = document.querySelectorAll('.counter');
       let animated = false;
       let hasScrolled = false;
 
-      // 跟踪用户是否已滚动
+      // è·Ÿè¸ªç”¨æˆ·æ˜¯å¦å·²æ»šåŠ¨
       window.addEventListener('scroll', function () {
         hasScrolled = true;
       }, { once: true });
 
-      // 主滚动处理程序 - 使用滚动深度而不是元素检测
+      // ä¸»æ»šåŠ¨å¤„ç†ç¨‹åº - ä½¿ç”¨æ»šåŠ¨æ·±åº¦è€Œä¸æ˜¯å…ƒç´ æ£€æµ‹
       window.addEventListener('scroll', function () {
-        // 计算用户在页面上滚动了多远（以百分比计）
+        // è®¡ç®—ç”¨æˆ·åœ¨é¡µé¢ä¸Šæ»šåŠ¨äº†å¤šè¿œï¼ˆä»¥ç™¾åˆ†æ¯”è®¡ï¼‰
         const scrollPercentage = (window.scrollY / (document.body.scrollHeight - window.innerHeight)) * 100;
 
-        // 仅当用户已滚动页面至少40%
-        // 且用户已主动滚动且动画尚未运行时触发动画
+        // ä»…å½“ç”¨æˆ·å·²æ»šåŠ¨é¡µé¢è‡³å°‘40%
+        // ä¸”ç”¨æˆ·å·²ä¸»åŠ¨æ»šåŠ¨ä¸”åŠ¨ç”»å°šæœªè¿è¡Œæ—¶è§¦å‘åŠ¨ç”»
         if (hasScrolled && !animated && scrollPercentage > 40) {
           animated = true;
-          console.log('动画在滚动深度' + scrollPercentage.toFixed(1) + '%时触发');
+          console.log('åŠ¨ç”»åœ¨æ»šåŠ¨æ·±åº¦' + scrollPercentage.toFixed(1) + '%æ—¶è§¦å‘');
 
-          // 为统计项添加动画
+          // ä¸ºç»Ÿè®¡é¡¹æ·»åŠ åŠ¨ç”»
           statItems.forEach(item => {
             item.classList.add('animated');
           });
 
-          // 为计数器添加动画
+          // ä¸ºè®¡æ•°å™¨æ·»åŠ åŠ¨ç”»
           counters.forEach(counter => {
             const target = parseInt(counter.getAttribute('data-count'), 10);
-            animateCounter(counter, target, 2000); // 2000毫秒持续时间
+            animateCounter(counter, target, 2000); // 2000æ¯«ç§’æŒç»­æ—¶é—´
           });
         }
       });
 
-      // 页面加载时不触发滚动事件
-      // 而是等待用户实际滚动
+      // é¡µé¢åŠ è½½æ—¶ä¸è§¦å‘æ»šåŠ¨äº‹ä»¶
+      // è€Œæ˜¯ç­‰å¾…ç”¨æˆ·å®žé™…æ»šåŠ¨
     });
 
   </script>
 
 
 
+
+  
+
+  <script src="assets/js/init.js"></script>
+
+  <div id="footer"></div>
 </body>
 
 
 <!-- Mirrored from www.dojovape.com/blast-2000-go by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 07 May 2026 07:50:15 GMT -->
 </html>
+

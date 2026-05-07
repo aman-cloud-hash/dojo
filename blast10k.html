@@ -48,6 +48,7 @@
 </head>
 
 <body>
+  <div id="header"></div>
   <style>
     .blast-10k-center_box {
       width: 100%;
@@ -231,7 +232,7 @@
       }
     }
 
-    /* 放大图片 start */
+    /* æ”¾å¤§å›¾ç‰‡ start */
     #scroll_container {
       position: relative;
       width: 100%;
@@ -319,7 +320,7 @@
       color: #000;
     }
 
-    /* 放大图片 end */
+    /* æ”¾å¤§å›¾ç‰‡ end */
     .section-pro .sales {
       justify-content: center;
     }
@@ -333,7 +334,7 @@
     }
 
     .product {
-      /* 防止横向滚动条 */
+      /* é˜²æ­¢æ¨ªå‘æ»šåŠ¨æ¡ */
       /* overflow-x: hidden;  */
 
     }
@@ -1385,7 +1386,7 @@
       padding: 0 !important;
     }
 
-    /* 视频抽屉模块样式 */
+    /* è§†é¢‘æŠ½å±‰æ¨¡å—æ ·å¼ */
     .drawer-video-section {
       position: relative;
       height: 100vh;
@@ -1397,16 +1398,16 @@
     .drawer-container {
       position: absolute;
       width: 50%;
-      /* 固定宽度 */
+      /* å›ºå®šå®½åº¦ */
       height: 100%;
       top: 0;
       left: 0;
       background-color: #E2E1EC;
-      /* 修改背景色 */
+      /* ä¿®æ”¹èƒŒæ™¯è‰² */
       z-index: 10;
       overflow: hidden;
       transform: translateX(-100%);
-      /* 初始位置在视口外左侧 */
+      /* åˆå§‹ä½ç½®åœ¨è§†å£å¤–å·¦ä¾§ */
     }
 
     .drawer-content {
@@ -1418,7 +1419,7 @@
       top: 50%;
       transform: translateY(-50%);
       opacity: 0;
-      /* 初始不可见，将通过JavaScript设置为可见 */
+      /* åˆå§‹ä¸å¯è§ï¼Œå°†é€šè¿‡JavaScriptè®¾ç½®ä¸ºå¯è§ */
     }
 
     .drawer-image {
@@ -1436,7 +1437,7 @@
       left: 0;
       z-index: 5;
       will-change: transform;
-      /* 优化性能 */
+      /* ä¼˜åŒ–æ€§èƒ½ */
     }
 
     .fullscreen-video {
@@ -1456,7 +1457,7 @@
       margin: 0 auto;
     }
 
-    /* 移动设备上的样式 */
+    /* ç§»åŠ¨è®¾å¤‡ä¸Šçš„æ ·å¼ */
     .mobile-mesh-section {
       display: none;
     }
@@ -2606,7 +2607,7 @@
 
       .drawer-container {
         width: 80%;
-        /* 移动设备上宽度更大 */
+        /* ç§»åŠ¨è®¾å¤‡ä¸Šå®½åº¦æ›´å¤§ */
       }
 
       .drawer-content {
@@ -2615,7 +2616,7 @@
 
       .drawer-image {
         max-width: 280px;
-        /* 移动设备上图片略小 */
+        /* ç§»åŠ¨è®¾å¤‡ä¸Šå›¾ç‰‡ç•¥å° */
         margin-bottom: 20px;
       }
 
@@ -2630,12 +2631,12 @@
         text-align: left;
       }
 
-      /* 移动设备上隐藏抽屉视频部分 */
+      /* ç§»åŠ¨è®¾å¤‡ä¸Šéšè—æŠ½å±‰è§†é¢‘éƒ¨åˆ† */
       .drawer-video-section {
         display: none;
       }
 
-      /* 移动设备上显示全宽图片 */
+      /* ç§»åŠ¨è®¾å¤‡ä¸Šæ˜¾ç¤ºå…¨å®½å›¾ç‰‡ */
       .mobile-mesh-section {
         display: block;
         padding: 0;
@@ -2665,7 +2666,7 @@
 
       .drawer-container {
         width: 80%;
-        /* 移动设备上宽度更大 */
+        /* ç§»åŠ¨è®¾å¤‡ä¸Šå®½åº¦æ›´å¤§ */
       }
 
       .drawer-content {
@@ -2674,7 +2675,7 @@
 
       .drawer-image {
         max-width: 280px;
-        /* 移动设备上图片略小 */
+        /* ç§»åŠ¨è®¾å¤‡ä¸Šå›¾ç‰‡ç•¥å° */
         margin-bottom: 20px;
       }
 
@@ -2922,7 +2923,7 @@
 
     <div class="product-detail _12000">
 
-      <!-- 卖点集合  -->
+      <!-- å–ç‚¹é›†åˆ  -->
       <section class="blast-10k-center_box">
         <div class="section-pro">
           <div class="center_content sales_collect">
@@ -2993,7 +2994,7 @@
         </div>
       </section>
 
-      <!-- 弹出文案模块 -->
+      <!-- å¼¹å‡ºæ–‡æ¡ˆæ¨¡å— -->
       <section>
         <div class="Puffs-view" id="puffs-view-section">
           <div class="puffs-container">
@@ -3025,7 +3026,7 @@
         </div>
       </section>
 
-      <!-- 放大图片模块 -->
+      <!-- æ”¾å¤§å›¾ç‰‡æ¨¡å— -->
       <section id="scroll_container">
         <div class="panel" style="z-index: 1;">
           <div class="text active">
@@ -3070,7 +3071,7 @@
         </div>
       </section>
 
-      <!-- 视频抽屉模块 -->
+      <!-- è§†é¢‘æŠ½å±‰æ¨¡å— -->
       <section class="section-banner banner-content padding-title count-section">
         <div class="section-pro video-section-1">
           <div class="info text-center wow fadeInUp" data-wow-duration="1s">
@@ -3091,7 +3092,7 @@
         </div>
       </section>
 
-      <!-- 视频抽屉模块 移动端上文下图版本 -->
+      <!-- è§†é¢‘æŠ½å±‰æ¨¡å— ç§»åŠ¨ç«¯ä¸Šæ–‡ä¸‹å›¾ç‰ˆæœ¬ -->
       <section class="section-banner banner-content mobile-mesh-section">
         <div class="section-pro">
           <div class="view">
@@ -3102,7 +3103,7 @@
         </div>
       </section>
 
-      <!-- PC端抽屉动画 -->
+      <!-- PCç«¯æŠ½å±‰åŠ¨ç”» -->
       <section class="section-banner banner-content drawer-video-section" id="drawer-video-section">
         <div class="drawer-container">
           <div class="drawer-content">
@@ -3135,13 +3136,13 @@
             <p class="f_16 font-r">
               Powered by VAPORESSO's SSS Leak-Resistant Technology, it guarantees a mess-free,<br class="s-hide">
               worry-free vaping experience, keeping every puff smooth and<br class="s-hide">
-              seamless—anytime, anywhere.
+              seamlessâ€”anytime, anywhere.
             </p>
             </p>
           </div>
         </div>
       </section>
-      <!-- 数字增长模块 -->
+      <!-- æ•°å­—å¢žé•¿æ¨¡å— -->
       <section class="section-banner mobile-title banner-content banner-stats">
         <div class="stats-overlay" id="stats-timer">
           <div class="stat-item left">
@@ -3289,7 +3290,7 @@
         </div>
       </section>
 
-      <!-- 口味模块 modile -->
+      <!-- å£å‘³æ¨¡å— modile -->
       <section class="blast2k-sec9 m-1">
         <div class="blast2k-sec9-imgs wow ">
           <div class="section-pro">
@@ -3421,7 +3422,7 @@
         </div>
       </section>
 
-      <!-- 颜色模块 pc -->
+      <!-- é¢œè‰²æ¨¡å— pc -->
       <section class="section-banner banner-content padding-title count-section" id="colors">
         <div class="section-pro">
           <div class="info text-center wow fadeInUp" data-wow-duration="1s">
@@ -3475,7 +3476,7 @@
         </div>
       </section>
 
-      <!-- 操作视频模块 modile -->
+      <!-- æ“ä½œè§†é¢‘æ¨¡å— modile -->
       <section class="blast2k-sec10 mobile-title">
         <div class="blast2k-sec10__content">
           <h3 class="blast10k_title blast2k-sec10__title blast2k-sec__title text-center wow fadeInUp" data-wow-duration="1s">
@@ -3493,7 +3494,7 @@
         </div>
       </section>
 
-      <!-- 操作视频模块 pc -->
+      <!-- æ“ä½œè§†é¢‘æ¨¡å— pc -->
       <section class="blast2k-sec10 pc-title">
         <div class="blast2k-sec10__content">
           <h3 class="f_56 f-d-black text-center wow fadeInUp" data-wow-duration="1s">
@@ -3511,7 +3512,7 @@
         </div>
       </section>
 
-      <!-- 参数模块 -->
+      <!-- å‚æ•°æ¨¡å— -->
       <section class="section-banner banner-content banner-spec pack">
         <div class="section-pro" style="border: none">
           <div class="info wow fadeInUp" data-wow-duration="1s">
@@ -3521,7 +3522,7 @@
             <div class="list">
               <h5 class="f_17 font-r">Product Parameters</h5>
               <p class="f_15 font-l">
-                Size: 36.5 × 25.1 × 103.3 mm<br />
+                Size: 36.5 Ã— 25.1 Ã— 103.3 mm<br />
                 E-liquid Capacity: 10 ml<br />
                 Nicotine Strength: 20 mg/ml<br />
                 Battery: 1000 mAh<br />
@@ -3545,7 +3546,7 @@
               <p class="f_15 font-l mt-10">
                 <span class="f_17 font-r">Pods Package<br /></span>
                 Medium Pack(5 pcs): 52 x 155 x 107 mm<br />
-                Carton Box (100 pcs): 32.3 × 27.7 × 24 cm
+                Carton Box (100 pcs): 32.3 Ã— 27.7 Ã— 24 cm
               </p>
             </div>
           </div>
@@ -3592,7 +3593,7 @@
   <!--<< Main.js >>-->
   <script src="assets/js/layui.js"></script>
   <script src="assets/js/mainc619.js?v=1.0"></script>
-  <script src="assets/js/init.js"></script>
+  
   <script src="assets/js/util.js"></script>
   <script src="../www.vaporesso.com/hubfs/js/2022/pro/lazysizes.min.js"></script>
   <script src="cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/gsap.min.js"></script>
@@ -3600,7 +3601,7 @@
 
   <script>
 
-    // 轮播图动画
+    // è½®æ’­å›¾åŠ¨ç”»
     $(function () {
       if (window.innerWidth > 1023) {
         const swiper1 = new Swiper(".pic-swiper", {
@@ -3641,7 +3642,7 @@
         },
         pagination: {
           el: ".swiper-pagination",
-          clickable: true, // 使分页器的指示点可点击
+          clickable: true, // ä½¿åˆ†é¡µå™¨çš„æŒ‡ç¤ºç‚¹å¯ç‚¹å‡»
         },
         navigation: {
           nextEl: ".swiper-button-next",
@@ -3650,13 +3651,13 @@
       });
     });
 
-    // 产品散开动画
+    // äº§å“æ•£å¼€åŠ¨ç”»
     document.addEventListener('DOMContentLoaded', function () {
-      // 注册GSAP的ScrollTrigger插件
+      // æ³¨å†ŒGSAPçš„ScrollTriggeræ’ä»¶
       gsap.registerPlugin(ScrollTrigger);
 
       function initColorAnimation() {
-        // 确保jQuery可用
+        // ç¡®ä¿jQueryå¯ç”¨
         if (typeof jQuery === 'undefined') {
           setTimeout(initColorAnimation, 100);
           return;
@@ -3672,10 +3673,10 @@
           return;
         }
 
-        // 判断是否为移动设备
+        // åˆ¤æ–­æ˜¯å¦ä¸ºç§»åŠ¨è®¾å¤‡
         const isMobile = window.innerWidth <= 1023;
 
-        // 重置所有产品状态 - 移除opacity和scale，只保留位置重置
+        // é‡ç½®æ‰€æœ‰äº§å“çŠ¶æ€ - ç§»é™¤opacityå’Œscaleï¼Œåªä¿ç•™ä½ç½®é‡ç½®
         products.each(function (index) {
           const $product = $(this);
           gsap.set($product[0], {
@@ -3685,20 +3686,20 @@
           });
         });
 
-        // 初始时中心产品可见 - 不再需要设置opacity和scale
+        // åˆå§‹æ—¶ä¸­å¿ƒäº§å“å¯è§ - ä¸å†éœ€è¦è®¾ç½®opacityå’Œscale
         if (isMobile) {
-          // 移动端：所有产品都从对应行的中心位置开始
+          // ç§»åŠ¨ç«¯ï¼šæ‰€æœ‰äº§å“éƒ½ä»Žå¯¹åº”è¡Œçš„ä¸­å¿ƒä½ç½®å¼€å§‹
           products.each(function(index) {
             const $product = $(this);
-            // 索引0-3是上排，4-7是下排
+            // ç´¢å¼•0-3æ˜¯ä¸ŠæŽ’ï¼Œ4-7æ˜¯ä¸‹æŽ’
             if (index <= 3) {
-              // 上排产品从product-2位置开始
+              // ä¸ŠæŽ’äº§å“ä»Žproduct-2ä½ç½®å¼€å§‹
               gsap.set($product[0], {
                 x: 0,
                 y: -130
               });
             } else {
-              // 下排产品从product-5位置开始
+              // ä¸‹æŽ’äº§å“ä»Žproduct-5ä½ç½®å¼€å§‹
               gsap.set($product[0], {
                 x: 0, 
                 y: 130
@@ -3706,7 +3707,7 @@
             }
           });
         } else {
-          // PC端：处理中心产品
+          // PCç«¯ï¼šå¤„ç†ä¸­å¿ƒäº§å“
           const product3 = $('#colors .product-3');
           if (product3.length > 0) {
             gsap.set(product3[0], {
@@ -3724,23 +3725,23 @@
           }
         }
 
-        // PC端和移动端的目标位置设置
+        // PCç«¯å’Œç§»åŠ¨ç«¯çš„ç›®æ ‡ä½ç½®è®¾ç½®
         let targetPositions;
 
         if (isMobile) {
-          // 移动端：两行布局（每行4个产品）- 修改为从每行中间向两侧展开
+          // ç§»åŠ¨ç«¯ï¼šä¸¤è¡Œå¸ƒå±€ï¼ˆæ¯è¡Œ4ä¸ªäº§å“ï¼‰- ä¿®æ”¹ä¸ºä»Žæ¯è¡Œä¸­é—´å‘ä¸¤ä¾§å±•å¼€
           targetPositions = [
-            { x: -150, y: -130 }, // product-1（左上）
-            { x: -50, y: -130 },    // product-2（中左上）
-            { x: 50, y: -130 },  // product-3（中右上）
-            { x: 150, y: -130 },  // product-4（右上）
-            { x: -150, y: 120 },     // product-5（左下）
-            { x: -50, y: 120 },    // product-6（中左下）
-            { x: 50, y: 120 }, // product-7（中右下）
-            { x: 150, y: 120 },    // product-8（右下）
+            { x: -150, y: -130 }, // product-1ï¼ˆå·¦ä¸Šï¼‰
+            { x: -50, y: -130 },    // product-2ï¼ˆä¸­å·¦ä¸Šï¼‰
+            { x: 50, y: -130 },  // product-3ï¼ˆä¸­å³ä¸Šï¼‰
+            { x: 150, y: -130 },  // product-4ï¼ˆå³ä¸Šï¼‰
+            { x: -150, y: 120 },     // product-5ï¼ˆå·¦ä¸‹ï¼‰
+            { x: -50, y: 120 },    // product-6ï¼ˆä¸­å·¦ä¸‹ï¼‰
+            { x: 50, y: 120 }, // product-7ï¼ˆä¸­å³ä¸‹ï¼‰
+            { x: 150, y: 120 },    // product-8ï¼ˆå³ä¸‹ï¼‰
           ];
         } else {
-          // PC端：单行布局（原有逻辑）
+          // PCç«¯ï¼šå•è¡Œå¸ƒå±€ï¼ˆåŽŸæœ‰é€»è¾‘ï¼‰
           targetPositions = [
             { x: -490, y: 0 }, // product-1
             { x: -350, y: 0 }, // product-2
@@ -3752,7 +3753,7 @@
             { x: 490, y: 0 }   // product-8
           ];
 
-          // 适配中等屏幕尺寸
+          // é€‚é…ä¸­ç­‰å±å¹•å°ºå¯¸
           if (window.innerWidth <= 1450 && window.innerWidth > 1023) {
             targetPositions = [
               { x: -336, y: 0 }, // product-1
@@ -3763,32 +3764,32 @@
               { x: 144, y: 0 },   // product-6
               { x: 240, y: 0 },   // product-7
               { x: 336, y: 0 }   // product-8
-              // { x: -155, y: -160 }, // product-1（左上）
-              // { x: 0, y: -160 },    // product-2（中上）- 保持在上排中间
-              // { x: 155, y: -160 },  // product-3（右上）
-              // { x: -155, y: 160 },  // product-4（左下）
-              // { x: 0, y: 160 },     // product-5（中下）- 保持在下排中间
-              // { x: 155, y: 160 }    // product-6（右下）
+              // { x: -155, y: -160 }, // product-1ï¼ˆå·¦ä¸Šï¼‰
+              // { x: 0, y: -160 },    // product-2ï¼ˆä¸­ä¸Šï¼‰- ä¿æŒåœ¨ä¸ŠæŽ’ä¸­é—´
+              // { x: 155, y: -160 },  // product-3ï¼ˆå³ä¸Šï¼‰
+              // { x: -155, y: 160 },  // product-4ï¼ˆå·¦ä¸‹ï¼‰
+              // { x: 0, y: 160 },     // product-5ï¼ˆä¸­ä¸‹ï¼‰- ä¿æŒåœ¨ä¸‹æŽ’ä¸­é—´
+              // { x: 155, y: 160 }    // product-6ï¼ˆå³ä¸‹ï¼‰
             ];
           }
         }
 
-        // 创建自定义动画逻辑
+        // åˆ›å»ºè‡ªå®šä¹‰åŠ¨ç”»é€»è¾‘
         let lastProgress = 0;
 
         function updateAnimation() {
-          // 获取元素的边界框信息
+          // èŽ·å–å…ƒç´ çš„è¾¹ç•Œæ¡†ä¿¡æ¯
           const rect = colorsSection[0].getBoundingClientRect();
           const windowHeight = window.innerHeight;
 
-          // 计算进度
+          // è®¡ç®—è¿›åº¦
           let viewProgress = 0;
           if (rect.top < windowHeight && rect.bottom > 0) {
             viewProgress = 1 - (rect.top / windowHeight);
             viewProgress = Math.max(0, Math.min(1, viewProgress * 1.5));
           }
 
-          // 只有当进度变化足够时才更新
+          // åªæœ‰å½“è¿›åº¦å˜åŒ–è¶³å¤Ÿæ—¶æ‰æ›´æ–°
           if (Math.abs(viewProgress - lastProgress) > 0.005) {
             lastProgress = viewProgress;
 
@@ -3798,11 +3799,11 @@
               products.each(function (index) {
                 const $product = $(this);
                 
-                // 获取当前产品的目标位置
+                // èŽ·å–å½“å‰äº§å“çš„ç›®æ ‡ä½ç½®
                 const targetX = targetPositions[index].x * viewProgress;
                 const targetY = targetPositions[index].y * viewProgress;
 
-                // 使用gsap.to添加平滑过渡（仅控制x和y）
+                // ä½¿ç”¨gsap.toæ·»åŠ å¹³æ»‘è¿‡æ¸¡ï¼ˆä»…æŽ§åˆ¶xå’Œyï¼‰
                 gsap.to($product[0], {
                   x: targetX,
                   y: targetY,
@@ -3811,7 +3812,7 @@
                   overwrite: "auto"
                 });
 
-                // 产品名称处理 - 保留原来的逻辑
+                // äº§å“åç§°å¤„ç† - ä¿ç•™åŽŸæ¥çš„é€»è¾‘
                 const $productName = $product.find('.product-name');
                 if ($productName.length > 0) {
                   if (viewProgress > 0.8) {
@@ -3840,7 +3841,7 @@
                 const $product = $(this);
 
                 if (isMobile) {
-                  // 移动端：根据所在行重置位置
+                  // ç§»åŠ¨ç«¯ï¼šæ ¹æ®æ‰€åœ¨è¡Œé‡ç½®ä½ç½®
                   const yPos = index <= 3 ? -130 : 130;
                   gsap.to($product[0], {
                     x: 0,
@@ -3850,7 +3851,7 @@
                     overwrite: "auto"
                   });
                 } else {
-                  // PC端：全部回到中心
+                  // PCç«¯ï¼šå…¨éƒ¨å›žåˆ°ä¸­å¿ƒ
                   gsap.to($product[0], {
                     x: 0,
                     y: 0,
@@ -3868,46 +3869,46 @@
             }
           }
 
-          // 继续请求下一帧动画
+          // ç»§ç»­è¯·æ±‚ä¸‹ä¸€å¸§åŠ¨ç”»
           requestId = requestAnimationFrame(updateAnimation);
         }
 
-        // 启动动画循环
+        // å¯åŠ¨åŠ¨ç”»å¾ªçŽ¯
         let requestId = requestAnimationFrame(updateAnimation);
 
-        // 监听窗口大小变化
+        // ç›‘å¬çª—å£å¤§å°å˜åŒ–
         window.addEventListener('resize', () => {
           const newIsMobile = window.innerWidth <= 1023;
 
-          // 如果设备类型发生变化，重新初始化动画
+          // å¦‚æžœè®¾å¤‡ç±»åž‹å‘ç”Ÿå˜åŒ–ï¼Œé‡æ–°åˆå§‹åŒ–åŠ¨ç”»
           if (newIsMobile !== isMobile) {
             if (requestId) {
               cancelAnimationFrame(requestId);
             }
 
-            // 刷新页面以重新应用样式和动画
+            // åˆ·æ–°é¡µé¢ä»¥é‡æ–°åº”ç”¨æ ·å¼å’ŒåŠ¨ç”»
             location.reload();
           }
         });
 
-        // 清理函数
+        // æ¸…ç†å‡½æ•°
         function cleanup() {
           if (requestId) {
             cancelAnimationFrame(requestId);
           }
         }
 
-        // 初始触发一次滚动更新
+        // åˆå§‹è§¦å‘ä¸€æ¬¡æ»šåŠ¨æ›´æ–°
         $(window).trigger('scroll');
       }
 
-      // 开始初始化
+      // å¼€å§‹åˆå§‹åŒ–
       initColorAnimation();
     });
 
-    // 动画计数器
+    // åŠ¨ç”»è®¡æ•°å™¨
     document.addEventListener('DOMContentLoaded', function () {
-      // 检查元素是否在视口中的函数
+      // æ£€æŸ¥å…ƒç´ æ˜¯å¦åœ¨è§†å£ä¸­çš„å‡½æ•°
       function isInViewport(element) {
         const rect = element.getBoundingClientRect();
         console.log(rect);
@@ -3917,7 +3918,7 @@
         );
       }
 
-      // 动画计数递增的函数
+      // åŠ¨ç”»è®¡æ•°é€’å¢žçš„å‡½æ•°
       function animateCounter(counter, target, duration) {
         let startTime = null;
         const startValue = parseInt(counter.textContent, 10);
@@ -3940,58 +3941,58 @@
         window.requestAnimationFrame(updateCounter);
       }
 
-      // 获取计数器元素
+      // èŽ·å–è®¡æ•°å™¨å…ƒç´ 
       const statItems = document.querySelectorAll('.stat-item');
       const counters = document.querySelectorAll('.counter');
       let animated = false;
       let hasScrolled = false;
 
-      // 跟踪用户是否已滚动
+      // è·Ÿè¸ªç”¨æˆ·æ˜¯å¦å·²æ»šåŠ¨
       window.addEventListener('scroll', function () {
         hasScrolled = true;
       }, { once: true });
 
-      // 主滚动处理程序 - 使用滚动深度而不是元素检测
+      // ä¸»æ»šåŠ¨å¤„ç†ç¨‹åº - ä½¿ç”¨æ»šåŠ¨æ·±åº¦è€Œä¸æ˜¯å…ƒç´ æ£€æµ‹
       window.addEventListener('scroll', function () {
-        // 计算用户在页面上滚动了多远（以百分比计）
+        // è®¡ç®—ç”¨æˆ·åœ¨é¡µé¢ä¸Šæ»šåŠ¨äº†å¤šè¿œï¼ˆä»¥ç™¾åˆ†æ¯”è®¡ï¼‰
         const scrollPercentage = (window.scrollY / (document.body.scrollHeight - window.innerHeight)) * 100;
 
-        // 仅当用户已滚动页面至少40%
-        // 且用户已主动滚动且动画尚未运行时触发动画
+        // ä»…å½“ç”¨æˆ·å·²æ»šåŠ¨é¡µé¢è‡³å°‘40%
+        // ä¸”ç”¨æˆ·å·²ä¸»åŠ¨æ»šåŠ¨ä¸”åŠ¨ç”»å°šæœªè¿è¡Œæ—¶è§¦å‘åŠ¨ç”»
         if (hasScrolled && !animated && scrollPercentage > 40) {
           animated = true;
-          console.log('动画在滚动深度' + scrollPercentage.toFixed(1) + '%时触发');
+          console.log('åŠ¨ç”»åœ¨æ»šåŠ¨æ·±åº¦' + scrollPercentage.toFixed(1) + '%æ—¶è§¦å‘');
 
-          // 为统计项添加动画
+          // ä¸ºç»Ÿè®¡é¡¹æ·»åŠ åŠ¨ç”»
           statItems.forEach(item => {
             item.classList.add('animated');
           });
 
-          // 为计数器添加动画
+          // ä¸ºè®¡æ•°å™¨æ·»åŠ åŠ¨ç”»
           counters.forEach(counter => {
             const target = parseInt(counter.getAttribute('data-count'), 10);
-            animateCounter(counter, target, 2000); // 2000毫秒持续时间
+            animateCounter(counter, target, 2000); // 2000æ¯«ç§’æŒç»­æ—¶é—´
           });
         }
       });
 
-      // 页面加载时不触发滚动事件
-      // 而是等待用户实际滚动
+      // é¡µé¢åŠ è½½æ—¶ä¸è§¦å‘æ»šåŠ¨äº‹ä»¶
+      // è€Œæ˜¯ç­‰å¾…ç”¨æˆ·å®žé™…æ»šåŠ¨
     });
 
   </script>
 
-  <!-- 视频抽屉模块动画 -->
+  <!-- è§†é¢‘æŠ½å±‰æ¨¡å—åŠ¨ç”» -->
   <script>
-    // 注册GSAP的ScrollTrigger插件
+    // æ³¨å†ŒGSAPçš„ScrollTriggeræ’ä»¶
     gsap.registerPlugin(ScrollTrigger);
 
-    // 视频抽屉模块动画
+    // è§†é¢‘æŠ½å±‰æ¨¡å—åŠ¨ç”»
     document.addEventListener('DOMContentLoaded', function () {
-      // 判断是否为移动设备
+      // åˆ¤æ–­æ˜¯å¦ä¸ºç§»åŠ¨è®¾å¤‡
       const isMobile = window.innerWidth <= 1023;
 
-      // 如果是移动设备，直接返回不执行动画
+      // å¦‚æžœæ˜¯ç§»åŠ¨è®¾å¤‡ï¼Œç›´æŽ¥è¿”å›žä¸æ‰§è¡ŒåŠ¨ç”»
       if (isMobile) return;
 
       const drawerSection = document.querySelector('.drawer-video-section');
@@ -4000,15 +4001,15 @@
       const drawerContent = document.querySelector('.drawer-content');
       const video = document.querySelector('.fullscreen-video');
 
-      // 确保视频自动播放
+      // ç¡®ä¿è§†é¢‘è‡ªåŠ¨æ’­æ”¾
       video.play();
 
-      // 初始设置内容可见性（在GSAP动画之前）
+      // åˆå§‹è®¾ç½®å†…å®¹å¯è§æ€§ï¼ˆåœ¨GSAPåŠ¨ç”»ä¹‹å‰ï¼‰
       gsap.set(drawerContent, {
         opacity: 1
       });
 
-      // 创建GSAP动画时间线
+      // åˆ›å»ºGSAPåŠ¨ç”»æ—¶é—´çº¿
       const tl = gsap.timeline({
         paused: true,
         defaults: {
@@ -4017,38 +4018,38 @@
         }
       });
 
-      // 定义动画序列：抽屉和内容同时出现，然后移动视频
+      // å®šä¹‰åŠ¨ç”»åºåˆ—ï¼šæŠ½å±‰å’Œå†…å®¹åŒæ—¶å‡ºçŽ°ï¼Œç„¶åŽç§»åŠ¨è§†é¢‘
       tl.to(drawerContainer, {
-        x: '0%', // 抽屉平移到视口内
+        x: '0%', // æŠ½å±‰å¹³ç§»åˆ°è§†å£å†…
         duration: 0.8
       }).to(videoContainer, {
-        xPercent: 25, // 使用xPercent代替x，更精确控制偏移
+        xPercent: 25, // ä½¿ç”¨xPercentä»£æ›¿xï¼Œæ›´ç²¾ç¡®æŽ§åˆ¶åç§»
         duration: 0.7
-      }, "-=0.5"); // 视频在抽屉平移过程中就开始移动，增加流畅性
+      }, "-=0.5"); // è§†é¢‘åœ¨æŠ½å±‰å¹³ç§»è¿‡ç¨‹ä¸­å°±å¼€å§‹ç§»åŠ¨ï¼Œå¢žåŠ æµç•…æ€§
 
-      // 创建ScrollTrigger实例，控制整个动画序列
+      // åˆ›å»ºScrollTriggerå®žä¾‹ï¼ŒæŽ§åˆ¶æ•´ä¸ªåŠ¨ç”»åºåˆ—
       ScrollTrigger.create({
         trigger: '.drawer-video-section',
-        start: 'top top', // 当抽屉模块顶部到达窗口顶部时触发
-        end: 'bottom top', // 当抽屉模块底部到达窗口顶部时结束
+        start: 'top top', // å½“æŠ½å±‰æ¨¡å—é¡¶éƒ¨åˆ°è¾¾çª—å£é¡¶éƒ¨æ—¶è§¦å‘
+        end: 'bottom top', // å½“æŠ½å±‰æ¨¡å—åº•éƒ¨åˆ°è¾¾çª—å£é¡¶éƒ¨æ—¶ç»“æŸ
         pin: true,
-        pinSpacing: true, // 确保固定时保留原始空间
-        anticipatePin: 1, // 提前准备固定，使动作更流畅
+        pinSpacing: true, // ç¡®ä¿å›ºå®šæ—¶ä¿ç•™åŽŸå§‹ç©ºé—´
+        anticipatePin: 1, // æå‰å‡†å¤‡å›ºå®šï¼Œä½¿åŠ¨ä½œæ›´æµç•…
         onEnter: () => {
-          // 当视频模块进入视口顶部时播放动画
+          // å½“è§†é¢‘æ¨¡å—è¿›å…¥è§†å£é¡¶éƒ¨æ—¶æ’­æ”¾åŠ¨ç”»
           tl.play();
         },
         onLeaveBack: () => {
-          // 当视频模块离开视口顶部时反向播放动画
+          // å½“è§†é¢‘æ¨¡å—ç¦»å¼€è§†å£é¡¶éƒ¨æ—¶åå‘æ’­æ”¾åŠ¨ç”»
           tl.reverse();
         }
       });
 
-      // 监听窗口大小变化，更新动画
+      // ç›‘å¬çª—å£å¤§å°å˜åŒ–ï¼Œæ›´æ–°åŠ¨ç”»
       window.addEventListener('resize', () => {
         const isCurrentlyMobile = window.innerWidth <= 1023;
         if (isCurrentlyMobile !== isMobile) {
-          // 页面刷新以应用新的响应式样式
+          // é¡µé¢åˆ·æ–°ä»¥åº”ç”¨æ–°çš„å“åº”å¼æ ·å¼
           location.reload();
         }
       });
@@ -4078,7 +4079,7 @@
       function animatePuffsSection() {
         if (!puffsAnimated && puffsSection && isElementInViewport(puffsSection)) {
           puffsAnimated = true;
-          console.log('烟雾部分动画已触发');
+          console.log('çƒŸé›¾éƒ¨åˆ†åŠ¨ç”»å·²è§¦å‘');
 
 
           setTimeout(() => {
@@ -4086,7 +4087,7 @@
 
             setTimeout(() => {
               bottomLeftLabel.classList.add('animate-in');
-            }, 300); // 300毫秒 
+            }, 300); // 300æ¯«ç§’ 
           }, 100);
         }
       }
@@ -4097,7 +4098,7 @@
     });
   </script>
 
-  <!-- 放大图片模块 -->
+  <!-- æ”¾å¤§å›¾ç‰‡æ¨¡å— -->
   <script>
     gsap.registerPlugin(ScrollTrigger);
 
@@ -4124,15 +4125,15 @@
     });
     tl.set({}, { delay: stayTime });
 
-    // 检测是否为移动设备
+    // æ£€æµ‹æ˜¯å¦ä¸ºç§»åŠ¨è®¾å¤‡
     const isMobile = window.innerWidth < 768;
     
-    // 根据设备类型设置不同的裁剪值
+    // æ ¹æ®è®¾å¤‡ç±»åž‹è®¾ç½®ä¸åŒçš„è£å‰ªå€¼
     const initialClip = isMobile ? "inset(30% 15% 30% 15%)" : "inset(30% 30% 30% 30%)";
     
     gsap.fromTo(".ver_bginmg",
       {
-        clipPath: initialClip, // 移动端初始裁剪更小，图片显示更大
+        clipPath: initialClip, // ç§»åŠ¨ç«¯åˆå§‹è£å‰ªæ›´å°ï¼Œå›¾ç‰‡æ˜¾ç¤ºæ›´å¤§
       },
       {
         clipPath: "inset(0% 0% 0% 0%)",
@@ -4146,14 +4147,14 @@
       }
     );
 
-    // 添加对first_title的动画，使其在图片放大过程中逐渐隐藏
+    // æ·»åŠ å¯¹first_titleçš„åŠ¨ç”»ï¼Œä½¿å…¶åœ¨å›¾ç‰‡æ”¾å¤§è¿‡ç¨‹ä¸­é€æ¸éšè—
     gsap.to(".first_title", {
       opacity: 0,
       y: -30,
       scrollTrigger: {
         trigger: ".panel",
         start: "top top",
-        end: "top+=20%", // 修改此处，让动画在滚动到20%时就结束
+        end: "top+=20%", // ä¿®æ”¹æ­¤å¤„ï¼Œè®©åŠ¨ç”»åœ¨æ»šåŠ¨åˆ°20%æ—¶å°±ç»“æŸ
         scrub: true,
         markers: false
       }
@@ -4192,8 +4193,15 @@
     });
   </script>
 
+
+  
+
+  <script src="assets/js/init.js"></script>
+
+  <div id="footer"></div>
 </body>
 
 
 <!-- Mirrored from www.dojovape.com/blast10k by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 07 May 2026 07:49:17 GMT -->
 </html>
+
